@@ -1,0 +1,159 @@
+{
+  "adapter": "2.3.1",
+  "core_runtime": "2.3.0",
+  "operation": "calculate",
+  "input_sha256": "a60fe5a553b302381009b50277288f113b8568606b30e4b9d4103e41c997c771",
+  "ok": true,
+  "result": {
+    "runtime": "2.3.0",
+    "project_id": "VIKING-CE-SIN-FIRE-01",
+    "scope_version": "1",
+    "input_sha256": "6e79d329aa6f2cd4b2c2ed693f3119327d50301b3941517375e39f46b352474b",
+    "state": "E3",
+    "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+    "lines": [
+      {
+        "id": "A",
+        "description": "Corte de contenedor en dos partes (perímetro de sección)",
+        "quantity": "10.06",
+        "unit": "ML",
+        "direct_unrounded": "2686.17657384",
+        "direct": "2686.18",
+        "resources": [
+          {
+            "id": "R_A",
+            "amount_unrounded": "2686.17657384"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "description": "Corte de paredes para vanos",
+        "quantity": "22",
+        "unit": "ML",
+        "direct_unrounded": "5874.342408",
+        "direct": "5874.34",
+        "resources": [
+          {
+            "id": "R_E",
+            "amount_unrounded": "5874.342408"
+          }
+        ]
+      }
+    ],
+    "budget_analysis": {
+      "status": "NOT_ASSESSED",
+      "stage": "preliminary",
+      "band": "0.15",
+      "reason": "client budget not provided",
+      "final_fit": false,
+      "direct_cost_drivers": [
+        {
+          "id": "E",
+          "description": "Corte de paredes para vanos",
+          "direct": "5874.34"
+        },
+        {
+          "id": "A",
+          "description": "Corte de contenedor en dos partes (perímetro de sección)",
+          "direct": "2686.18"
+        }
+      ]
+    },
+    "compliance_analysis": {
+      "status": "REVIEW",
+      "issues": [
+        "Municipality, state and MX country required for local applicability",
+        "Use case and complete process/hazard inventory required",
+        "LOCAL-CONSTRUCTION-PC: applicability review missing",
+        "Material zone inventory not defined"
+      ],
+      "rules": [
+        {
+          "rule_id": "LOCAL-CONSTRUCTION-PC",
+          "status": "REVIEW",
+          "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+          "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+        }
+      ],
+      "materials": [],
+      "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+    },
+    "totals": {
+      "commercial_model": "standard_company",
+      "direct": "8560.52",
+      "indirect": "428.03",
+      "finance": "0.00",
+      "risk": "0.00",
+      "cost": "8988.55",
+      "production_cost": "8988.55",
+      "sale_net": "12583.96",
+      "vat": "2013.43",
+      "sale_total": "14597.39",
+      "gross_profit": "3595.41",
+      "commission": "0.00",
+      "profit_after_commission": "3595.41",
+      "markup_on_production_cost": "0.3999995104881256657083359200",
+      "margin_on_sale_net": "0.2857140359632420954929926669",
+      "retained_markup_on_cost": "0.3999995104881256657083359200",
+      "rounding": "round direct lines then sale net then tax; HALF_UP",
+      "indirect_base": "8560.52",
+      "profit_basis": "full production cost"
+    },
+    "issues": [],
+    "audit": [
+      {
+        "module": "M00",
+        "status": "PASS",
+        "detail": "Version and identifiers checked"
+      },
+      {
+        "module": "M01",
+        "status": "PASS",
+        "detail": "Intake and evidence registered"
+      },
+      {
+        "module": "M02",
+        "status": "PROVISIONAL",
+        "detail": "Design recorded; runtime does not infer structure from imagery"
+      },
+      {
+        "module": "M02C",
+        "status": "REVIEW",
+        "detail": "Regulatory and material screening; no certification issued"
+      },
+      {
+        "module": "M03",
+        "status": "PASS",
+        "detail": "Quantity generators and units checked"
+      },
+      {
+        "module": "M04",
+        "status": "PASS",
+        "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+      },
+      {
+        "module": "M05",
+        "status": "PASS",
+        "detail": "Resources, purchasing and recipe totals calculated"
+      },
+      {
+        "module": "M06",
+        "status": "PASS",
+        "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+      },
+      {
+        "module": "M07",
+        "status": "PASS",
+        "detail": "Arithmetic validated; empirical precision remains unvalidated"
+      },
+      {
+        "module": "M08",
+        "status": "PROVISIONAL",
+        "detail": "Calculated data ready for agent draft; no document or external sending performed"
+      }
+    ]
+  },
+  "errors": [],
+  "provisional": true
+}

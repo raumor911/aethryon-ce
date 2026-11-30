@@ -1,0 +1,194 @@
+{
+  "adapter": "2.3.1",
+  "core_runtime": "2.3.0",
+  "operation": "calculate",
+  "input_sha256": "810aaaf3afdfae20daf5fad9e649ca8f6f0e454018754cba03c950acec0eb7a6",
+  "ok": false,
+  "result": {
+    "runtime": "2.3.0",
+    "project_id": "VIKING-LATAM-CE-EVAL-01",
+    "scope_version": "1",
+    "input_sha256": "5bfa31ec0ccfd60494ba56935946b89df17efef96312a6fb376410d18cd182a4",
+    "state": "BLOCKED",
+    "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+    "lines": [
+      {
+        "id": "A",
+        "description": "Corte de contenedor para hacer dos partes",
+        "quantity": "1",
+        "unit": "Servicio",
+        "direct_unrounded": "3700.00",
+        "direct": "3700.00",
+        "resources": [
+          {
+            "id": "R_A",
+            "amount_unrounded": "3700.00"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "description": "Adecuación de marco para corte PTR 3x3",
+        "quantity": "12",
+        "unit": "ML",
+        "direct_unrounded": "9000.00",
+        "direct": "9000.00",
+        "resources": [
+          {
+            "id": "R_B",
+            "amount_unrounded": "9000.00"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "description": "Marco para estructura",
+        "quantity": "1",
+        "unit": "Lote",
+        "direct_unrounded": "4600.00",
+        "direct": "4600.00",
+        "resources": [
+          {
+            "id": "R_C",
+            "amount_unrounded": "4600.00"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "description": "Ajuste de techo de contenedores recuperado",
+        "quantity": "1",
+        "unit": "Lote",
+        "direct_unrounded": "4100.00",
+        "direct": "4100.00",
+        "resources": [
+          {
+            "id": "R_D",
+            "amount_unrounded": "4100.00"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "description": "Corte de paredes de contenedor para vanos",
+        "quantity": "22",
+        "unit": "ML",
+        "direct_unrounded": "7700.00",
+        "direct": "7700.00",
+        "resources": [
+          {
+            "id": "R_E",
+            "amount_unrounded": "7700.00"
+          }
+        ]
+      },
+      {
+        "id": "F",
+        "description": "Refuerzo para vanos en PTR 2x2",
+        "quantity": "22",
+        "unit": "ML",
+        "direct_unrounded": "8360.00",
+        "direct": "8360.00",
+        "resources": [
+          {
+            "id": "R_F",
+            "amount_unrounded": "8360.00"
+          }
+        ]
+      },
+      {
+        "id": "G",
+        "description": "Pintura acabado mate, preparación y primer",
+        "quantity": "1",
+        "unit": "Lote",
+        "direct_unrounded": "7700.00",
+        "direct": "7700.00",
+        "resources": [
+          {
+            "id": "R_G",
+            "amount_unrounded": "7700.00"
+          }
+        ]
+      },
+      {
+        "id": "H",
+        "description": "Maniobras en taller",
+        "quantity": "3",
+        "unit": "Servicio",
+        "direct_unrounded": "8550.00",
+        "direct": "8550.00",
+        "resources": [
+          {
+            "id": "R_H",
+            "amount_unrounded": "8550.00"
+          }
+        ]
+      }
+    ],
+    "budget_analysis": null,
+    "compliance_analysis": {
+      "status": "REVIEW",
+      "issues": [
+        "Municipality, state and MX country required for local applicability",
+        "Use case and complete process/hazard inventory required",
+        "LOCAL-CONSTRUCTION-PC: applicability review missing",
+        "Material zone inventory not defined"
+      ],
+      "rules": [
+        {
+          "rule_id": "LOCAL-CONSTRUCTION-PC",
+          "status": "REVIEW",
+          "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+          "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+        }
+      ],
+      "materials": [],
+      "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+    },
+    "totals": null,
+    "issues": [
+      "missing scope coverage VK-FIRE"
+    ],
+    "audit": [
+      {
+        "module": "M00",
+        "status": "PASS",
+        "detail": "Version and identifiers checked"
+      },
+      {
+        "module": "M01",
+        "status": "PASS",
+        "detail": "Intake and evidence registered"
+      },
+      {
+        "module": "M02",
+        "status": "PROVISIONAL",
+        "detail": "Design recorded; runtime does not infer structure from imagery"
+      },
+      {
+        "module": "M02C",
+        "status": "REVIEW",
+        "detail": "Regulatory and material screening; no certification issued"
+      },
+      {
+        "module": "M03",
+        "status": "PASS",
+        "detail": "Quantity generators and units checked"
+      },
+      {
+        "module": "M04",
+        "status": "PASS",
+        "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+      },
+      {
+        "module": "VALIDATOR",
+        "status": "FAIL",
+        "detail": "missing scope coverage VK-FIRE"
+      }
+    ]
+  },
+  "errors": [
+    "missing scope coverage VK-FIRE"
+  ],
+  "provisional": false
+}

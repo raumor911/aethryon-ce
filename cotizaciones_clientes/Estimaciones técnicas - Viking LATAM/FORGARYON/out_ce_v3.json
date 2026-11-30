@@ -1,0 +1,244 @@
+{
+  "adapter": "2.3.1",
+  "core_runtime": "2.3.0",
+  "operation": "calculate",
+  "input_sha256": "6381d07a0a7445cc5fd64b236bb2cf0d11d0aff22a8a380d0f614bca7bc0acec",
+  "ok": true,
+  "result": {
+    "runtime": "2.3.0",
+    "project_id": "VIKING-CE-SIN-FIRE-02",
+    "scope_version": "2",
+    "input_sha256": "b4c05d16e3027d6b3d947c3c0094acf857bf181dacb5d314fce7bab32482d622",
+    "state": "E3",
+    "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+    "lines": [
+      {
+        "id": "A",
+        "description": "Corte de contenedor en dos partes (perímetro transversal, supuesto)",
+        "quantity": "10.06",
+        "unit": "ML",
+        "direct_unrounded": "2686.17657384",
+        "direct": "2686.18",
+        "resources": [
+          {
+            "id": "R_A",
+            "amount_unrounded": "2686.17657384"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "description": "Adecuación de marco para corte, PTR 3x3 (equivalente PTR 3x2)",
+        "quantity": "12",
+        "unit": "ML",
+        "direct_unrounded": "3480.218676",
+        "direct": "3480.22",
+        "resources": [
+          {
+            "id": "R_B",
+            "amount_unrounded": "3480.218676"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "description": "Corte de paredes para vanos",
+        "quantity": "22",
+        "unit": "ML",
+        "direct_unrounded": "5874.342408",
+        "direct": "5874.34",
+        "resources": [
+          {
+            "id": "R_E",
+            "amount_unrounded": "5874.342408"
+          }
+        ]
+      },
+      {
+        "id": "F",
+        "description": "Refuerzo para vanos, PTR 2x2 (equivalente PTR 3x2)",
+        "quantity": "22",
+        "unit": "ML",
+        "direct_unrounded": "6380.400906",
+        "direct": "6380.40",
+        "resources": [
+          {
+            "id": "R_F",
+            "amount_unrounded": "6380.400906"
+          }
+        ]
+      },
+      {
+        "id": "I",
+        "description": "Estructura de anclaje de 0.99 m al contenedor (caja 0.99 x 2.44 x 2.59, PTR equivalente)",
+        "quantity": "24.08",
+        "unit": "ML",
+        "direct_unrounded": "6983.63880984",
+        "direct": "6983.64",
+        "resources": [
+          {
+            "id": "R_I",
+            "amount_unrounded": "6983.63880984"
+          }
+        ]
+      },
+      {
+        "id": "J",
+        "description": "Contenedor 20 ft",
+        "quantity": "1",
+        "unit": "PZA",
+        "direct_unrounded": "39900.000000",
+        "direct": "39900.00",
+        "resources": [
+          {
+            "id": "R_J",
+            "amount_unrounded": "39900.000000"
+          }
+        ]
+      },
+      {
+        "id": "H",
+        "description": "Maniobra",
+        "quantity": "1",
+        "unit": "Servicio",
+        "direct_unrounded": "1600.000000",
+        "direct": "1600.00",
+        "resources": [
+          {
+            "id": "R_H",
+            "amount_unrounded": "1600.000000"
+          }
+        ]
+      }
+    ],
+    "budget_analysis": {
+      "status": "NOT_ASSESSED",
+      "stage": "preliminary",
+      "band": "0.15",
+      "reason": "client budget not provided",
+      "final_fit": false,
+      "direct_cost_drivers": [
+        {
+          "id": "J",
+          "description": "Contenedor 20 ft",
+          "direct": "39900.00"
+        },
+        {
+          "id": "I",
+          "description": "Estructura de anclaje de 0.99 m al contenedor (caja 0.99 x 2.44 x 2.59, PTR equivalente)",
+          "direct": "6983.64"
+        },
+        {
+          "id": "F",
+          "description": "Refuerzo para vanos, PTR 2x2 (equivalente PTR 3x2)",
+          "direct": "6380.40"
+        },
+        {
+          "id": "E",
+          "description": "Corte de paredes para vanos",
+          "direct": "5874.34"
+        },
+        {
+          "id": "B",
+          "description": "Adecuación de marco para corte, PTR 3x3 (equivalente PTR 3x2)",
+          "direct": "3480.22"
+        }
+      ]
+    },
+    "compliance_analysis": {
+      "status": "REVIEW",
+      "issues": [
+        "Municipality, state and MX country required for local applicability",
+        "Use case and complete process/hazard inventory required",
+        "LOCAL-CONSTRUCTION-PC: applicability review missing",
+        "Material zone inventory not defined"
+      ],
+      "rules": [
+        {
+          "rule_id": "LOCAL-CONSTRUCTION-PC",
+          "status": "REVIEW",
+          "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+          "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+        }
+      ],
+      "materials": [],
+      "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+    },
+    "totals": {
+      "commercial_model": "standard_company",
+      "direct": "66904.78",
+      "indirect": "3345.24",
+      "finance": "0.00",
+      "risk": "0.00",
+      "cost": "70250.02",
+      "production_cost": "70250.02",
+      "sale_net": "98350.03",
+      "vat": "15736.00",
+      "sale_total": "114086.03",
+      "gross_profit": "28100.01",
+      "commission": "0.00",
+      "profit_after_commission": "28100.01",
+      "markup_on_production_cost": "0.4000000483985634224525974861",
+      "margin_on_sale_net": "0.2857143104074294639259388126",
+      "retained_markup_on_cost": "0.4000000483985634224525974861",
+      "rounding": "round direct lines then sale net then tax; HALF_UP",
+      "indirect_base": "66904.78",
+      "profit_basis": "full production cost"
+    },
+    "issues": [],
+    "audit": [
+      {
+        "module": "M00",
+        "status": "PASS",
+        "detail": "Version and identifiers checked"
+      },
+      {
+        "module": "M01",
+        "status": "PASS",
+        "detail": "Intake and evidence registered"
+      },
+      {
+        "module": "M02",
+        "status": "PROVISIONAL",
+        "detail": "Design recorded; runtime does not infer structure from imagery"
+      },
+      {
+        "module": "M02C",
+        "status": "REVIEW",
+        "detail": "Regulatory and material screening; no certification issued"
+      },
+      {
+        "module": "M03",
+        "status": "PASS",
+        "detail": "Quantity generators and units checked"
+      },
+      {
+        "module": "M04",
+        "status": "PASS",
+        "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+      },
+      {
+        "module": "M05",
+        "status": "PASS",
+        "detail": "Resources, purchasing and recipe totals calculated"
+      },
+      {
+        "module": "M06",
+        "status": "PASS",
+        "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+      },
+      {
+        "module": "M07",
+        "status": "PASS",
+        "detail": "Arithmetic validated; empirical precision remains unvalidated"
+      },
+      {
+        "module": "M08",
+        "status": "PROVISIONAL",
+        "detail": "Calculated data ready for agent draft; no document or external sending performed"
+      }
+    ]
+  },
+  "errors": [],
+  "provisional": true
+}

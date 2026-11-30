@@ -25,3 +25,6 @@ python3 -I forgaryon_claude.py doctor
 
 ## Estado
 Experimental. Un preliminar del motor no es cotización final, dictamen estructural ni cumplimiento normativo; lo revisa un arquitecto de CE. Detalle en [`CLAUDE.md`](CLAUDE.md).
+
+## Cotizaciones de clientes (decisión de Raúl, 2026-11-30)
+`cotizaciones_clientes/` conserva las estimaciones y cotizaciones de EspressoCDMX, Spartan, KSTAR y Viking. Se omitieron el teléfono y el correo del cliente y el PDF enviado (su contenido está en la nota `.md`).

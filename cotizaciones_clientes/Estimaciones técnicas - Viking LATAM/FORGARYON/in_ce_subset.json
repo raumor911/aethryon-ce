@@ -1,0 +1,162 @@
+{
+ "schema_version": "2.3.0",
+ "project_id": "VIKING-CE-SIN-FIRE-01",
+ "scope_version": "1",
+ "date": "2026-11-12",
+ "currency": "MXN",
+ "purpose": "new_quote",
+ "budget": null,
+ "budget_basis": "gross",
+ "estimate_stage": "preliminary",
+ "design": {
+  "basis": "Plano Viking PRELIMINAR; alcance sin sistema contra incendio (lo suministra el cliente)",
+  "status": "provisional",
+  "required_coverage": [
+   "CE-A",
+   "CE-E"
+  ],
+  "issues": [
+   {
+    "id": "PLAN",
+    "status": "pending",
+    "detail": "Plano preliminar sin cotas de corte"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "id": "CE_APU",
+   "source": "Catálogo CE: Cotizador/APU (CE_catalogo_cotizador_parametrico_v01.xlsx)",
+   "locator": "APU-001, APU-002",
+   "status": "historical",
+   "note": "CD histórico; actualizar"
+  },
+  {
+   "id": "GEOM",
+   "source": "Plano Viking, dimensiones 2.44 x 2.59 m",
+   "locator": "sección transversal",
+   "status": "estimated",
+   "note": "Corte transversal = perímetro de la sección; supuesto"
+  },
+  {
+   "id": "QTY_SCOPE",
+   "source": "Alcance de conceptos del proyecto (cantidades); no precios",
+   "locator": "conceptos B, E, F, H",
+   "status": "assumed",
+   "note": "El plano no trae longitudes de corte"
+  }
+ ],
+ "prices": [
+  {
+   "id": "P_CUT",
+   "amount": "267.015564",
+   "purchase_unit": "ML",
+   "content": "1",
+   "content_unit": "ML",
+   "source": "CE_APU",
+   "date": "2026-11-12",
+   "currency": "MXN",
+   "tax_basis": "net",
+   "vat": "0.16",
+   "spec_expected": "Corte de lámina de contenedor (APU-001)",
+   "spec_observed": "Corte de lámina de contenedor (APU-001)",
+   "match": "exact",
+   "stock": "unverified",
+   "freight_status": "unverified_zero",
+   "freight": "0",
+   "nonrecoverable": "0",
+   "evidence_id": "CE_APU",
+   "date_basis": "precio histórico de catálogo CE; vigencia desconocida; actualizar"
+  }
+ ],
+ "lines": [
+  {
+   "id": "A",
+   "description": "Corte de contenedor en dos partes (perímetro de sección)",
+   "scope": "included",
+   "unit": "ML",
+   "generator": {
+    "kind": "manual",
+    "value": "10.06",
+    "unit": "ML"
+   },
+   "evidence_id": "GEOM",
+   "cost_basis": "direct",
+   "coverage": [
+    "CE-A"
+   ],
+   "resources": [
+    {
+     "id": "R_A",
+     "category": "material",
+     "price_id": "P_CUT",
+     "unit": "ML",
+     "mode": "consumption",
+     "consumption": "1",
+     "waste": "0"
+    }
+   ],
+   "allowances": []
+  },
+  {
+   "id": "E",
+   "description": "Corte de paredes para vanos",
+   "scope": "included",
+   "unit": "ML",
+   "generator": {
+    "kind": "manual",
+    "value": "22",
+    "unit": "ML"
+   },
+   "evidence_id": "QTY_SCOPE",
+   "cost_basis": "direct",
+   "coverage": [
+    "CE-E"
+   ],
+   "resources": [
+    {
+     "id": "R_E",
+     "category": "material",
+     "price_id": "P_CUT",
+     "unit": "ML",
+     "mode": "consumption",
+     "consumption": "1",
+     "waste": "0"
+    }
+   ],
+   "allowances": []
+  }
+ ],
+ "commercial": {
+  "commercial_model": "standard_company",
+  "indirect_rate": "0.05",
+  "indirect_fixed": "0",
+  "finance_fixed": "0",
+  "risk_fixed": "0",
+  "profit_mode": "markup",
+  "profit_rate": "0.40",
+  "commission_rate": "0",
+  "vat": "0.16"
+ },
+ "regulatory_scope": {
+  "jurisdiction": {
+   "country": "MX",
+   "state": null,
+   "municipality": null
+  },
+  "use_cases": [],
+  "processes": [],
+  "hazards": [],
+  "features": [],
+  "declared_processes_complete": false,
+  "declared_hazards_complete": false,
+  "comparison_years": null,
+  "required_material_zones": [],
+  "rule_reviews": [],
+  "checks": [],
+  "material_zones": []
+ },
+ "responsible_approval": false,
+ "price_review_approved": false,
+ "budget_overrun_approval": false
+}

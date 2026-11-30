@@ -1,0 +1,76 @@
+{
+  "adapter": "2.3.1",
+  "core_runtime": "2.3.0",
+  "operation": "calculate",
+  "input_sha256": "0cc0182062839f802a932043d06466f1ab306e1d2f6df7cf5916828240c66bb4",
+  "ok": false,
+  "result": {
+    "runtime": "2.3.0",
+    "project_id": "VIKING-CE-SIN-FIRE-01",
+    "scope_version": "1",
+    "input_sha256": "a6998d6c852f1b70215ca64e203ae4ac7cfa0f9e03b0f33e69d35147aa6d3568",
+    "state": "BLOCKED",
+    "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+    "lines": [],
+    "budget_analysis": null,
+    "compliance_analysis": {
+      "status": "REVIEW",
+      "issues": [
+        "Municipality, state and MX country required for local applicability",
+        "Use case and complete process/hazard inventory required",
+        "LOCAL-CONSTRUCTION-PC: applicability review missing",
+        "Material zone inventory not defined"
+      ],
+      "rules": [
+        {
+          "rule_id": "LOCAL-CONSTRUCTION-PC",
+          "status": "REVIEW",
+          "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+          "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+        }
+      ],
+      "materials": [],
+      "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+    },
+    "totals": null,
+    "issues": [
+      "equivalence not approved"
+    ],
+    "audit": [
+      {
+        "module": "M00",
+        "status": "PASS",
+        "detail": "Version and identifiers checked"
+      },
+      {
+        "module": "M01",
+        "status": "PASS",
+        "detail": "Intake and evidence registered"
+      },
+      {
+        "module": "M02",
+        "status": "PROVISIONAL",
+        "detail": "Design recorded; runtime does not infer structure from imagery"
+      },
+      {
+        "module": "M02C",
+        "status": "REVIEW",
+        "detail": "Regulatory and material screening; no certification issued"
+      },
+      {
+        "module": "M03",
+        "status": "PASS",
+        "detail": "Quantity generators and units checked"
+      },
+      {
+        "module": "VALIDATOR",
+        "status": "FAIL",
+        "detail": "equivalence not approved"
+      }
+    ]
+  },
+  "errors": [
+    "equivalence not approved"
+  ],
+  "provisional": false
+}

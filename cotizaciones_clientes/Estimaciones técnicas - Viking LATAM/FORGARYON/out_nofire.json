@@ -1,0 +1,258 @@
+{
+  "adapter": "2.3.1",
+  "core_runtime": "2.3.0",
+  "operation": "calculate",
+  "input_sha256": "95c69a6f7b87237c85ad352f9e684e07838170594b40fcd2b2cb9aa543572ac7",
+  "ok": true,
+  "result": {
+    "runtime": "2.3.0",
+    "project_id": "VIKING-LATAM-CE-EVAL-01",
+    "scope_version": "1",
+    "input_sha256": "ac756e056352130a6ff1d34eb0f892b5cb07f188f4b896415181e054766cd2e6",
+    "state": "E3",
+    "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+    "lines": [
+      {
+        "id": "A",
+        "description": "Corte de contenedor para hacer dos partes",
+        "quantity": "1",
+        "unit": "Servicio",
+        "direct_unrounded": "3700.00",
+        "direct": "3700.00",
+        "resources": [
+          {
+            "id": "R_A",
+            "amount_unrounded": "3700.00"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "description": "Adecuación de marco para corte PTR 3x3",
+        "quantity": "12",
+        "unit": "ML",
+        "direct_unrounded": "9000.00",
+        "direct": "9000.00",
+        "resources": [
+          {
+            "id": "R_B",
+            "amount_unrounded": "9000.00"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "description": "Marco para estructura",
+        "quantity": "1",
+        "unit": "Lote",
+        "direct_unrounded": "4600.00",
+        "direct": "4600.00",
+        "resources": [
+          {
+            "id": "R_C",
+            "amount_unrounded": "4600.00"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "description": "Ajuste de techo de contenedores recuperado",
+        "quantity": "1",
+        "unit": "Lote",
+        "direct_unrounded": "4100.00",
+        "direct": "4100.00",
+        "resources": [
+          {
+            "id": "R_D",
+            "amount_unrounded": "4100.00"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "description": "Corte de paredes de contenedor para vanos",
+        "quantity": "22",
+        "unit": "ML",
+        "direct_unrounded": "7700.00",
+        "direct": "7700.00",
+        "resources": [
+          {
+            "id": "R_E",
+            "amount_unrounded": "7700.00"
+          }
+        ]
+      },
+      {
+        "id": "F",
+        "description": "Refuerzo para vanos en PTR 2x2",
+        "quantity": "22",
+        "unit": "ML",
+        "direct_unrounded": "8360.00",
+        "direct": "8360.00",
+        "resources": [
+          {
+            "id": "R_F",
+            "amount_unrounded": "8360.00"
+          }
+        ]
+      },
+      {
+        "id": "G",
+        "description": "Pintura acabado mate, preparación y primer",
+        "quantity": "1",
+        "unit": "Lote",
+        "direct_unrounded": "7700.00",
+        "direct": "7700.00",
+        "resources": [
+          {
+            "id": "R_G",
+            "amount_unrounded": "7700.00"
+          }
+        ]
+      },
+      {
+        "id": "H",
+        "description": "Maniobras en taller",
+        "quantity": "3",
+        "unit": "Servicio",
+        "direct_unrounded": "8550.00",
+        "direct": "8550.00",
+        "resources": [
+          {
+            "id": "R_H",
+            "amount_unrounded": "8550.00"
+          }
+        ]
+      }
+    ],
+    "budget_analysis": {
+      "status": "NOT_ASSESSED",
+      "stage": "preliminary",
+      "band": "0.15",
+      "reason": "client budget not provided",
+      "final_fit": false,
+      "direct_cost_drivers": [
+        {
+          "id": "B",
+          "description": "Adecuación de marco para corte PTR 3x3",
+          "direct": "9000.00"
+        },
+        {
+          "id": "H",
+          "description": "Maniobras en taller",
+          "direct": "8550.00"
+        },
+        {
+          "id": "F",
+          "description": "Refuerzo para vanos en PTR 2x2",
+          "direct": "8360.00"
+        },
+        {
+          "id": "E",
+          "description": "Corte de paredes de contenedor para vanos",
+          "direct": "7700.00"
+        },
+        {
+          "id": "G",
+          "description": "Pintura acabado mate, preparación y primer",
+          "direct": "7700.00"
+        }
+      ]
+    },
+    "compliance_analysis": {
+      "status": "REVIEW",
+      "issues": [
+        "Municipality, state and MX country required for local applicability",
+        "Use case and complete process/hazard inventory required",
+        "LOCAL-CONSTRUCTION-PC: applicability review missing",
+        "Material zone inventory not defined"
+      ],
+      "rules": [
+        {
+          "rule_id": "LOCAL-CONSTRUCTION-PC",
+          "status": "REVIEW",
+          "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+          "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+        }
+      ],
+      "materials": [],
+      "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+    },
+    "totals": {
+      "commercial_model": "standard_company",
+      "direct": "53710.00",
+      "indirect": "2685.50",
+      "finance": "0.00",
+      "risk": "0.00",
+      "cost": "56395.50",
+      "production_cost": "56395.50",
+      "sale_net": "78953.70",
+      "vat": "12632.59",
+      "sale_total": "91586.29",
+      "gross_profit": "22558.20",
+      "commission": "0.00",
+      "profit_after_commission": "22558.20",
+      "markup_on_production_cost": "0.4",
+      "margin_on_sale_net": "0.2857142857142857142857142857",
+      "retained_markup_on_cost": "0.40",
+      "rounding": "round direct lines then sale net then tax; HALF_UP",
+      "indirect_base": "53710.00",
+      "profit_basis": "full production cost"
+    },
+    "issues": [],
+    "audit": [
+      {
+        "module": "M00",
+        "status": "PASS",
+        "detail": "Version and identifiers checked"
+      },
+      {
+        "module": "M01",
+        "status": "PASS",
+        "detail": "Intake and evidence registered"
+      },
+      {
+        "module": "M02",
+        "status": "PROVISIONAL",
+        "detail": "Design recorded; runtime does not infer structure from imagery"
+      },
+      {
+        "module": "M02C",
+        "status": "REVIEW",
+        "detail": "Regulatory and material screening; no certification issued"
+      },
+      {
+        "module": "M03",
+        "status": "PASS",
+        "detail": "Quantity generators and units checked"
+      },
+      {
+        "module": "M04",
+        "status": "PASS",
+        "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+      },
+      {
+        "module": "M05",
+        "status": "PASS",
+        "detail": "Resources, purchasing and recipe totals calculated"
+      },
+      {
+        "module": "M06",
+        "status": "PASS",
+        "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+      },
+      {
+        "module": "M07",
+        "status": "PASS",
+        "detail": "Arithmetic validated; empirical precision remains unvalidated"
+      },
+      {
+        "module": "M08",
+        "status": "PROVISIONAL",
+        "detail": "Calculated data ready for agent draft; no document or external sending performed"
+      }
+    ]
+  },
+  "errors": [],
+  "provisional": true
+}

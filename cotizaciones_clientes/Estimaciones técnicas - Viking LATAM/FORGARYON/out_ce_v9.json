@@ -1,0 +1,272 @@
+{
+  "adapter": "2.3.1",
+  "core_runtime": "2.3.0",
+  "operation": "calculate",
+  "input_sha256": "f1a438bdb41a44b7e93445f985fc7a7e86eaf26aa975a0a1f0e69159331f7325",
+  "ok": true,
+  "result": {
+    "runtime": "2.3.0",
+    "project_id": "VIKING-CE-SIN-FIRE-09-1MOD",
+    "scope_version": "9",
+    "input_sha256": "5ac7eb2d860a661232564b044090bcdd1ac977c6c30e0f682fc7ef00a973e609",
+    "state": "E3",
+    "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+    "lines": [
+      {
+        "id": "A",
+        "description": "Corte del contenedor en dos partes (50% asignado a un módulo)",
+        "quantity": "5.03",
+        "unit": "ML",
+        "direct_unrounded": "1343.08828692",
+        "direct": "1343.09",
+        "resources": [
+          {
+            "id": "R_A",
+            "amount_unrounded": "1343.08828692"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "description": "Adecuación de marco para corte, PTR 3x3 (equivalente PTR 3x2) — 2 módulos",
+        "quantity": "12",
+        "unit": "ML",
+        "direct_unrounded": "3480.218676",
+        "direct": "3480.22",
+        "resources": [
+          {
+            "id": "R_B",
+            "amount_unrounded": "3480.218676"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "description": "Corte de paredes para vanos — 2 módulos",
+        "quantity": "22",
+        "unit": "ML",
+        "direct_unrounded": "5874.342408",
+        "direct": "5874.34",
+        "resources": [
+          {
+            "id": "R_E",
+            "amount_unrounded": "5874.342408"
+          }
+        ]
+      },
+      {
+        "id": "F",
+        "description": "Refuerzo para vanos, PTR 2x2 (equivalente PTR 3x2) — 2 módulos",
+        "quantity": "22",
+        "unit": "ML",
+        "direct_unrounded": "6380.400906",
+        "direct": "6380.40",
+        "resources": [
+          {
+            "id": "R_F",
+            "amount_unrounded": "6380.400906"
+          }
+        ]
+      },
+      {
+        "id": "I",
+        "description": "Estructura de anclaje de 0.99 m al contenedor (caja 0.99 x 2.44 x 2.59, PTR equivalente) — 2 módulos",
+        "quantity": "24.08",
+        "unit": "ML",
+        "direct_unrounded": "6983.63880984",
+        "direct": "6983.64",
+        "resources": [
+          {
+            "id": "R_I",
+            "amount_unrounded": "6983.63880984"
+          }
+        ]
+      },
+      {
+        "id": "J",
+        "description": "Contenedor 20 ft (50% de un contenedor, asignado a un módulo)",
+        "quantity": "0.5",
+        "unit": "PZA",
+        "direct_unrounded": "19950.0000000",
+        "direct": "19950.00",
+        "resources": [
+          {
+            "id": "R_J",
+            "amount_unrounded": "19950.0000000"
+          }
+        ]
+      },
+      {
+        "id": "K",
+        "description": "Soldadura de conexión de la estructura PTR a la estructura del contenedor (perímetro del plano de unión, supuesto) — 2 módulos",
+        "quantity": "10.06",
+        "unit": "ML",
+        "direct_unrounded": "1783.16872112",
+        "direct": "1783.17",
+        "resources": [
+          {
+            "id": "R_K",
+            "amount_unrounded": "1783.16872112"
+          }
+        ]
+      },
+      {
+        "id": "M",
+        "description": "Pintura de la estructura PTR (área = 24.08 ML x 0.254 m2/ML) — 2 módulos",
+        "quantity": "6.1163",
+        "unit": "M2",
+        "direct_unrounded": "1509.5970982993",
+        "direct": "1509.60",
+        "resources": [
+          {
+            "id": "R_M",
+            "amount_unrounded": "1509.5970982993"
+          }
+        ]
+      },
+      {
+        "id": "N",
+        "description": "Pintura exterior del contenedor (caja 42.82 m2 menos vanos 4.84 m2) — 2 módulos",
+        "quantity": "37.98",
+        "unit": "M2",
+        "direct_unrounded": "9374.04930978",
+        "direct": "9374.05",
+        "resources": [
+          {
+            "id": "R_N",
+            "amount_unrounded": "9374.04930978"
+          }
+        ]
+      }
+    ],
+    "budget_analysis": {
+      "status": "NOT_ASSESSED",
+      "stage": "preliminary",
+      "band": "0.15",
+      "reason": "client budget not provided",
+      "final_fit": false,
+      "direct_cost_drivers": [
+        {
+          "id": "J",
+          "description": "Contenedor 20 ft (50% de un contenedor, asignado a un módulo)",
+          "direct": "19950.00"
+        },
+        {
+          "id": "N",
+          "description": "Pintura exterior del contenedor (caja 42.82 m2 menos vanos 4.84 m2) — 2 módulos",
+          "direct": "9374.05"
+        },
+        {
+          "id": "I",
+          "description": "Estructura de anclaje de 0.99 m al contenedor (caja 0.99 x 2.44 x 2.59, PTR equivalente) — 2 módulos",
+          "direct": "6983.64"
+        },
+        {
+          "id": "F",
+          "description": "Refuerzo para vanos, PTR 2x2 (equivalente PTR 3x2) — 2 módulos",
+          "direct": "6380.40"
+        },
+        {
+          "id": "E",
+          "description": "Corte de paredes para vanos — 2 módulos",
+          "direct": "5874.34"
+        }
+      ]
+    },
+    "compliance_analysis": {
+      "status": "REVIEW",
+      "issues": [
+        "Municipality, state and MX country required for local applicability",
+        "Use case and complete process/hazard inventory required",
+        "LOCAL-CONSTRUCTION-PC: applicability review missing",
+        "Material zone inventory not defined"
+      ],
+      "rules": [
+        {
+          "rule_id": "LOCAL-CONSTRUCTION-PC",
+          "status": "REVIEW",
+          "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+          "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+        }
+      ],
+      "materials": [],
+      "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+    },
+    "totals": {
+      "commercial_model": "standard_company",
+      "direct": "56678.51",
+      "indirect": "2833.93",
+      "finance": "0.00",
+      "risk": "0.00",
+      "cost": "59512.44",
+      "production_cost": "59512.44",
+      "sale_net": "83317.41",
+      "vat": "13330.79",
+      "sale_total": "96648.20",
+      "gross_profit": "23804.97",
+      "commission": "0.00",
+      "profit_after_commission": "23804.97",
+      "markup_on_production_cost": "0.4000000050409632454043995561",
+      "margin_on_sale_net": "0.2857142882862057281905426489",
+      "retained_markup_on_cost": "0.4000000050409632454043995561",
+      "rounding": "round direct lines then sale net then tax; HALF_UP",
+      "indirect_base": "56678.51",
+      "profit_basis": "full production cost"
+    },
+    "issues": [],
+    "audit": [
+      {
+        "module": "M00",
+        "status": "PASS",
+        "detail": "Version and identifiers checked"
+      },
+      {
+        "module": "M01",
+        "status": "PASS",
+        "detail": "Intake and evidence registered"
+      },
+      {
+        "module": "M02",
+        "status": "PROVISIONAL",
+        "detail": "Design recorded; runtime does not infer structure from imagery"
+      },
+      {
+        "module": "M02C",
+        "status": "REVIEW",
+        "detail": "Regulatory and material screening; no certification issued"
+      },
+      {
+        "module": "M03",
+        "status": "PASS",
+        "detail": "Quantity generators and units checked"
+      },
+      {
+        "module": "M04",
+        "status": "PASS",
+        "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+      },
+      {
+        "module": "M05",
+        "status": "PASS",
+        "detail": "Resources, purchasing and recipe totals calculated"
+      },
+      {
+        "module": "M06",
+        "status": "PASS",
+        "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+      },
+      {
+        "module": "M07",
+        "status": "PASS",
+        "detail": "Arithmetic validated; empirical precision remains unvalidated"
+      },
+      {
+        "module": "M08",
+        "status": "PROVISIONAL",
+        "detail": "Calculated data ready for agent draft; no document or external sending performed"
+      }
+    ]
+  },
+  "errors": [],
+  "provisional": true
+}
