@@ -1,0 +1,163 @@
+{
+  "runtime": "2.3.0",
+  "project_id": "CE-APU-QA-APU-032",
+  "scope_version": "RESOURCE-REPLAY-0.1.0",
+  "input_sha256": "eb064abf405a532a5d30cdd72981f6e57a2fc22f00c59e71d55f4e9c0b2e95b4",
+  "state": "E3",
+  "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+  "lines": [
+    {
+      "id": "APU-032",
+      "description": "Salida sanitaria para lavabo, con tuberia de pvc de 50 mm, incluye: 1 codo, 1 tee, 1 yee reducción, de 4\"x2\", materiales, instalación, pruebas, equipo y herramienta.",
+      "quantity": "1",
+      "unit": "SAL",
+      "direct_unrounded": "837.2770",
+      "direct": "837.28",
+      "resources": [
+        {
+          "id": "APU-032-R001",
+          "amount_unrounded": "20.28"
+        },
+        {
+          "id": "APU-032-R002",
+          "amount_unrounded": "95.33"
+        },
+        {
+          "id": "APU-032-R003",
+          "amount_unrounded": "27.76"
+        },
+        {
+          "id": "APU-032-R004",
+          "amount_unrounded": "153.08"
+        },
+        {
+          "id": "APU-032-R005",
+          "amount_unrounded": "34.72"
+        },
+        {
+          "id": "APU-032-R006",
+          "amount_unrounded": "9.73"
+        },
+        {
+          "id": "APU-032-R007",
+          "amount_unrounded": "472.74"
+        },
+        {
+          "id": "APU-032-R008",
+          "amount_unrounded": "14.1822"
+        },
+        {
+          "id": "APU-032-R009",
+          "amount_unrounded": "9.4548"
+        }
+      ]
+    }
+  ],
+  "budget_analysis": {
+    "status": "NOT_ASSESSED",
+    "stage": "preliminary",
+    "band": "0.15",
+    "reason": "client budget not provided",
+    "final_fit": false,
+    "direct_cost_drivers": [
+      {
+        "id": "APU-032",
+        "description": "Salida sanitaria para lavabo, con tuberia de pvc de 50 mm, incluye: 1 codo, 1 tee, 1 yee reducción, de 4\"x2\", materiales, instalación, pruebas, equipo y herramienta.",
+        "direct": "837.28"
+      }
+    ]
+  },
+  "compliance_analysis": {
+    "status": "REVIEW",
+    "issues": [
+      "Municipality, state and MX country required for local applicability",
+      "Use case and complete process/hazard inventory required",
+      "LOCAL-CONSTRUCTION-PC: applicability review missing",
+      "Material zone inventory not defined"
+    ],
+    "rules": [
+      {
+        "rule_id": "LOCAL-CONSTRUCTION-PC",
+        "status": "REVIEW",
+        "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+        "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+      }
+    ],
+    "materials": [],
+    "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+  },
+  "totals": {
+    "commercial_model": "standard_company",
+    "direct": "837.28",
+    "indirect": "0.00",
+    "finance": "0.00",
+    "risk": "0.00",
+    "cost": "837.28",
+    "production_cost": "837.28",
+    "sale_net": "1172.19",
+    "vat": "187.55",
+    "sale_total": "1359.74",
+    "gross_profit": "334.91",
+    "commission": "0.00",
+    "profit_after_commission": "334.91",
+    "markup_on_production_cost": "0.39999761131282247276896617618956621441",
+    "margin_on_sale_net": "0.28571306699425860995231148533940743395",
+    "retained_markup_on_cost": "0.39999761131282247276896617618956621441",
+    "rounding": "round direct lines then sale net then tax; HALF_UP",
+    "indirect_base": "837.28",
+    "profit_basis": "full production cost"
+  },
+  "issues": [],
+  "audit": [
+    {
+      "module": "M00",
+      "status": "PASS",
+      "detail": "Version and identifiers checked"
+    },
+    {
+      "module": "M01",
+      "status": "PASS",
+      "detail": "Intake and evidence registered"
+    },
+    {
+      "module": "M02",
+      "status": "PROVISIONAL",
+      "detail": "Design recorded; runtime does not infer structure from imagery"
+    },
+    {
+      "module": "M02C",
+      "status": "REVIEW",
+      "detail": "Regulatory and material screening; no certification issued"
+    },
+    {
+      "module": "M03",
+      "status": "PASS",
+      "detail": "Quantity generators and units checked"
+    },
+    {
+      "module": "M04",
+      "status": "PASS",
+      "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+    },
+    {
+      "module": "M05",
+      "status": "PASS",
+      "detail": "Resources, purchasing and recipe totals calculated"
+    },
+    {
+      "module": "M06",
+      "status": "PASS",
+      "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+    },
+    {
+      "module": "M07",
+      "status": "PASS",
+      "detail": "Arithmetic validated; empirical precision remains unvalidated"
+    },
+    {
+      "module": "M08",
+      "status": "PROVISIONAL",
+      "detail": "Calculated data ready for agent draft; no document or external sending performed"
+    }
+  ]
+}

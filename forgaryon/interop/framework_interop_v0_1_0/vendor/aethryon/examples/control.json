@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "core_version": "0.1.0",
+  "evidence_cutoff": "2026-10-28T23:59:59Z",
+  "source_manifest_sha256": "4f3d482233ea0cbef6bdfce364d4780bd6ffb066d52266c2319b8241ab04ba26",
+  "executor": {
+    "provider": "synthetic_fixture",
+    "model": null,
+    "configuration_status": "not_applicable"
+  },
+  "evidence": [
+    {
+      "id": "SYNTH-1",
+      "source_reference": "synthetic case from core v2 example",
+      "source_group": "SYNTHETIC",
+      "causal_group": "SYNTHETIC",
+      "status": "estimated",
+      "fact_date": "2026-10-01T00:00:00Z",
+      "publication_date": "2026-10-01T00:00:00Z",
+      "available_at": "2026-10-01T00:00:00Z",
+      "method": "Synthetic arithmetic control",
+      "assumptions": [
+        "Not real-world evidence; no predictive validation"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "sas-critical-opacity",
+      "op": "sas",
+      "args": {
+        "sqs": 10,
+        "oryon_level": 3,
+        "momentum_real": 2,
+        "nox": 1,
+        "transmission": 2
+      },
+      "evidence_ids": [
+        "SYNTH-1"
+      ]
+    },
+    {
+      "id": "trade-k8-example",
+      "op": "trade",
+      "args": {
+        "quantity": 2,
+        "entry": 50,
+        "stop_exit": 48,
+        "target_exit": 55,
+        "commission": ".0025",
+        "vat": ".16",
+        "fixed_buy": 0,
+        "fixed_sell": 0
+      },
+      "synthetic": true,
+      "assumptions": [
+        "K8 section 9 synthetic example"
+      ]
+    }
+  ]
+}

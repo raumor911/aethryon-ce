@@ -1,0 +1,649 @@
+{
+  "bridge_version": "0.1.0",
+  "policy_version": "AF-INTEROP-0.1.0",
+  "schema_version": "1.0.0",
+  "run_id": "ATSA-OFFICE-ARCHIVE-40FT-20261016-R1",
+  "revision": 1,
+  "previous_result_sha256": null,
+  "input_sha256": "e89f37d71522e20ce242ea3d44fbd59a46e37a2e64019e1e1ddbe6304870be5d",
+  "package_lock_sha256": "f3f85104bae76d853585d73ec0086ce91adb2f2d10246b00baf497a624e34eb2",
+  "runtime": {
+    "implementation": "cpython",
+    "python": "3.9.6"
+  },
+  "case_kind": "synthetic",
+  "state": "REVIEW",
+  "reasons": [
+    "Gate pending: evidence_sufficiency",
+    "Gate pending: scope_integrity",
+    "Gate pending: technical_constraints",
+    "Native FORGARYON not E5",
+    "Review pending: causal",
+    "Review pending: empirical",
+    "Review pending: mathematical",
+    "Review pending: strategic"
+  ],
+  "aethryon": {
+    "core_version": "0.1.0",
+    "schema_version": "1.0.0",
+    "input_sha256": "80f737ed79ba949dc2f81230b4ae1241e5a7dbdb0b011dd19748610caaeb3798",
+    "code_sha256": "81eba39503953c5a80fd934935df57da28bca187a98fc6d64029ef83c5191673",
+    "source_manifest_sha256": "4f3d482233ea0cbef6bdfce364d4780bd6ffb066d52266c2319b8241ab04ba26",
+    "arithmetic": {
+      "precision": 50,
+      "rounding": "ROUND_HALF_EVEN",
+      "representation": "decimal strings"
+    },
+    "results": [
+      {
+        "id": "sas-critical-opacity",
+        "op": "sas",
+        "evidence_ids": [
+          "ATSA-PDF"
+        ],
+        "status": "calculated",
+        "value": {
+          "sas": "19",
+          "attention_priority": "prioridad_critica",
+          "avi": 5,
+          "momentum_reliable": "1.8",
+          "critical_opacity": false,
+          "evidence_sufficiency": null,
+          "external_action_authorized": false
+        }
+      }
+    ],
+    "external_action_authorized": false,
+    "result_sha256": "4fc072fbe1131aa090790eb6c8d40393cfec0c8ac7cd2f3a5f80175c3d597b17"
+  },
+  "execution_plan": {
+    "schema_version": "1.0.0",
+    "policy_version": "AF-INTEROP-0.1.0",
+    "project_id": "ATSA-OFFICE-ARCHIVE-40FT-20261016",
+    "request_sha256": "e89f37d71522e20ce242ea3d44fbd59a46e37a2e64019e1e1ddbe6304870be5d",
+    "oryon_level": 3,
+    "review_depth": "standard",
+    "field_bindings": [],
+    "modules": [
+      {
+        "id": "M00",
+        "depends_on": [],
+        "status": "planned"
+      },
+      {
+        "id": "M01",
+        "depends_on": [
+          "M00"
+        ],
+        "status": "planned"
+      },
+      {
+        "id": "M02",
+        "depends_on": [
+          "M01"
+        ],
+        "status": "planned"
+      },
+      {
+        "id": "M02C",
+        "depends_on": [
+          "M01",
+          "M02"
+        ],
+        "status": "planned"
+      },
+      {
+        "id": "M03",
+        "depends_on": [
+          "M02",
+          "M02C"
+        ],
+        "status": "planned"
+      },
+      {
+        "id": "M04",
+        "depends_on": [
+          "M01",
+          "M03",
+          "M02C"
+        ],
+        "status": "planned"
+      },
+      {
+        "id": "M05",
+        "depends_on": [
+          "M03",
+          "M04"
+        ],
+        "status": "planned"
+      },
+      {
+        "id": "M06",
+        "depends_on": [
+          "M05"
+        ],
+        "status": "planned"
+      },
+      {
+        "id": "M07",
+        "depends_on": [
+          "M06"
+        ],
+        "status": "planned"
+      },
+      {
+        "id": "M08",
+        "depends_on": [
+          "M07",
+          "M02C"
+        ],
+        "status": "planned"
+      }
+    ],
+    "omitted": [
+      {
+        "id": "M09",
+        "reason": "No reconciled actuals in this request"
+      },
+      {
+        "id": "M10",
+        "reason": "Separate Report Studio renderer; handoff only"
+      }
+    ],
+    "external_action_authorized": false
+  },
+  "forgaryon_project_sha256": "19a6e5c6a2aaf59919b66fec187567b78502007d058f8a9ac7033f76e9059091",
+  "forgaryon": {
+    "adapter": "2.3.1",
+    "core_runtime": "2.3.0",
+    "operation": "calculate",
+    "input_sha256": "c5f79aceca61f3424cb635cccba4f7c3852bfbb12f66f05adc9d9c39956966da",
+    "ok": true,
+    "result": {
+      "runtime": "2.3.0",
+      "project_id": "ATSA-OFFICE-ARCHIVE-40FT-20261016",
+      "scope_version": "ATSA-HISTORICAL-REGRESSION-1",
+      "input_sha256": "19a6e5c6a2aaf59919b66fec187567b78502007d058f8a9ac7033f76e9059091",
+      "state": "E3",
+      "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+      "lines": [
+        {
+          "id": "CONT",
+          "description": "CONT",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "56100",
+          "direct": "56100.00",
+          "resources": [
+            {
+              "id": "R-CONT",
+              "amount_unrounded": "56100"
+            }
+          ]
+        },
+        {
+          "id": "H01",
+          "description": "H01",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "2906.18",
+          "direct": "2906.18",
+          "resources": [
+            {
+              "id": "R-H01",
+              "amount_unrounded": "2906.18"
+            }
+          ]
+        },
+        {
+          "id": "H02",
+          "description": "H02",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "4738.30",
+          "direct": "4738.30",
+          "resources": [
+            {
+              "id": "R-H02",
+              "amount_unrounded": "4738.30"
+            }
+          ]
+        },
+        {
+          "id": "H03",
+          "description": "H03",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "3186.31",
+          "direct": "3186.31",
+          "resources": [
+            {
+              "id": "R-H03",
+              "amount_unrounded": "3186.31"
+            }
+          ]
+        },
+        {
+          "id": "H04",
+          "description": "H04",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "4242.55",
+          "direct": "4242.55",
+          "resources": [
+            {
+              "id": "R-H04",
+              "amount_unrounded": "4242.55"
+            }
+          ]
+        },
+        {
+          "id": "H05",
+          "description": "H05",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "2632.80",
+          "direct": "2632.80",
+          "resources": [
+            {
+              "id": "R-H05",
+              "amount_unrounded": "2632.80"
+            }
+          ]
+        },
+        {
+          "id": "MP01",
+          "description": "MP01",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "20161.10",
+          "direct": "20161.10",
+          "resources": [
+            {
+              "id": "R-MP01",
+              "amount_unrounded": "20161.10"
+            }
+          ]
+        },
+        {
+          "id": "MP03",
+          "description": "MP03",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "3075.85",
+          "direct": "3075.85",
+          "resources": [
+            {
+              "id": "R-MP03",
+              "amount_unrounded": "3075.85"
+            }
+          ]
+        },
+        {
+          "id": "IE01",
+          "description": "IE01",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "3877.60",
+          "direct": "3877.60",
+          "resources": [
+            {
+              "id": "R-IE01",
+              "amount_unrounded": "3877.60"
+            }
+          ]
+        },
+        {
+          "id": "IE02",
+          "description": "IE02",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "545.61",
+          "direct": "545.61",
+          "resources": [
+            {
+              "id": "R-IE02",
+              "amount_unrounded": "545.61"
+            }
+          ]
+        },
+        {
+          "id": "IE03",
+          "description": "IE03",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "4189.50",
+          "direct": "4189.50",
+          "resources": [
+            {
+              "id": "R-IE03",
+              "amount_unrounded": "4189.50"
+            }
+          ]
+        },
+        {
+          "id": "IE05",
+          "description": "IE05",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "798.92",
+          "direct": "798.92",
+          "resources": [
+            {
+              "id": "R-IE05",
+              "amount_unrounded": "798.92"
+            }
+          ]
+        },
+        {
+          "id": "IE06",
+          "description": "IE06",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "3337.61",
+          "direct": "3337.61",
+          "resources": [
+            {
+              "id": "R-IE06",
+              "amount_unrounded": "3337.61"
+            }
+          ]
+        },
+        {
+          "id": "AA01",
+          "description": "AA01",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "11458.05",
+          "direct": "11458.05",
+          "resources": [
+            {
+              "id": "R-AA01",
+              "amount_unrounded": "11458.05"
+            }
+          ]
+        },
+        {
+          "id": "AC02",
+          "description": "AC02",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "20262.42",
+          "direct": "20262.42",
+          "resources": [
+            {
+              "id": "R-AC02",
+              "amount_unrounded": "20262.42"
+            }
+          ]
+        },
+        {
+          "id": "AC03",
+          "description": "AC03",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "446.58",
+          "direct": "446.58",
+          "resources": [
+            {
+              "id": "R-AC03",
+              "amount_unrounded": "446.58"
+            }
+          ]
+        },
+        {
+          "id": "AC04",
+          "description": "AC04",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "3751.38",
+          "direct": "3751.38",
+          "resources": [
+            {
+              "id": "R-AC04",
+              "amount_unrounded": "3751.38"
+            }
+          ]
+        },
+        {
+          "id": "AC06",
+          "description": "AC06",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "7407.75",
+          "direct": "7407.75",
+          "resources": [
+            {
+              "id": "R-AC06",
+              "amount_unrounded": "7407.75"
+            }
+          ]
+        },
+        {
+          "id": "CAN01",
+          "description": "CAN01",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "5168",
+          "direct": "5168.00",
+          "resources": [
+            {
+              "id": "R-CAN01",
+              "amount_unrounded": "5168"
+            }
+          ]
+        },
+        {
+          "id": "CAN02",
+          "description": "CAN02",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "13440",
+          "direct": "13440.00",
+          "resources": [
+            {
+              "id": "R-CAN02",
+              "amount_unrounded": "13440"
+            }
+          ]
+        },
+        {
+          "id": "LOAD",
+          "description": "LOAD",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "1600",
+          "direct": "1600.00",
+          "resources": [
+            {
+              "id": "R-LOAD",
+              "amount_unrounded": "1600"
+            }
+          ]
+        },
+        {
+          "id": "TRUCK",
+          "description": "TRUCK",
+          "quantity": "1",
+          "unit": "item",
+          "direct_unrounded": "29500",
+          "direct": "29500.00",
+          "resources": [
+            {
+              "id": "R-TRUCK",
+              "amount_unrounded": "29500"
+            }
+          ]
+        }
+      ],
+      "budget_analysis": {
+        "status": "ABOVE_BAND",
+        "stage": "preliminary",
+        "budget_basis": "gross",
+        "client_budget": "266986.11",
+        "calculated_price": "342084.32",
+        "difference": "75098.21",
+        "over_budget": true,
+        "gap": "75098.21",
+        "deviation": "0.2812813370703067661459991308",
+        "band": "0.15",
+        "lower_bound": "226938.19",
+        "upper_bound": "307034.03",
+        "above_band_amount": "35050.29",
+        "final_fit": false,
+        "requires_budget_acceptance": true,
+        "precision_status": "separate from budget fit; predictive precision unvalidated",
+        "rule": "Do not lower price, pad cheaper scopes or reduce 40 percent markup to fit.",
+        "direct_cost_drivers": [
+          {
+            "id": "CONT",
+            "description": "CONT",
+            "direct": "56100.00"
+          },
+          {
+            "id": "TRUCK",
+            "description": "TRUCK",
+            "direct": "29500.00"
+          },
+          {
+            "id": "AC02",
+            "description": "AC02",
+            "direct": "20262.42"
+          },
+          {
+            "id": "MP01",
+            "description": "MP01",
+            "direct": "20161.10"
+          },
+          {
+            "id": "CAN02",
+            "description": "CAN02",
+            "direct": "13440.00"
+          }
+        ]
+      },
+      "compliance_analysis": {
+        "status": "REVIEW",
+        "issues": [
+          "Municipality, state and MX country required for local applicability",
+          "Use case and complete process/hazard inventory required",
+          "NOM-001-SEDE-2012: applicability review missing",
+          "NOM-002-STPS-2010: applicability review missing",
+          "LOCAL-CONSTRUCTION-PC: applicability review missing",
+          "Material zone inventory not defined"
+        ],
+        "rules": [
+          {
+            "rule_id": "NOM-001-SEDE-2012",
+            "status": "REVIEW",
+            "source": "https://platiica.economia.gob.mx/normalizacion/NOM-001-SEDE-2012/",
+            "scope_note": "Official registry shows vigente on 2026-10-28; electrical design and verification by competent parties."
+          },
+          {
+            "rule_id": "NOM-002-STPS-2010",
+            "status": "REVIEW",
+            "source": "https://dof.gob.mx/normasOficiales/4228/stps/stps.htm",
+            "scope_note": "Applies to workplaces; required measures depend on risk classification and site context."
+          },
+          {
+            "rule_id": "LOCAL-CONSTRUCTION-PC",
+            "status": "REVIEW",
+            "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+            "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+          }
+        ],
+        "materials": [],
+        "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+      },
+      "totals": {
+        "commercial_model": "standard_company",
+        "direct": "202826.51",
+        "indirect": "6082.15",
+        "finance": "1734.40",
+        "risk": "0.00",
+        "cost": "210643.06",
+        "production_cost": "210643.06",
+        "sale_net": "294900.28",
+        "vat": "47184.04",
+        "sale_total": "342084.32",
+        "gross_profit": "84257.22",
+        "commission": "0.00",
+        "profit_after_commission": "84257.22",
+        "markup_on_production_cost": "0.3999999766728553412293100009",
+        "margin_on_sale_net": "0.2857142738126810982381002198",
+        "retained_markup_on_cost": "0.3999999766728553412293100009",
+        "rounding": "round direct lines then sale net then tax; HALF_UP",
+        "indirect_base": "115626.51",
+        "profit_basis": "full production cost",
+        "budget_gap": "75098.21"
+      },
+      "issues": [],
+      "audit": [
+        {
+          "module": "M00",
+          "status": "PASS",
+          "detail": "Version and identifiers checked"
+        },
+        {
+          "module": "M01",
+          "status": "PASS",
+          "detail": "Intake and evidence registered"
+        },
+        {
+          "module": "M02",
+          "status": "PROVISIONAL",
+          "detail": "Design recorded; runtime does not infer structure from imagery"
+        },
+        {
+          "module": "M02C",
+          "status": "REVIEW",
+          "detail": "Regulatory and material screening; no certification issued"
+        },
+        {
+          "module": "M03",
+          "status": "PASS",
+          "detail": "Quantity generators and units checked"
+        },
+        {
+          "module": "M04",
+          "status": "PASS",
+          "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+        },
+        {
+          "module": "M05",
+          "status": "PASS",
+          "detail": "Resources, purchasing and recipe totals calculated"
+        },
+        {
+          "module": "M06",
+          "status": "PASS",
+          "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+        },
+        {
+          "module": "M07",
+          "status": "PASS",
+          "detail": "Arithmetic validated; empirical precision remains unvalidated"
+        },
+        {
+          "module": "M08",
+          "status": "PROVISIONAL",
+          "detail": "Calculated data ready for agent draft; no document or external sending performed"
+        }
+      ]
+    },
+    "errors": [],
+    "provisional": true
+  },
+  "report_handoff": {
+    "module": "M10",
+    "renderer_executed": false,
+    "client_document": null,
+    "internal_result_sha256": "6f08880191d2e9bb9f9b40308f2fdc29374092a2de7f7cf48a8c8d014fe9c4aa",
+    "candidate": "M10-A",
+    "release_eligible": false,
+    "client_payload_generated": false,
+    "note": "Native result is INTERNAL; M10 must project commercial fields and verify layout."
+  },
+  "external_action_authorized": false,
+  "result_sha256": "173c90722e91fef87881c4fe635b8ba80e5053fadadbb381be4bf65dc132c462"
+}

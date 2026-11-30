@@ -1,0 +1,277 @@
+{
+  "version": "2.3.1",
+  "core_version": "2.3.0",
+  "edition": "full-zip",
+  "files": [
+    {
+      "path": "AGENT_PROTOCOL.md",
+      "sha256": "8cccd2e6a2b23b12ef30acf2e22ac3a415a2fd852fb85aa81dc20ce5a6a61305",
+      "bytes": 4232
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "b1e21ff0472b3523c19dca5bf4fe2729c547b131b1cf7290f4f90e6a0df22a13",
+      "bytes": 2046
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "be0cf7252308f32cb76381f1c8822eee17b076523315a2a4c8f72b501d452920",
+      "bytes": 3079
+    },
+    {
+      "path": "FORGARYON_OS_Framework_v2_0.docx",
+      "sha256": "81542da5a1de8027ed228ca9d9c772f6528fcf8e375dc07f56a412705effbbc6",
+      "bytes": 49838
+    },
+    {
+      "path": "FORGARYON_OS_metodologia_v1_2.docx",
+      "sha256": "11bc53779738cec95e947988682c8d35994afd1b9e5810b4364f224d969d36f4",
+      "bytes": 60071
+    },
+    {
+      "path": "FORGARYON_OS_v2_1_Calibracion_y_politica_40.docx",
+      "sha256": "82968ec6500077dc9f33db94d78fd74c022f8b5b10fb9ac5189b245fda29417d",
+      "bytes": 45160
+    },
+    {
+      "path": "FORGARYON_OS_v2_2_Presupuesto_y_alternativas.docx",
+      "sha256": "6bddd7e80c29e224fd0ecb4eaefce4488498fb174fd249c4d31b87ee6dd2a35b",
+      "bytes": 42869
+    },
+    {
+      "path": "FORGARYON_OS_v2_3_Cumplimiento_y_materiales.docx",
+      "sha256": "1a80a2c98e14be7db6c469ab118abb09bebd3d3339332448075fa7891b7ede6b",
+      "bytes": 42934
+    },
+    {
+      "path": "START_HERE.md",
+      "sha256": "7d431a2e2b4a86d540eb2186e687959291e7a19817ab8dde7d51b8e257db002e",
+      "bytes": 3620
+    },
+    {
+      "path": "USAR_EN_CLAUDE.md",
+      "sha256": "205230db4f155af6c72b2e7204bb5d80d0bc5241b05b58591d6c418ee1c2e4b0",
+      "bytes": 5817
+    },
+    {
+      "path": "VERIFICATION.json",
+      "sha256": "cf443edb8b4a5d9da71e8a177df20e911ef9820389096bff57dcdf485c83fdf4",
+      "bytes": 550
+    },
+    {
+      "path": "budget.py",
+      "sha256": "dc2dc8e7fddbdf96ae6e90bea0cc66b1ede970de46730f1048bf82f368696f30",
+      "bytes": 3032
+    },
+    {
+      "path": "budget_examples/alternative_comparison.json",
+      "sha256": "2b4f1935f331fc638555bcd94ba05c884836377807d13b536221d7beea87f145",
+      "bytes": 8585
+    },
+    {
+      "path": "budget_examples/alternative_project.json",
+      "sha256": "1cd6c6549afb61f7112c79ef911bb4e76f13ed156b7d575aa86057d14fbc14bd",
+      "bytes": 17146
+    },
+    {
+      "path": "budget_examples/base_project.json",
+      "sha256": "884aed20c7331cb963d6d27a317ba196ff4548c9eae84532f8428745c7684f75",
+      "bytes": 17847
+    },
+    {
+      "path": "budget_examples/base_result.json",
+      "sha256": "71c97a2d59b31747465c7ef5eabd29189417de412ba9decd91235d9f66522d71",
+      "bytes": 6741
+    },
+    {
+      "path": "calibration/before_project.json",
+      "sha256": "f4e278d1187c0e98016bf63aa77423eaec4d77b107774740524bcb10c735431a",
+      "bytes": 17520
+    },
+    {
+      "path": "calibration/before_result.json",
+      "sha256": "8f53bb7f1215fc82d7ab9013bd0ff394ada21f805ffa54ca1ac6dfd811a12c3e",
+      "bytes": 5399
+    },
+    {
+      "path": "calibration/calibration_report.json",
+      "sha256": "3d165a316d1850925e7deaca987d1e83653cc1b6d50da7474dde9e8e874e7322",
+      "bytes": 6456
+    },
+    {
+      "path": "calibration/company40_project.json",
+      "sha256": "4051f8d671034a92c8d35c551f0a78b385f0d66c6ecdb2c589ea57174f5f36a4",
+      "bytes": 17576
+    },
+    {
+      "path": "calibration/company40_result.json",
+      "sha256": "831e3dfa86851a2e5997bcf1903659104b6149b75230d3f4e16cd9d48043b585",
+      "bytes": 5396
+    },
+    {
+      "path": "calibration/historical_project.json",
+      "sha256": "7469444bf53ce5c88c2ca9290a7c3bf5ac4aece06822c7e614963210f17e98f3",
+      "bytes": 17528
+    },
+    {
+      "path": "calibration/historical_result.json",
+      "sha256": "0c9793a0ee0eb7c1b981c41cf54475bb1f7423f8dc40c74dc684dc750bbfdbca",
+      "bytes": 5399
+    },
+    {
+      "path": "calibration/line_comparison.csv",
+      "sha256": "5c0e4ce3798cc786d973518302cb0652b1045e6c5aa30cd49aa1aaa44b524f78",
+      "bytes": 1086
+    },
+    {
+      "path": "claude_examples/backtest.json",
+      "sha256": "c22d0986e6087e4cb4e157d9c6f0c3cfaae1ac27e5bc9bf0a29b06523e2fccd2",
+      "bytes": 150
+    },
+    {
+      "path": "claude_examples/cashflow.json",
+      "sha256": "da4111a1632bbc189e3d2449d779ffcf3fb73f8eaaa382aa61830dd4d6a834f3",
+      "bytes": 121
+    },
+    {
+      "path": "claude_examples/electrical.json",
+      "sha256": "a53e612e348e62e79448dfdc19725517ee2d1e34b3b30a8968ee115ff15fcd76",
+      "bytes": 197
+    },
+    {
+      "path": "claude_examples/quantity.json",
+      "sha256": "605afdfa82a838d73d872db29fa34d98e8448197cb8c6777bf23e43aaf6cc9a6",
+      "bytes": 81
+    },
+    {
+      "path": "claude_tools.json",
+      "sha256": "42df16174e31da8bbb8baa773dc29a813d1fe1405dd421bd8f359a14253b5e06",
+      "bytes": 1260
+    },
+    {
+      "path": "commercial.py",
+      "sha256": "d8c278776eff7394055b1e9bafd8616992afc339131522541fa60702fb066cea",
+      "bytes": 3546
+    },
+    {
+      "path": "company_policy.json",
+      "sha256": "ca8c41689fb71224dfc89e45aaf7de22c6cf829cc085819b28518717f228ab7a",
+      "bytes": 1484
+    },
+    {
+      "path": "compliance.py",
+      "sha256": "b9c6c875159c3bc950aa0eee06e5b26fc61e7e74f6ae74831cd23973da421fa5",
+      "bytes": 7007
+    },
+    {
+      "path": "compliance_examples/cafe_project.json",
+      "sha256": "f6db0c24582d168469ea11dc3dd1797e94a10b500797d12d499f49090f33c2a9",
+      "bytes": 18396
+    },
+    {
+      "path": "compliance_examples/cafe_result.json",
+      "sha256": "8b0516a1acbe383a2a744f7c7a6695d565da90c062027f31d1ebd205a04070aa",
+      "bytes": 9074
+    },
+    {
+      "path": "data/CE_catalogo_cotizador_parametrico_v01.xlsx",
+      "sha256": "faa416ccbe1fa604b5042bc1cc534fab3d1347a743f57736c67cc0db4fcf5a3a",
+      "bytes": 277779
+    },
+    {
+      "path": "data/historical_catalog.json",
+      "sha256": "454613cfa579874cccec8dd6ab1ed849afc96bbc308e0150c236b75593031923",
+      "bytes": 309484
+    },
+    {
+      "path": "engine.py",
+      "sha256": "b23b3b5cced1bb62577274c8253ccda425c3729712cb4da9c7e2cf0c1bd9ce99",
+      "bytes": 13413
+    },
+    {
+      "path": "examples/project.json",
+      "sha256": "c6bf86abb5a3937256eed054ff62db6a0784b44019262c9951e9d0d67a1dce59",
+      "bytes": 5518
+    },
+    {
+      "path": "examples/result.json",
+      "sha256": "d04d41ef948e3e953bdf3881b34071facdb2159ebd0335375972635a60599d6f",
+      "bytes": 12222
+    },
+    {
+      "path": "examples/scenarios.json",
+      "sha256": "b66ceef3b8d80dc43af306df800bc03a010bb302cdac9446ba718ec42b54b26b",
+      "bytes": 344
+    },
+    {
+      "path": "execution_plan.template.json",
+      "sha256": "d447105465966b6a76017f0daad3ef1abfbb26c60d924ac7e2dfd7a5ae7e6bc8",
+      "bytes": 1934
+    },
+    {
+      "path": "forgaryon_claude.py",
+      "sha256": "4c93a69c7d29b332aeaee4e4504def9dd6c4cdd92f97f9351f1ef720b5eaf202",
+      "bytes": 8114
+    },
+    {
+      "path": "instalar_forgaryon.py",
+      "sha256": "68bb2b634d54ca68376fc41fa767742ab8dc77b46ee50e8e811e33aa8ca8df90",
+      "bytes": 1525
+    },
+    {
+      "path": "math_tools.py",
+      "sha256": "4b2cbfe74f4b08c73828ed3ac5c8a7e66db72c9e21fdc35e4051983e708eba73",
+      "bytes": 2348
+    },
+    {
+      "path": "modules.json",
+      "sha256": "4bfa9fd50b70315272ddd8700fe8b9a158a1eb39e9f6874e66caedee88a09a22",
+      "bytes": 4276
+    },
+    {
+      "path": "project.schema.json",
+      "sha256": "49b17dbd9953703c0bb0e0bf398a311a6c9413bbd1d41f1b53cd8cd509ced93f",
+      "bytes": 3442
+    },
+    {
+      "path": "regulatory_rules.json",
+      "sha256": "bd5f73cb5345b481a4435a0850c6f62446a47f378748ab41e60c20af4da93df9",
+      "bytes": 1842
+    },
+    {
+      "path": "test_budget.py",
+      "sha256": "5fb73673335269aef9e2ad72f060456a9a85dbb06ac0023352793d91b119d0ed",
+      "bytes": 3066
+    },
+    {
+      "path": "test_calibration.py",
+      "sha256": "e7b9eb6ce435c774b4e5e87ec95212156665e512f96f7762fbbe2d15b0148809",
+      "bytes": 2324
+    },
+    {
+      "path": "test_claude_adapter.py",
+      "sha256": "1ba9c12c2020e1538bcee2ba93b5b2c0c8a2a1f083dd082a1d2f304960a9ea87",
+      "bytes": 3845
+    },
+    {
+      "path": "test_compliance.py",
+      "sha256": "565c91b33d35820dc2cb1362d55d9504e929f7abe39d2aad4427d9f4d7350086",
+      "bytes": 5029
+    },
+    {
+      "path": "test_engine.py",
+      "sha256": "c6d7f3fdb729144aac3de61f6a933a9a3204b66e707474894f848b730f8c294a",
+      "bytes": 5414
+    },
+    {
+      "path": "test_math_tools.py",
+      "sha256": "60e6e2d0eb2563ed2cdad0e7d4bec2776db19610d127fc19ab26d0bf0c1adcf5",
+      "bytes": 1247
+    },
+    {
+      "path": "tool_dispatch.py",
+      "sha256": "c3cc4f627e607c8513af6913efc9fad3dfc53b6e09a5dd390ffd3303363ece1a",
+      "bytes": 477
+    }
+  ]
+}

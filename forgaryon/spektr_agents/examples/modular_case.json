@@ -1,0 +1,23 @@
+{
+  "schema_version": "SPEKTR-CASE-0.2.0",
+  "case_id": "SPEKTR-DEMO-ARCHITECTURE_MODULAR",
+  "domain": "architecture_modular",
+  "objective": "Crear una capacidad operativa verificable sin presupuesto ni precios inventados",
+  "site_or_environment": "Ejemplo sintético no autorizado para obra ni despliegue real",
+  "evidence_cutoff": "2026-10-31T00:00:00Z",
+  "evidence_refs": [
+    "E-DEMO"
+  ],
+  "requirements_source_refs": [
+    "E-DEMO"
+  ],
+  "constraints": [
+    {
+      "id": "C-DEMO",
+      "description": "No inferir cantidades ni presupuestos desconocidos",
+      "status": "known"
+    }
+  ],
+  "llm_input_text": "Extraer objetivos, necesidades, requisitos, componentes y alternativas; proponer sin validar ni cotizar.",
+  "external_action_authorized": false
+}

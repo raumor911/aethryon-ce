@@ -1,0 +1,171 @@
+{
+  "runtime": "2.3.0",
+  "project_id": "CE-APU-QA-APU-025",
+  "scope_version": "RESOURCE-REPLAY-0.1.0",
+  "input_sha256": "f19a63020da44085ead42b3429c30ecc423efc9088c4b6b698e0bb3eb7f550f8",
+  "state": "E3",
+  "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+  "lines": [
+    {
+      "id": "APU-025",
+      "description": "Lambrin de mdf melaminico color blanco de 12 mm. de espesor, compuesto por 1 paneles de mdf de 12 mm. de espesor, bastidor armado a base canes de madera 6.3 cm. de ancho, @ 0.61 m. de separación,, fijados con angulos de 1 1/2\" x 1 1/2\" de 1/8 de espesor, soldado a lamina de contenedor, incluye: materiales, mano de obra, equipo y herramienta.",
+      "quantity": "1",
+      "unit": "M2",
+      "direct_unrounded": "443.71170771690187277898335315101070",
+      "direct": "443.71",
+      "resources": [
+        {
+          "id": "APU-025-R001",
+          "amount_unrounded": "180.13468013468011845"
+        },
+        {
+          "id": "APU-025-R002",
+          "amount_unrounded": "23.750"
+        },
+        {
+          "id": "APU-025-R003",
+          "amount_unrounded": "6.01293103448275905"
+        },
+        {
+          "id": "APU-025-R004",
+          "amount_unrounded": "2.28"
+        },
+        {
+          "id": "APU-025-R005",
+          "amount_unrounded": "2.82401902497027377898335315101070"
+        },
+        {
+          "id": "APU-025-R006",
+          "amount_unrounded": "3.828"
+        },
+        {
+          "id": "APU-025-R007",
+          "amount_unrounded": "12.2950819672131150"
+        },
+        {
+          "id": "APU-025-R008",
+          "amount_unrounded": "24.30555555555560650"
+        },
+        {
+          "id": "APU-025-R009",
+          "amount_unrounded": "177.624"
+        },
+        {
+          "id": "APU-025-R010",
+          "amount_unrounded": "5.32872"
+        },
+        {
+          "id": "APU-025-R011",
+          "amount_unrounded": "5.32872"
+        }
+      ]
+    }
+  ],
+  "budget_analysis": {
+    "status": "NOT_ASSESSED",
+    "stage": "preliminary",
+    "band": "0.15",
+    "reason": "client budget not provided",
+    "final_fit": false,
+    "direct_cost_drivers": [
+      {
+        "id": "APU-025",
+        "description": "Lambrin de mdf melaminico color blanco de 12 mm. de espesor, compuesto por 1 paneles de mdf de 12 mm. de espesor, bastidor armado a base canes de madera 6.3 cm. de ancho, @ 0.61 m. de separación,, fijados con angulos de 1 1/2\" x 1 1/2\" de 1/8 de espesor, soldado a lamina de contenedor, incluye: materiales, mano de obra, equipo y herramienta.",
+        "direct": "443.71"
+      }
+    ]
+  },
+  "compliance_analysis": {
+    "status": "REVIEW",
+    "issues": [
+      "Municipality, state and MX country required for local applicability",
+      "Use case and complete process/hazard inventory required",
+      "LOCAL-CONSTRUCTION-PC: applicability review missing",
+      "Material zone inventory not defined"
+    ],
+    "rules": [
+      {
+        "rule_id": "LOCAL-CONSTRUCTION-PC",
+        "status": "REVIEW",
+        "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+        "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+      }
+    ],
+    "materials": [],
+    "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+  },
+  "totals": {
+    "commercial_model": "standard_company",
+    "direct": "443.71",
+    "indirect": "0.00",
+    "finance": "0.00",
+    "risk": "0.00",
+    "cost": "443.71",
+    "production_cost": "443.71",
+    "sale_net": "621.19",
+    "vat": "99.39",
+    "sale_total": "720.58",
+    "gross_profit": "177.48",
+    "commission": "0.00",
+    "profit_after_commission": "177.48",
+    "markup_on_production_cost": "0.39999098510288251335331635527709540015",
+    "margin_on_sale_net": "0.28570968624736393052045267953444195818",
+    "retained_markup_on_cost": "0.39999098510288251335331635527709540015",
+    "rounding": "round direct lines then sale net then tax; HALF_UP",
+    "indirect_base": "443.71",
+    "profit_basis": "full production cost"
+  },
+  "issues": [],
+  "audit": [
+    {
+      "module": "M00",
+      "status": "PASS",
+      "detail": "Version and identifiers checked"
+    },
+    {
+      "module": "M01",
+      "status": "PASS",
+      "detail": "Intake and evidence registered"
+    },
+    {
+      "module": "M02",
+      "status": "PROVISIONAL",
+      "detail": "Design recorded; runtime does not infer structure from imagery"
+    },
+    {
+      "module": "M02C",
+      "status": "REVIEW",
+      "detail": "Regulatory and material screening; no certification issued"
+    },
+    {
+      "module": "M03",
+      "status": "PASS",
+      "detail": "Quantity generators and units checked"
+    },
+    {
+      "module": "M04",
+      "status": "PASS",
+      "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+    },
+    {
+      "module": "M05",
+      "status": "PASS",
+      "detail": "Resources, purchasing and recipe totals calculated"
+    },
+    {
+      "module": "M06",
+      "status": "PASS",
+      "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+    },
+    {
+      "module": "M07",
+      "status": "PASS",
+      "detail": "Arithmetic validated; empirical precision remains unvalidated"
+    },
+    {
+      "module": "M08",
+      "status": "PROVISIONAL",
+      "detail": "Calculated data ready for agent draft; no document or external sending performed"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+﻿pilot_id,order_id,container_serial,drawing_rev,operation_id,measurement,value,unit,date,source_evidence,technician,checker,status
+CE-PILOT-REINF-002,,,,,unit_id,,,,,,,PENDING
+CE-PILOT-REINF-002,,,,,drawing_revision,,,,,,,PENDING
+CE-PILOT-REINF-002,,,,,reinforcement_installed_m,,,,,,,PENDING
+CE-PILOT-REINF-002,,,,,profile_sections,,,,,,,PENDING
+CE-PILOT-REINF-002,,,,,bar_cut_plan,,,,,,,PENDING
+CE-PILOT-REINF-002,,,,,bars_purchased,,,,,,,PENDING
+CE-PILOT-REINF-002,,,,,offcut_reuse,,,,,,,PENDING
+CE-PILOT-REINF-002,,,,,weld_method,,,,,,,PENDING
+CE-PILOT-REINF-002,,,,,wps_ref,,,,,,,PENDING
+CE-PILOT-REINF-002,,,,,actual_crew_hours,,,,,,,PENDING
+CE-PILOT-REINF-002,,,,,actual_welder_hours,,,,,,,PENDING
+CE-PILOT-REINF-002,,,,,actual_consumables_kg,,,,,,,PENDING
+CE-PILOT-REINF-002,,,,,inspections,,,,,,,PENDING

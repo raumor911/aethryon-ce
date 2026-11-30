@@ -1,0 +1,11 @@
+{
+  "motor": "AETHRYON autocalibrable (versión de trabajo)",
+  "version": "0.6.0",
+  "estado": "sombra",
+  "fecha": "2026-11-10",
+  "pesos_en_decision": 0,
+  "cambios_aprobados": [],
+  "regla": "un cambio entra en producción solo con fila en aprobaciones.csv",
+  "responsable_humano": "Raúl Morales",
+  "revision_independiente": "pendiente"
+}

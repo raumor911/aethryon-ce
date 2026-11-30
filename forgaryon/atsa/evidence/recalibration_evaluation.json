@@ -1,0 +1,124 @@
+{
+  "evaluation_version": "1.0.0",
+  "case": "OMAR-COFFEE-B-20260716",
+  "scope": "10 ft cut from 20 ft, two awning windows and walkable rooftop; not the later 20 ft project",
+  "source_pdf_sha256": "57693b3adf98c6a452eda586ecbaafb277320009d2ec6ebd081c5036b6bcc2c0",
+  "previous_rate_decimal": "0.04929073584027075832774932140",
+  "current_rate_exact": {
+    "numerator": "4340",
+    "denominator": "88049"
+  },
+  "current_rate_decimal_80": "0.049290735840270758327749321400583765857647446308305602562209678701632045792683619",
+  "adjustment": "Replace truncated inferred indirect decimal with source numerator/denominator; inject rates and historical eligibility from a versioned profile. No total correction multiplier.",
+  "reference_total": "162710.49",
+  "recalibrated_total": "162710.49",
+  "difference_mxn": "0.00",
+  "error_pct": "0",
+  "baseline_rerun_total": "180964.95",
+  "previous_calibration_rerun_total": "162710.49",
+  "current_company40_scenario_total": "205529.51",
+  "company40_note": "Separate policy scenario using historical costs; not a current quote or calibration error.",
+  "max_abs_line_difference_mxn": "0.01",
+  "independent_projects": 1,
+  "independent_validation_projects": 0,
+  "technical_productivity_or_consumption_calibrated": false,
+  "single_rate_cent_reconciliation": {
+    "method": "Exact interval intersection assuming HALF_UP on each net line, unrounded additive charges and printed direct totals.",
+    "feasible": false,
+    "strongest_lower_line": "H07",
+    "strongest_upper_line": "H08",
+    "lower_bound": {
+      "numerator": "1023839",
+      "denominator": "20771400"
+    },
+    "upper_bound": {
+      "numerator": "5193229",
+      "denominator": "105359400"
+    },
+    "interpretation": "Printed cent-level rows cannot all be explained by one indirect rate under this model if the intersection is empty. Preserve residuals; do not fit per-line correction factors."
+  },
+  "line_comparison": [
+    {
+      "id": "AC01",
+      "direct": "2360.70",
+      "source_sale_net": "2984.61",
+      "model_sale_net": "2984.61",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "CONT",
+      "direct": "44500.00",
+      "source_sale_net": "44500.00",
+      "model_sale_net": "44500.00",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "H01",
+      "direct": "2641.47",
+      "source_sale_net": "3339.59",
+      "model_sale_net": "3339.59",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "H02",
+      "direct": "16106.22",
+      "source_sale_net": "20362.94",
+      "model_sale_net": "20362.94",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "H04b",
+      "direct": "9043.14",
+      "source_sale_net": "11433.16",
+      "model_sale_net": "11433.16",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "H06",
+      "direct": "12209.28",
+      "source_sale_net": "15436.08",
+      "model_sale_net": "15436.08",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "H07",
+      "direct": "10385.70",
+      "source_sale_net": "13130.55",
+      "model_sale_net": "13130.54",
+      "difference": "-0.01",
+      "error_pct": "-0.00007615827212112211598143261326"
+    },
+    {
+      "id": "H08",
+      "direct": "15803.91",
+      "source_sale_net": "19980.73",
+      "model_sale_net": "19980.74",
+      "difference": "0.01",
+      "error_pct": "0.00005004822146137803773936187517"
+    },
+    {
+      "id": "LOAD",
+      "direct": "1600.00",
+      "source_sale_net": "1600.00",
+      "model_sale_net": "1600.00",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "TRUCK",
+      "direct": "7500.00",
+      "source_sale_net": "7500.00",
+      "model_sale_net": "7500.00",
+      "difference": "0.00",
+      "error_pct": "0"
+    }
+  ],
+  "predictive_status": "NOT_VALIDATED",
+  "emit_allowed": false
+}

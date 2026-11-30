@@ -1,0 +1,38 @@
+ELYTHERION by RAUVIA - Playbook Matemático de Convergencia v1.0
+Objetivo
+Definir el fundamento matemático de ELYTHERION para medir convergencia de capacidades, probabilidad de ocurrencia y tiempo estimado de materialización.
+Principio
+La ocurrencia surge cuando los flujos de recursos se convierten en capacidades sincronizadas que superan umbrales críticos.
+Variables
+F_i(t), η_i, K_i(t), δ_i, L_i, K*_i, r_i=min(1,K_i/K*_i).
+Dinámica
+dK_i/dt = η_i·F_i + Σβ_ji·K_j − δ_i·K_i − L_i.
+Readiness
+Escala 0–1 con niveles: incipiente, fragmentaria, emergente, funcional y suficiente.
+Entropía
+Comparar distribución observada de recursos con la distribución requerida mediante Jensen–Shannon. Definir CAI = 1 − JSD.
+ECI
+ECI = 100 × CR × CAI × D × P × E × (1−λ·NOX) × (1−DBF).
+DBF
+DBF = max(w_i(1−r_i)d_is_i).
+Movimiento
+Usar ΔECI, velocidad dECI/dt y aceleración d²ECI/dt².
+Histéresis
+Umbrales distintos para avanzar y retroceder de estado.
+POC
+Aplicar modelo logístico una vez calibrado. Antes de calibrar reportar Occurrence Score.
+ETR
+ETR = máximo tiempo requerido por las capacidades críticas o la mejor ruta alternativa.
+Arquitectura
+Flujos → Conversión → Stocks → Readiness → Alineación → Dependencias → DBF → ECI → POC → ETR.
+Indicadores
+CRI, CAI, ECI, DBF, POC, ETR, ΔECI, Velocity, Acceleration.
+Integración
+Consume resultados de VAELKOR, ORYON, VYRA, NOX y TESSARYON; entrega restricciones y convergencia a NEXARYON y OBSIDIUM.
+Roadmap matemático
+1. Calibración con casos históricos.
+2. Redes Bayesianas.
+3. Monte Carlo.
+4. Survival Analysis.
+5. Dinámica de sistemas.
+6. Validación estadística del ECI y POC.

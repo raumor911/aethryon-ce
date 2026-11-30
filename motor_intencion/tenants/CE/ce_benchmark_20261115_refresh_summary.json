@@ -1,0 +1,114 @@
+{
+  "run_id": "CE-BENCH-20261115-001",
+  "summary": {
+    "sites": 13,
+    "homepage_http_200": 11,
+    "legible_sitemaps": 9
+  },
+  "sites": [
+    {
+      "id": "CE",
+      "name": "Creativos Espacios",
+      "homepage_http_status": 200,
+      "sitemap_status": "found",
+      "sitemap_unique_url_count": 44,
+      "technical_onpage_proxy_score": 10
+    },
+    {
+      "id": "FLEXPACE",
+      "name": "Flexpace",
+      "homepage_http_status": 200,
+      "sitemap_status": "found",
+      "sitemap_unique_url_count": 4,
+      "technical_onpage_proxy_score": 8
+    },
+    {
+      "id": "COMMOSA",
+      "name": "COMMOSA",
+      "homepage_http_status": 200,
+      "sitemap_status": "found",
+      "sitemap_unique_url_count": 63,
+      "technical_onpage_proxy_score": 10
+    },
+    {
+      "id": "ALZA",
+      "name": "ALZA Solutions",
+      "homepage_http_status": 200,
+      "sitemap_status": "found",
+      "sitemap_unique_url_count": 114,
+      "technical_onpage_proxy_score": 10
+    },
+    {
+      "id": "DRACONTAINERS",
+      "name": "Dracontainers",
+      "homepage_http_status": 200,
+      "sitemap_status": "found",
+      "sitemap_unique_url_count": 258,
+      "technical_onpage_proxy_score": 10
+    },
+    {
+      "id": "ARQCONTEN",
+      "name": "ArqConten",
+      "homepage_http_status": null,
+      "sitemap_status": "not_found",
+      "sitemap_unique_url_count": 0,
+      "technical_onpage_proxy_score": 0
+    },
+    {
+      "id": "MAS",
+      "name": "Contenedores MAS+",
+      "homepage_http_status": 200,
+      "sitemap_status": "found",
+      "sitemap_unique_url_count": 994,
+      "technical_onpage_proxy_score": 9
+    },
+    {
+      "id": "OSCON",
+      "name": "OSCON",
+      "homepage_http_status": 200,
+      "sitemap_status": "found",
+      "sitemap_unique_url_count": 7,
+      "technical_onpage_proxy_score": 10
+    },
+    {
+      "id": "TPS",
+      "name": "TPS Container",
+      "homepage_http_status": 200,
+      "sitemap_status": "found",
+      "sitemap_unique_url_count": 6,
+      "technical_onpage_proxy_score": 8
+    },
+    {
+      "id": "CONTEMEX",
+      "name": "CONTEMEX",
+      "homepage_http_status": 200,
+      "sitemap_status": "found",
+      "sitemap_unique_url_count": 23,
+      "technical_onpage_proxy_score": 10
+    },
+    {
+      "id": "MOVILBOX",
+      "name": "MóvilBox",
+      "homepage_http_status": 200,
+      "sitemap_status": "not_found",
+      "sitemap_unique_url_count": 0,
+      "technical_onpage_proxy_score": 4
+    },
+    {
+      "id": "SMARTCONTAINER",
+      "name": "SmartContainer",
+      "homepage_http_status": 200,
+      "sitemap_status": "not_found",
+      "sitemap_unique_url_count": 0,
+      "technical_onpage_proxy_score": 5
+    },
+    {
+      "id": "KBOX",
+      "name": "KBOX",
+      "homepage_http_status": null,
+      "sitemap_status": "not_found",
+      "sitemap_unique_url_count": 0,
+      "technical_onpage_proxy_score": 0
+    }
+  ]
+}

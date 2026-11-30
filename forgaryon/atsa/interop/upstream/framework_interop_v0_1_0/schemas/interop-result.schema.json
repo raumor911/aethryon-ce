@@ -1,0 +1,305 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "interop-result.schema.json",
+  "type": "object",
+  "properties": {
+    "bridge_version": {
+      "const": "0.1.0"
+    },
+    "policy_version": {
+      "const": "AF-INTEROP-0.1.0"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "previous_result_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "input_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "package_lock_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "runtime": {
+      "type": "object",
+      "properties": {
+        "implementation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "python": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "implementation",
+        "python"
+      ],
+      "additionalProperties": false
+    },
+    "case_kind": {
+      "type": "string",
+      "enum": [
+        "live",
+        "synthetic"
+      ]
+    },
+    "state": {
+      "type": "string",
+      "enum": [
+        "BLOCKED",
+        "WAITING_DATA",
+        "REVIEW",
+        "READY_INTERNAL"
+      ]
+    },
+    "reasons": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "aethryon": {
+      "type": "object"
+    },
+    "execution_plan": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "policy_version": {
+          "const": "AF-INTEROP-0.1.0"
+        },
+        "project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "request_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "oryon_level": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "review_depth": {
+          "type": "string",
+          "enum": [
+            "standard",
+            "enhanced"
+          ]
+        },
+        "field_bindings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "target": {
+                "const": "commercial.risk_fixed"
+              },
+              "method": {
+                "const": "sum_documented_amounts"
+              },
+              "currency": {
+                "const": "MXN"
+              },
+              "value": {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+              },
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "amount": {
+                      "type": "string",
+                      "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+                    },
+                    "evidence_ids": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "minItems": 1,
+                      "uniqueItems": true
+                    },
+                    "reason": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "amount",
+                    "evidence_ids",
+                    "reason"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 0
+              }
+            },
+            "required": [
+              "target",
+              "method",
+              "currency",
+              "value",
+              "items"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "modules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "enum": [
+                  "M00",
+                  "M01",
+                  "M02",
+                  "M02C",
+                  "M03",
+                  "M04",
+                  "M05",
+                  "M06",
+                  "M07",
+                  "M08"
+                ]
+              },
+              "depends_on": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "status": {
+                "const": "planned"
+              }
+            },
+            "required": [
+              "id",
+              "depends_on",
+              "status"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 10
+        },
+        "omitted": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "reason"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "external_action_authorized": {
+          "const": false
+        }
+      },
+      "required": [
+        "schema_version",
+        "policy_version",
+        "project_id",
+        "request_sha256",
+        "oryon_level",
+        "review_depth",
+        "field_bindings",
+        "modules",
+        "omitted",
+        "external_action_authorized"
+      ],
+      "additionalProperties": false
+    },
+    "forgaryon_project_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "forgaryon": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "report_handoff": {
+      "type": "object"
+    },
+    "external_action_authorized": {
+      "const": false
+    },
+    "result_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "required": [
+    "bridge_version",
+    "policy_version",
+    "schema_version",
+    "run_id",
+    "revision",
+    "previous_result_sha256",
+    "input_sha256",
+    "package_lock_sha256",
+    "runtime",
+    "case_kind",
+    "state",
+    "reasons",
+    "aethryon",
+    "execution_plan",
+    "forgaryon_project_sha256",
+    "forgaryon",
+    "report_handoff",
+    "external_action_authorized",
+    "result_sha256"
+  ],
+  "additionalProperties": false
+}

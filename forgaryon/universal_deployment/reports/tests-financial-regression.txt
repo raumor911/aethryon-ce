@@ -1,0 +1,46 @@
+test_all_resource_ontologies_and_four_domains (test_core_engine.UniversalTests) ... ok
+test_annual_boundary_12_and_13_months (test_core_engine.UniversalTests) ... ok
+test_arbitrary_finite_depth_without_recursion_limit (test_core_engine.UniversalTests) ... ok
+test_bad_decimal_and_unknown_are_never_zero (test_core_engine.UniversalTests) ... ok
+test_calendar_months_ignore_day_length (test_core_engine.UniversalTests) ... ok
+test_capex_opex_orthogonal_to_resource_type (test_core_engine.UniversalTests) ... ok
+test_cli_preserves_previous_output (test_core_engine.UniversalTests) ... ok
+test_cross_process_repeat_and_hash_seed (test_core_engine.UniversalTests) ... ok
+test_cycle_and_dangling_reference (test_core_engine.UniversalTests) ... ok
+test_decimal_context_and_input_immutability (test_core_engine.UniversalTests) ... ok
+test_duplicate_child_rejected (test_core_engine.UniversalTests) ... ok
+test_empty_or_non_month_aligned_calendar (test_core_engine.UniversalTests) ... ok
+test_event_limit_before_execution (test_core_engine.UniversalTests) ... ok
+test_fractional_price_basis_exact (test_core_engine.UniversalTests) ... ok
+test_future_and_invalid_evidence_dates (test_core_engine.UniversalTests) ... ok
+test_hash_envelope_and_no_authorization (test_core_engine.UniversalTests) ... ok
+test_json_parser_rejects_duplicates_and_nonintegers (test_core_engine.UniversalTests) ... ok
+test_ledger_cashflow_and_total_reconcile (test_core_engine.UniversalTests) ... ok
+test_minor_currency_precision_zero_and_three (test_core_engine.UniversalTests) ... ok
+test_missing_risk_mapping_not_defaulted (test_core_engine.UniversalTests) ... ok
+test_monthly_explicit_window (test_core_engine.UniversalTests) ... ok
+test_no_domain_logic_in_names (test_core_engine.UniversalTests) ... ok
+test_numeric_bit_limit_is_explicit (test_core_engine.UniversalTests) ... ok
+test_orphan_nodes_and_catalogs (test_core_engine.UniversalTests) ... ok
+test_outside_horizon_and_invalid_schedule (test_core_engine.UniversalTests) ... ok
+test_parallel_and_sequential_identical (test_core_engine.UniversalTests) ... ok
+test_price_per_million_tokens (test_core_engine.UniversalTests) ... ok
+test_qualitative_risk_applied_as_contingency_once (test_core_engine.UniversalTests) ... ok
+test_range_order_and_duplicate_ids (test_core_engine.UniversalTests) ... ok
+test_risk_combination_cap_and_audit (test_core_engine.UniversalTests) ... ok
+test_round_half_even_without_binary_float (test_core_engine.UniversalTests) ... ok
+test_shared_dag_definition_charged_per_occurrence (test_core_engine.UniversalTests) ... ok
+test_three_scenarios_independent_golden_values (test_core_engine.UniversalTests) ... ok
+test_timezone_offsets_compare_as_instants (test_core_engine.UniversalTests) ... ok
+test_units_and_price_currency (test_core_engine.UniversalTests) ... ok
+test_unknown_disputed_and_unsupported_evidence (test_core_engine.UniversalTests) ... ok
+test_unknown_fields_and_old_contract_rejected (test_core_engine.UniversalTests) ... ok
+test_unknown_unmapped_duplicate_risks (test_core_engine.UniversalTests) ... ok
+test_unused_risk_and_unordered_policy (test_core_engine.UniversalTests) ... ok
+test_validator_rejects_unimplemented_schema_keyword (test_core_engine.UniversalTests) ... ok
+test_zero_price_allowed_but_zero_price_basis_not (test_core_engine.UniversalTests) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 0.472s
+
+OK

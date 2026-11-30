@@ -1,0 +1,64 @@
+{
+  "tenant": "CE",
+  "nombre": "Creativos Espacios",
+  "ambito": "RAUVIA/cliente:Creativos Espacios",
+  "fecha_corte": "2026-11-10",
+  "estado": "propuesta",
+  "aprobacion": "pendiente (Raúl Morales)",
+  "creado_con": "nuevo_tenant.py 0.1.0",
+  "estructura_copiada_de": "RAUVIA",
+  "rutas_ambito": [
+    "creativos espacios",
+    "case-004",
+    "tenants/ce/"
+  ],
+  "confidencialidad": "unknown",
+  "icp_validos": [],
+  "icp_nombres": {},
+  "zona_horaria": "America/Mexico_City",
+  "unidad_de_decision": "caso_de_uso_por_icp",
+  "tipos_intencion": [
+    "problema",
+    "solución",
+    "categoría",
+    "proveedor",
+    "comparación",
+    "caso de uso"
+  ],
+  "tipos_intencion_especiales": [
+    "control_entidad"
+  ],
+  "niveles_madurez": [
+    "reconocimiento",
+    "comprensión",
+    "evaluación",
+    "decisión"
+  ],
+  "estados_pieza": [
+    "publicado",
+    "programado",
+    "pendiente",
+    "descartado"
+  ],
+  "tipos_observacion": [
+    "google_manual",
+    "gsc",
+    "geo_asistente",
+    "contacto",
+    "social"
+  ],
+  "reglas_cobertura": [
+    "Control de entidad: no cuenta para visibilidad ni cobertura.",
+    "Sin pieza asociada: sin cobertura editorial.",
+    "Pieza no publicada: cubierta en plan (estado de la pieza).",
+    "Pieza publicada y observación con RAUVIA en resultados: visible en SERP.",
+    "Pieza publicada y observación sin RAUVIA: publicada, no visible en las páginas revisadas.",
+    "Pieza publicada sin observación: publicada, sin observación (U)."
+  ],
+  "nota_herencia": "Vocabulario y reglas de cobertura heredados de RAUVIA como punto de partida; revisar antes de usar.",
+  "exclusiones": [
+    "No se cargan datos de otros tenants.",
+    "No se cargan nombres de personas: ejecutores y responsables se capturan como rol.",
+    "No se ejecutan búsquedas ni consultas por sí solo: el motor solo lee datos."
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schema_version": "SPEKTR-POLICY-0.2.0",
+  "status": "experimental",
+  "gate_ids": [
+    "G-S1",
+    "G-S2",
+    "G-S3",
+    "G-S4",
+    "G-S5"
+  ],
+  "gate_meanings": {
+    "G-S1": "need_scope_complete",
+    "G-S2": "critical_requirements_traceable",
+    "G-S3": "system_consistency",
+    "G-S4": "solution_configuration_supported",
+    "G-S5": "transfer_contract_valid"
+  },
+  "relationship_types": [
+    "A",
+    "E",
+    "I",
+    "O",
+    "U",
+    "X",
+    "depends_on",
+    "conflicts_with"
+  ],
+  "supported_domains": [
+    "architecture_modular",
+    "construction",
+    "business",
+    "software",
+    "operations",
+    "other"
+  ],
+  "missing_data": {
+    "unknown_status": "unknown",
+    "null_means_unknown": true,
+    "default_area_m2": null,
+    "default_price": null,
+    "unknown_is_zero": false
+  },
+  "execution": {
+    "external_action_authorized": false,
+    "require_human_approval": true,
+    "allow_llm_math_as_truth": false,
+    "provider_neutral": true,
+    "no_external_calls": true
+  },
+  "math": {
+    "decimal_input": "string",
+    "float_monetary": false,
+    "money_owner": "FORGARYON-UQ-2.0.0"
+  },
+  "source_ref": "AETHRYON-DRAFT-v2 / FORGARYON-Universal-v0.2.0",
+  "applicability": {
+    "architecture_modular": {
+      "context_media": [
+        "humano",
+        "economico",
+        "fisico_climatico",
+        "tecnologico",
+        "politico_regulatorio",
+        "urbano"
+      ]
+    },
+    "construction": {
+      "context_media": [
+        "humano",
+        "economico",
+        "fisico_climatico",
+        "tecnologico",
+        "politico_regulatorio",
+        "urbano"
+      ]
+    },
+    "business": {
+      "context_media": [
+        "humanos",
+        "economicos",
+        "mercado",
+        "regulacion",
+        "tecnologia",
+        "operaciones"
+      ]
+    },
+    "software": {
+      "context_media": [
+        "usuarios",
+        "presupuesto",
+        "plataforma",
+        "seguridad",
+        "regulacion",
+        "operaciones"
+      ]
+    },
+    "operations": {
+      "context_media": [
+        "actores",
+        "presupuesto",
+        "instalaciones",
+        "equipos",
+        "regulacion",
+        "procesos"
+      ]
+    },
+    "other": {
+      "context_media": []
+    }
+  }
+}

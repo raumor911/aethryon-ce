@@ -1,0 +1,140 @@
+{
+  "schema_version": "AETHRYON-SPEKTR-AGENT-ROUTE-0.2.1",
+  "status": "draft_experimental",
+  "extends": "AETHRYON-SPEKTR-ROUTE-0.2.0",
+  "artifact_schema_version": "SPEKTR-STAGE-0.2.1",
+  "owner": "AETHRYON_ORCHESTRATOR",
+  "stages": [
+    {
+      "agent_id": "SPEKTR_STRATOS",
+      "stage": "S1",
+      "requires": [
+        "SPEKTR-CASE-0.2.0",
+        "evidence_refs",
+        "domain media policy"
+      ],
+      "emits": [
+        "context_media",
+        "causal_chain",
+        "scope_axes",
+        "needs",
+        "constraints",
+        "unknowns"
+      ],
+      "gate_candidates": [
+        "G-S1"
+      ],
+      "routing_on_fail": [
+        "STRATOS",
+        "VYRA"
+      ],
+      "schema": "schemas/stratos-output.schema.json"
+    },
+    {
+      "agent_id": "SPEKTR_AXON",
+      "stage": "S2",
+      "requires": [
+        "S1 validated structure",
+        "needs",
+        "constraints",
+        "technical variables with evidence"
+      ],
+      "emits": [
+        "requirements",
+        "system_nodes",
+        "interfaces",
+        "dimension_rules",
+        "gaps"
+      ],
+      "gate_candidates": [
+        "G-S2",
+        "G-S3"
+      ],
+      "routing_on_fail": [
+        "AXON",
+        "STRATOS_if_need_change"
+      ],
+      "schema": "schemas/axon-output.schema.json"
+    },
+    {
+      "agent_id": "SPEKTR_MORPHO",
+      "stage": "S3",
+      "requires": [
+        "S1",
+        "S2 validated structure"
+      ],
+      "emits": [
+        "relations",
+        "alternatives",
+        "evaluations",
+        "visualization_brief",
+        "unresolved_constraints"
+      ],
+      "gate_candidates": [
+        "G-S3",
+        "G-S4"
+      ],
+      "routing_on_fail": [
+        "MORPHO",
+        "AXON_if_interface_change"
+      ],
+      "schema": "schemas/morpho-output.schema.json"
+    }
+  ],
+  "post_stages": [
+    {
+      "stage": "S4",
+      "owner": "SPEKTR_PY_VALIDATOR",
+      "requires": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "emits": [
+        "SPEKTR-STAGE-VALIDATION-0.2.1"
+      ],
+      "does_not_approve": true
+    },
+    {
+      "stage": "S5",
+      "owner": "AETHRYON_FOUR_REVIEWS",
+      "requires": [
+        "S4",
+        "VYRA evidence status",
+        "human signoff when required"
+      ],
+      "emits": [
+        "review_decisions",
+        "G-S1..G-S5"
+      ]
+    },
+    {
+      "stage": "S6",
+      "owner": "AF_HANDOFF",
+      "requires": [
+        "accepted SPEKTR-SOLUTION-0.2.0",
+        "verified gate evidence",
+        "FORGARYON-UQ-2.0.0 valid plan"
+      ],
+      "emits": [
+        "AF-SPEKTR-HANDOFF-0.2.0"
+      ]
+    }
+  ],
+  "revisions": {
+    "immutable": true,
+    "root_cause_changed": "STRATOS,AXON,MORPHO",
+    "system_or_dimension_changed": "AXON,MORPHO",
+    "solution_only_changed": "MORPHO",
+    "cost_or_resource_gap": "FORGARYON reports, AETHRYON routes to affected stage"
+  },
+  "permissions": {
+    "model_can_pass_gate": false,
+    "model_can_trigger_external_action": false,
+    "external_action_authorized": false,
+    "financial_calculation_owner": "FORGARYON",
+    "nox_oryon_sas_affects_prices": false
+  },
+  "model_transport": "out_of_scope_provider_specific_adapters",
+  "conformance": "JSON Schemas + Python semantic checks + human evidence verification; no automatic production promotion"
+}

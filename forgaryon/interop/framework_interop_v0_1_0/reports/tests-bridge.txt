@@ -1,0 +1,39 @@
+test_byte_reproducibility (test_bridge.BridgeTests) ... ok
+test_cli_preserves_existing_output (test_bridge.BridgeTests) ... ok
+test_cross_process_reproducibility (test_bridge.BridgeTests) ... ok
+test_decimal_context_isolated (test_bridge.BridgeTests) ... ok
+test_disputed_aethryon (test_bridge.BridgeTests) ... ok
+test_duplicate_json_float_and_nan (test_bridge.BridgeTests) ... ok
+test_duplicate_reviews_and_missing_gates (test_bridge.BridgeTests) ... ok
+test_existing_reserve_cannot_be_added_again (test_bridge.BridgeTests) ... ok
+test_explicit_reserve_transferred_once (test_bridge.BridgeTests) ... ok
+test_future_aethryon_excluded (test_bridge.BridgeTests) ... ok
+test_future_forgaryon_evidence (test_bridge.BridgeTests) ... ok
+test_future_price (test_bridge.BridgeTests) ... ok
+test_future_regulatory_review_rejected (test_bridge.BridgeTests) ... ok
+test_gate_fail_blocks_budget (test_bridge.BridgeTests) ... ok
+test_malformed_nested_payload_returns_error (test_bridge.BridgeTests) ... ok
+test_markup_tampering_rejected (test_bridge.BridgeTests) ... ok
+test_missing_native_evidence_timeline (test_bridge.BridgeTests) ... ok
+test_missing_price_blocks_native (test_bridge.BridgeTests) ... ok
+test_missing_sas_component_not_zero (test_bridge.BridgeTests) ... ok
+test_missing_timeline_stops_budget (test_bridge.BridgeTests) ... ok
+test_modified_dependency_rejected (test_bridge.BridgeTests) ... ok
+test_native_compliance_failure_cannot_be_bypassed (test_bridge.BridgeTests) ... ok
+test_native_totals_unchanged (test_bridge.BridgeTests) ... ok
+test_nox_boundary_unrounded (test_bridge.BridgeTests) ... ok
+test_nox_changes_review_not_money (test_bridge.BridgeTests) ... ok
+test_oryon_not_forgaryon_state (test_bridge.BridgeTests) ... ok
+test_reserve_double_count_rejected (test_bridge.BridgeTests) ... ok
+test_result_hash_and_schemas (test_bridge.BridgeTests) ... ok
+test_review_failure_blocks (test_bridge.BridgeTests) ... ok
+test_revision_parent (test_bridge.BridgeTests) ... ok
+test_schema_downgrade_rejected (test_bridge.BridgeTests) ... ok
+test_synthetic_never_release_even_native_e5 (test_bridge.BridgeTests) ... ok
+test_tool_unknown_and_malformed (test_bridge.BridgeTests) ... ok
+test_unknown_fields_rejected (test_bridge.BridgeTests) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 6.115s
+
+OK

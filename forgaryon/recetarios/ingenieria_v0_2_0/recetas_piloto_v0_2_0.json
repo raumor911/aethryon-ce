@@ -1,0 +1,609 @@
+{
+  "schema_version": "CE-RECIPE-ENGINEERING-0.2.0",
+  "revision": "0.2.0",
+  "created_on": "2026-11-02",
+  "purpose": "Manufacturing-engineering overlay with two test recipes, conservative release gates, no unverified factory pricing",
+  "baseline": {
+    "name": "CE-RECIPE-LIBRARY-0.1.1",
+    "sha256": "7ad5d9acf52f6386dfbaeb88b63987f1668cd1cb450baa65cf5bff89cb796b90",
+    "expected_recipe_ids": [
+      "APU-001",
+      "APU-002"
+    ],
+    "file": "recetario_ce_v0_1_1.json",
+    "altered": false
+  },
+  "compatibility": {
+    "forgaryon_core": "2.3.0",
+    "agent_adapter": "2.3.1",
+    "native_examples": "native_inputs/",
+    "expected_calculation_state": "E3",
+    "compliance": "M02C REVIEW",
+    "production_approval": false,
+    "commercial_markup": "0.40 applied in FORGARYON on complete cost, not to existing sale prices"
+  },
+  "logic": {
+    "numbers": "Decimal strings; no floats in the estimation engine",
+    "historical_divisor": "Source arithmetic only",
+    "method_switch": "Requires distinct resources, productivity, quality plan and evidence",
+    "material_procurement": "Round whole bars at batch/project level, never per line metre",
+    "time_conversion": "Do not turn JOR into hours until actual daily crew hours are evidenced"
+  },
+  "pilot_recipes": [
+    {
+      "id": "CE-PILOT-CUT-001",
+      "base_apu_id": "APU-001",
+      "name": "Corte de lamina de contenedor por plasma, sobre trazo aprobado",
+      "unit": "ML",
+      "method": "PLASMA_HISTORICAL_BRANCH",
+      "method_variants": [
+        {
+          "id": "PLASMA",
+          "resource_breakdown_available": true,
+          "approved": false
+        },
+        {
+          "id": "ESMERIL",
+          "resource_breakdown_available": false,
+          "approved": false,
+          "blocker": "Falta BOM y rendimientos propios de esmeril"
+        }
+      ],
+      "applicability": "Corte en lamina del contenedor con permiso de corte y detalle de ingenieria; no incluye refuerzo, contramarco ni restablecimiento de pintura salvo adenda",
+      "measurand": {
+        "parameter": "developed_cut_length_m",
+        "unit": "m",
+        "minimum_exclusive": "0",
+        "geometry_evidence_required": true,
+        "measurement_rule": "Sumatoria de longitudes netas de trayectoria aprobada, sin sumar dobles ni recorridos de entrada/operador"
+      },
+      "material_bom": [
+        {
+          "id": "CON-ELE-PLA",
+          "description": "Electrodo para plasma 40 A",
+          "historical_per_ml": "0.1",
+          "unit": "PZA",
+          "technical_approval": "PENDING"
+        }
+      ],
+      "equipment_historical": [
+        {
+          "code": "EQ-COR-PLA",
+          "usage_per_ml": "1/12",
+          "unit": "HR"
+        },
+        {
+          "code": "ED-AIR-COM",
+          "usage_per_ml": "1/12",
+          "unit": "HR"
+        }
+      ],
+      "labor_historical": {
+        "crew": "1 herrero + 1 ayudante",
+        "crew_jornada_per_ml": "1/20",
+        "crew_hour_conversion": "REQUIRES_HORAS_JORNADA",
+        "note": "20 es divisor comercial historico, no estudio de tiempos"
+      },
+      "allowances_historical": [
+        {
+          "code": "%MO1",
+          "rate": "0.03",
+          "base": "MO"
+        },
+        {
+          "code": "%MO5",
+          "rate": "0.03",
+          "base": "MO"
+        },
+        {
+          "code": "%MO2",
+          "rate": "0.05",
+          "base": "MO"
+        }
+      ],
+      "route": [
+        {
+          "step": "C01",
+          "operation": "Recepcion e inspeccion visual de contenedor",
+          "inputs_required": [
+            "unit_id",
+            "condition_survey"
+          ],
+          "outputs": [
+            "inspection_record"
+          ],
+          "quality_control": "No comenzar si el corte afecta elementos cuya funcion estructural no fue estudiada",
+          "hold_point": true,
+          "state": "NOT_VALIDATED"
+        },
+        {
+          "step": "C02",
+          "operation": "Despiece, trazo y control de interferencias",
+          "inputs_required": [
+            "approved_cut_drawing",
+            "developed_cut_length_m"
+          ],
+          "outputs": [
+            "cut_layout"
+          ],
+          "quality_control": "Geometria y zonas de riesgo identificadas",
+          "hold_point": true,
+          "state": "NOT_VALIDATED"
+        },
+        {
+          "step": "C03",
+          "operation": "Aislar, proteger y preparar zona",
+          "inputs_required": [
+            "cut_permit",
+            "fire_safety_plan",
+            "electrical_isolation"
+          ],
+          "outputs": [
+            "prestart_checklist"
+          ],
+          "quality_control": "Supervision de trabajos en caliente, atmósfera segura, EPP, proteccion a terceros",
+          "hold_point": true,
+          "state": "NOT_VALIDATED"
+        },
+        {
+          "step": "C04",
+          "operation": "Corte por plasma",
+          "inputs_required": [
+            "verified_plasma_setup",
+            "operator",
+            "machine_log"
+          ],
+          "outputs": [
+            "cut_piece",
+            "machine_hours"
+          ],
+          "quality_control": "Registrar horas, consumibles y piezas; no usar variante esmeril sin nueva receta",
+          "hold_point": false,
+          "state": "NOT_VALIDATED"
+        },
+        {
+          "step": "C05",
+          "operation": "Desbarbe, limpieza, protección del borde",
+          "inputs_required": [
+            "edge_finish_specification",
+            "material_compatibility"
+          ],
+          "outputs": [
+            "edge_condition_record"
+          ],
+          "quality_control": "No asumir primario de pintura: alcance y material pendientes",
+          "hold_point": false,
+          "state": "NOT_VALIDATED"
+        },
+        {
+          "step": "C06",
+          "operation": "Inspeccion y cierre",
+          "inputs_required": [
+            "drawing_tolerances",
+            "qc_form"
+          ],
+          "outputs": [
+            "accepted_cut_length_m",
+            "deviation_log"
+          ],
+          "quality_control": "Medir longitud ejecutada y dimension final; liberar exclusivamente conforme a criterios aprobados",
+          "hold_point": true,
+          "state": "NOT_VALIDATED"
+        }
+      ],
+      "required_measurements": [
+        "unit_id",
+        "source_evidence",
+        "drawing_revision",
+        "developed_cut_length_m",
+        "actual_crew_hours",
+        "actual_plasma_hours",
+        "actual_compressor_hours",
+        "consumables_quantity",
+        "actual_scrap",
+        "inspection_result"
+      ],
+      "major_unresolved": [
+        "Corte por plasma vs esmeril no son equivalentes en el despiece del libro",
+        "Precio por hora de equipo no verificado como tarifa real",
+        "Consumible 40A no implica compatibilidad con una maquina concreta",
+        "Liberacion del corte sujeta al plan estructural"
+      ],
+      "engineering_controls": [
+        "No cortar esquinas ISO/castings ni largueros sin proyecto estructural autorizado",
+        "Registros de trabajo en caliente y prevencion de incendio",
+        "Restauracion de proteccion anticorrosiva sujeta a especificacion",
+        "No sumar un refuerzo incluido en otra receta"
+      ],
+      "historical_reference": {
+        "source_catalog": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+        "recipe_id": "APU-001",
+        "source_code": "HER-COR-001",
+        "source_apu_direct_mxn_per_ml": "267.015563908046",
+        "source_row_sum_mxn_per_ml": "267.0155639080459745",
+        "historical_sales_mxn_per_ml": "378.4945618396552",
+        "resource_row_ids": [
+          "APU-001-R001",
+          "APU-001-R002",
+          "APU-001-R003",
+          "APU-001-R004",
+          "APU-001-R005",
+          "APU-001-R006",
+          "APU-001-R007"
+        ],
+        "linked_ce_concepts": [
+          "CE-0001",
+          "CE-0027",
+          "CE-0061",
+          "CE-0097",
+          "CE-0144"
+        ]
+      },
+      "gates": [
+        {
+          "id": "G0_SOURCE",
+          "criterion": "Fuente, ID, operacion y recurso historico trazables",
+          "state": "EVIDENCED_HISTORICAL",
+          "approval_required": false
+        },
+        {
+          "id": "G1_AS_RECEIVED",
+          "criterion": "Contenedor identificado e inspeccionado: espesor residual, corrosion, geometria y reparaciones",
+          "state": "PENDING",
+          "approval_required": true
+        },
+        {
+          "id": "G2_DESIGN",
+          "criterion": "Plano de corte/refuerzo, cargas, interferencias, tolerancias y detalle aprobados",
+          "state": "PENDING",
+          "approval_required": true
+        },
+        {
+          "id": "G3_PROCESS",
+          "criterion": "Metodo especificado con parametros de equipo y soldadura cuando aplique, personal competente y seguridad",
+          "state": "PENDING",
+          "approval_required": true
+        },
+        {
+          "id": "G4_TIMESTUDY",
+          "criterion": "Rendimiento de cuadrilla y equipo medido por al menos una orden identificable; registro validado",
+          "state": "PENDING",
+          "approval_required": true
+        },
+        {
+          "id": "G5_PRICES",
+          "criterion": "Recursos con cotizaciones actuales, unidad fiscal, entrega y flete",
+          "state": "PENDING",
+          "approval_required": true
+        },
+        {
+          "id": "G6_QC",
+          "criterion": "Plan de inspeccion, criterios de aceptacion, no conformidades y registro de liberacion",
+          "state": "PENDING",
+          "approval_required": true
+        },
+        {
+          "id": "G7_COMPLIANCE",
+          "criterion": "Evaluacion M02C y disposiciones aplicables revisadas para uso y localidad",
+          "state": "PENDING",
+          "approval_required": true
+        }
+      ],
+      "release_state": "ENGINEERING_DRAFT_E3",
+      "source_context": {
+        "CI004_catalog_url": "https://drive.google.com/file/d/1O4EoC1jQEx1pvuNeFtcrPfxG6EeiYEx2/view",
+        "CI004_role": "example of a distinct fabrication family, not source to amend the imported APU"
+      }
+    },
+    {
+      "id": "CE-PILOT-REINF-002",
+      "base_apu_id": "APU-002",
+      "name": "Refuerzo de contenedor con PTR nominal 3 x 2 calibre 14",
+      "unit": "ML",
+      "method": "SMAW_E6013_HISTORICAL_BRANCH",
+      "method_variants": [
+        {
+          "id": "SMAW_E6013",
+          "resource_breakdown_available": true,
+          "approved": false
+        },
+        {
+          "id": "MIG_GMAW",
+          "resource_breakdown_available": false,
+          "approved": false,
+          "blocker": "CI-004 usa MIG para otra geometria/material; receta y WPS separados"
+        }
+      ],
+      "applicability": "Refuerzo tipo PTR 3 x 2 cal14 descrito en APU; dimension o calibre historico NO constituyen memoria de calculo ni autorizan uso estructural",
+      "measurand": {
+        "parameter": "reinforcement_installed_m",
+        "unit": "m",
+        "minimum_exclusive": "0",
+        "geometry_evidence_required": true,
+        "measurement_rule": "Longitud de perfil instalado y aceptado; debe cotejarse con plano de piezas y remanentes"
+      },
+      "material_bom": [
+        {
+          "id": "PTR-3X2",
+          "description": "Perfil PTR nominal 3x2 calibre 14, barra original de 6m",
+          "historical_per_ml": "0.175",
+          "unit": "PZA",
+          "pieces_length_m": "6",
+          "derived_historical_allocated_length_m_per_ml": "1.05",
+          "derived_allocation_not_measured_waste": true,
+          "technical_approval": "PENDING"
+        },
+        {
+          "id": "CON-SOL",
+          "description": "Electrodo E6013 1/8",
+          "historical_per_ml": "0.10344827586206896",
+          "unit": "KG",
+          "technical_approval": "PENDING"
+        }
+      ],
+      "equipment_historical": [
+        {
+          "code": "EQ-SOL-PLA",
+          "usage_per_ml": "1/12",
+          "unit": "HR",
+          "note": "Equipo rotulado Miller; compatibilidad y costo por hora pendientes"
+        }
+      ],
+      "labor_historical": {
+        "crew": "1 herrero + 1 ayudante",
+        "crew_jornada_per_ml": "1/50",
+        "crew_hour_conversion": "REQUIRES_HORAS_JORNADA",
+        "note": "50 es divisor historico, no estudio de tiempos"
+      },
+      "allowances_historical": [
+        {
+          "code": "%MO1",
+          "rate": "0.03",
+          "base": "MO"
+        },
+        {
+          "code": "%MO5",
+          "rate": "0.03",
+          "base": "MO"
+        },
+        {
+          "code": "%MO2",
+          "rate": "0.05",
+          "base": "MO"
+        }
+      ],
+      "procurement_rule": {
+        "bar_length_m": "6",
+        "historical_pieces_per_m": "0.175",
+        "strict_bar_rounding": "CEILING(total_physical_required_m / 6)",
+        "offcut": "purchased_bars * 6 - actual_cut_lengths_m",
+        "purchased_bars_rule": "Compute per project or shared batch, not separately per ML",
+        "historical_1_05_m_per_ml": "Source allocation only; do not assert certified waste"
+      },
+      "route": [
+        {
+          "step": "R01",
+          "operation": "Recepcion/inspeccion de contenedor y perfil",
+          "inputs_required": [
+            "unit_id",
+            "material_certificate_or_verified_spec",
+            "condition_survey"
+          ],
+          "outputs": [
+            "material_acceptance"
+          ],
+          "quality_control": "Comprobar grado, espesor, corrosion, dimensiones y almacenamiento",
+          "hold_point": true,
+          "state": "NOT_VALIDATED"
+        },
+        {
+          "step": "R02",
+          "operation": "Memoria/solucion estructural del refuerzo",
+          "inputs_required": [
+            "engineering_design",
+            "load_path",
+            "approved_drawing"
+          ],
+          "outputs": [
+            "engineering_release"
+          ],
+          "quality_control": "No inferir capacidad portante por nominal PTR 3x2 calibre 14",
+          "hold_point": true,
+          "state": "NOT_VALIDATED"
+        },
+        {
+          "step": "R03",
+          "operation": "Despiece y plan de optimizacion de barras",
+          "inputs_required": [
+            "approved_cut_list",
+            "bar_stock_lengths",
+            "kerf",
+            "overlength"
+          ],
+          "outputs": [
+            "cut_plan",
+            "pieces_to_buy"
+          ],
+          "quality_control": "Redondear barras por lote, trazar remanentes y corte requerido",
+          "hold_point": true,
+          "state": "NOT_VALIDATED"
+        },
+        {
+          "step": "R04",
+          "operation": "Habilitado, posicionamiento y fijacion",
+          "inputs_required": [
+            "cut_plan",
+            "fit_up_details"
+          ],
+          "outputs": [
+            "prefabricated_member"
+          ],
+          "quality_control": "Control de corte, bisel, alineacion y juntas",
+          "hold_point": false,
+          "state": "NOT_VALIDATED"
+        },
+        {
+          "step": "R05",
+          "operation": "Soldadura y proceso aprobado",
+          "inputs_required": [
+            "approved_wps_if_required",
+            "welder_qualification_if_required",
+            "power_source_compatibility"
+          ],
+          "outputs": [
+            "weld_record",
+            "consumed_electrodes",
+            "machine_hours"
+          ],
+          "quality_control": "E6013 es dato del APU historico; requisitos de soldadura definidos por ingenieria",
+          "hold_point": true,
+          "state": "NOT_VALIDATED"
+        },
+        {
+          "step": "R06",
+          "operation": "Limpieza y proteccion final",
+          "inputs_required": [
+            "surface_prep_spec",
+            "coating_spec"
+          ],
+          "outputs": [
+            "finish_record"
+          ],
+          "quality_control": "No omitir proteccion anticorrosiva ni considerarla ya cotizada sin evidencia",
+          "hold_point": false,
+          "state": "NOT_VALIDATED"
+        },
+        {
+          "step": "R07",
+          "operation": "Inspeccion de instalacion/refuerzo",
+          "inputs_required": [
+            "structural_acceptance_criteria",
+            "inspection_plan",
+            "as_built"
+          ],
+          "outputs": [
+            "accepted_reinforcement_m",
+            "nonconformity_record"
+          ],
+          "quality_control": "Verificar dimensiones, union y continuidad de trayectoria estructural",
+          "hold_point": true,
+          "state": "NOT_VALIDATED"
+        }
+      ],
+      "required_measurements": [
+        "unit_id",
+        "drawing_revision",
+        "reinforcement_installed_m",
+        "profile_sections",
+        "bar_cut_plan",
+        "bars_purchased",
+        "offcut_reuse",
+        "weld_method",
+        "wps_ref",
+        "actual_crew_hours",
+        "actual_welder_hours",
+        "actual_consumables_kg",
+        "inspections"
+      ],
+      "major_unresolved": [
+        "0.175 pza/ml equivale algebraicamente a 1.05 m de barra por m instalado, NO a merma verificada",
+        "La union SMAW/E6013 no es intercambiable con la MIG del contramarco CI-004",
+        "No se conoce la especificacion mecanica certificada del PTR o contenedor usado",
+        "No hay cargas ni planos certificados para generalizar capacidad estructural"
+      ],
+      "engineering_controls": [
+        "El refuerzo y el corte son partidas separadas; evitar duplicidad",
+        "Para corte grande/elementos primarios se exige comprobacion estructural",
+        "Compra entera de barra vs prorrateo historico necesita doble escenario",
+        "La soldadura solo se emite con proceso, posicion, junta y aceptacion especificados"
+      ],
+      "historical_reference": {
+        "source_catalog": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+        "recipe_id": "APU-002",
+        "source_code": "HER-REF-002",
+        "source_apu_direct_mxn_per_ml": "290.0182226896552",
+        "source_row_sum_mxn_per_ml": "290.01822268965517",
+        "historical_sales_mxn_per_ml": "411.10083066258625",
+        "resource_row_ids": [
+          "APU-002-R001",
+          "APU-002-R002",
+          "APU-002-R003",
+          "APU-002-R004",
+          "APU-002-R005",
+          "APU-002-R006",
+          "APU-002-R007"
+        ],
+        "linked_ce_concepts": [
+          "CE-0002",
+          "CE-0062",
+          "CE-0098",
+          "CE-0145"
+        ]
+      },
+      "gates": [
+        {
+          "id": "G0_SOURCE",
+          "criterion": "Fuente, ID, operacion y recurso historico trazables",
+          "state": "EVIDENCED_HISTORICAL",
+          "approval_required": false
+        },
+        {
+          "id": "G1_AS_RECEIVED",
+          "criterion": "Contenedor identificado e inspeccionado: espesor residual, corrosion, geometria y reparaciones",
+          "state": "PENDING",
+          "approval_required": true
+        },
+        {
+          "id": "G2_DESIGN",
+          "criterion": "Plano de corte/refuerzo, cargas, interferencias, tolerancias y detalle aprobados",
+          "state": "PENDING",
+          "approval_required": true
+        },
+        {
+          "id": "G3_PROCESS",
+          "criterion": "Metodo especificado con parametros de equipo y soldadura cuando aplique, personal competente y seguridad",
+          "state": "PENDING",
+          "approval_required": true
+        },
+        {
+          "id": "G4_TIMESTUDY",
+          "criterion": "Rendimiento de cuadrilla y equipo medido por al menos una orden identificable; registro validado",
+          "state": "PENDING",
+          "approval_required": true
+        },
+        {
+          "id": "G5_PRICES",
+          "criterion": "Recursos con cotizaciones actuales, unidad fiscal, entrega y flete",
+          "state": "PENDING",
+          "approval_required": true
+        },
+        {
+          "id": "G6_QC",
+          "criterion": "Plan de inspeccion, criterios de aceptacion, no conformidades y registro de liberacion",
+          "state": "PENDING",
+          "approval_required": true
+        },
+        {
+          "id": "G7_COMPLIANCE",
+          "criterion": "Evaluacion M02C y disposiciones aplicables revisadas para uso y localidad",
+          "state": "PENDING",
+          "approval_required": true
+        }
+      ],
+      "release_state": "ENGINEERING_DRAFT_E3",
+      "source_context": {
+        "CI004_catalog_url": "https://drive.google.com/file/d/1O4EoC1jQEx1pvuNeFtcrPfxG6EeiYEx2/view",
+        "CI004_role": "example of a distinct fabrication family, not source to amend the imported APU"
+      }
+    }
+  ],
+  "gate_policy": {
+    "E3": "Historical arithmetic is reproducible; engineering and regulatory questions remain open",
+    "E5": "Cannot be reached with these records; requires verified evidence and actual responsible approvals"
+  },
+  "source_references": {
+    "catalog": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+    "CI004_catalog": "https://drive.google.com/file/d/1O4EoC1jQEx1pvuNeFtcrPfxG6EeiYEx2/view",
+    "forgaryon_native": "FORGARYON_Claude_v2_3_1_Python.zip separate/unmodified"
+  }
+}

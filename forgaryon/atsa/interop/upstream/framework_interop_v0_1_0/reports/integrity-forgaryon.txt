@@ -1,0 +1,18 @@
+{
+  "adapter": "2.3.1",
+  "core_runtime": "2.3.0",
+  "operation": "doctor",
+  "input_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "ok": true,
+  "result": {
+    "status": "PASS",
+    "python": "3.9.6",
+    "core_version": "2.3.0",
+    "files_checked": 54,
+    "mismatches": [],
+    "network_required": false,
+    "note": "Integrity against bundled manifest, not independent publisher authentication."
+  },
+  "errors": [],
+  "provisional": false
+}

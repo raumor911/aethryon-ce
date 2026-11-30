@@ -1,0 +1,24 @@
+{
+  "bridge": {
+    "tests": 34,
+    "status": "PASS"
+  },
+  "aethryon": {
+    "tests": 53,
+    "status": "PASS"
+  },
+  "forgaryon": {
+    "tests": 97,
+    "status": "PASS"
+  },
+  "python": "3.9.6",
+  "bridge_version": "0.1.0",
+  "package_lock_sha256": "f3f85104bae76d853585d73ec0086ce91adb2f2d10246b00baf497a624e34eb2",
+  "total_tests": 184,
+  "historical_replay": "162710.49",
+  "sample_base_total": "205529.51",
+  "sample_reserved_total": "207153.91",
+  "network_api_tested": false,
+  "m10_renderer_executed": false,
+  "semantic_model_comparison_performed": false
+}

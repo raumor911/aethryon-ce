@@ -1,0 +1,62 @@
+﻿severity,recipe_id,resource_id,code,message,source_cell
+REVIEW,APU-001,APU-001-R002,EQUIPMENT_TIME_BASIS_NOT_VERIFIED,El divisor histórico no confirma duración o vida útil efectiva del equipo,Precios unitarios!G28
+REVIEW,APU-001,APU-001-R003,EQUIPMENT_TIME_BASIS_NOT_VERIFIED,El divisor histórico no confirma duración o vida útil efectiva del equipo,Precios unitarios!G29
+REVIEW,APU-001,APU-001-R004,EQUIPMENT_TIME_BASIS_NOT_VERIFIED,El divisor histórico no confirma duración o vida útil efectiva del equipo,Precios unitarios!G30
+REVIEW,APU-002,APU-002-R004,EQUIPMENT_TIME_BASIS_NOT_VERIFIED,El divisor histórico no confirma duración o vida útil efectiva del equipo,Precios unitarios!G60
+REVIEW,APU-004,APU-004-R010,EQUIPMENT_TIME_BASIS_NOT_VERIFIED,El divisor histórico no confirma duración o vida útil efectiva del equipo,Precios unitarios!G130
+REVIEW,APU-007,APU-007-R007,MISSING_RESOURCE_CODE,El insumo carece de código; se creó un ID de renglón sin inventar SKU,Precios unitarios!G236
+REVIEW,APU-007,APU-007-R008,MISSING_RESOURCE_CODE,El insumo carece de código; se creó un ID de renglón sin inventar SKU,Precios unitarios!G237
+REVIEW,APU-008,APU-008-R004,MISSING_RESOURCE_CODE,El insumo carece de código; se creó un ID de renglón sin inventar SKU,Precios unitarios!G270
+REVIEW,APU-008,APU-008-R005,MISSING_RESOURCE_CODE,El insumo carece de código; se creó un ID de renglón sin inventar SKU,Precios unitarios!G271
+REVIEW,APU-009,APU-009-R009,MISSING_RESOURCE_CODE,El insumo carece de código; se creó un ID de renglón sin inventar SKU,Precios unitarios!G309
+REVIEW,APU-009,APU-009-R010,MISSING_RESOURCE_CODE,El insumo carece de código; se creó un ID de renglón sin inventar SKU,Precios unitarios!G310
+REVIEW,APU-009,APU-009-R011,MISSING_RESOURCE_CODE,El insumo carece de código; se creó un ID de renglón sin inventar SKU,Precios unitarios!G311
+REVIEW,APU-010,APU-010-R010,MISSING_RESOURCE_CODE,El insumo carece de código; se creó un ID de renglón sin inventar SKU,Precios unitarios!G350
+REVIEW,APU-010,APU-010-R011,MISSING_RESOURCE_CODE,El insumo carece de código; se creó un ID de renglón sin inventar SKU,Precios unitarios!G351
+REVIEW,APU-010,APU-010-R012,MISSING_RESOURCE_CODE,El insumo carece de código; se creó un ID de renglón sin inventar SKU,Precios unitarios!G352
+HIGH,APU-010,,CD_NOT_RECONCILED,Suma de  recursos menos costo directo del APU = -23.338799999999943 MXN,Precios unitarios!G336
+REVIEW,APU-011,APU-011-R007,MISSING_RESOURCE_CODE,El insumo carece de código; se creó un ID de renglón sin inventar SKU,Precios unitarios!G388
+REVIEW,APU-011,APU-011-R008,MISSING_RESOURCE_CODE,El insumo carece de código; se creó un ID de renglón sin inventar SKU,Precios unitarios!G389
+REVIEW,APU-011,APU-011-R009,MISSING_RESOURCE_CODE,El insumo carece de código; se creó un ID de renglón sin inventar SKU,Precios unitarios!G390
+HIGH,APU-014,,CD_NOT_RECONCILED,Suma de  recursos menos costo directo del APU = 14.688800000000007 MXN,Precios unitarios!G476
+HIGH,APU-016,,CD_NOT_RECONCILED,Suma de  recursos menos costo directo del APU = 259.5021333333334161 MXN,Precios unitarios!G550
+HIGH,APU-017,,CD_NOT_RECONCILED,Suma de  recursos menos costo directo del APU = -3.671900000000212 MXN,Precios unitarios!G588
+HIGH,APU-018,,CD_NOT_RECONCILED,Suma de  recursos menos costo directo del APU = 22.950749999999994 MXN,Precios unitarios!G617
+HIGH,APU-019,,CD_NOT_RECONCILED,Suma de  recursos menos costo directo del APU = 12.241166666666664 MXN,Precios unitarios!G653
+REVIEW,APU-020,APU-020-R002,MISSING_RESOURCE_CODE,El insumo carece de código; se creó un ID de renglón sin inventar SKU,Precios unitarios!G693
+REVIEW,APU-020,APU-020-R003,MISSING_RESOURCE_CODE,El insumo carece de código; se creó un ID de renglón sin inventar SKU,Precios unitarios!G694
+REVIEW,APU-020,APU-020-R004,MISSING_RESOURCE_CODE,El insumo carece de código; se creó un ID de renglón sin inventar SKU,Precios unitarios!G695
+HIGH,APU-020,,CD_NOT_RECONCILED,Suma de  recursos menos costo directo del APU = 12.240666666666904 MXN,Precios unitarios!G688
+HIGH,APU-029,,CD_NOT_RECONCILED,Suma de  recursos menos costo directo del APU = 7.2662400000000003 MXN,Precios unitarios!G993
+HIGH,APU-030,,CD_NOT_RECONCILED,Suma de  recursos menos costo directo del APU = 15.8022000000000003 MXN,Precios unitarios!G1026
+REVIEW,APU-031,APU-031-R003,FIXED_OPERATOR_FACTOR_IGNORED,La fuente señala importe fijo aunque el factor es distinto de 1,Precios unitarios!G1064
+REVIEW,APU-031,APU-031-R004,FIXED_OPERATOR_FACTOR_IGNORED,La fuente señala importe fijo aunque el factor es distinto de 1,Precios unitarios!G1065
+REVIEW,APU-031,APU-031-R005,FIXED_OPERATOR_FACTOR_IGNORED,La fuente señala importe fijo aunque el factor es distinto de 1,Precios unitarios!G1066
+REVIEW,APU-031,APU-031-R006,FIXED_OPERATOR_FACTOR_IGNORED,La fuente señala importe fijo aunque el factor es distinto de 1,Precios unitarios!G1067
+REVIEW,APU-031,APU-031-R007,FIXED_OPERATOR_FACTOR_IGNORED,La fuente señala importe fijo aunque el factor es distinto de 1,Precios unitarios!G1071
+REVIEW,APU-032,APU-032-R004,FIXED_OPERATOR_FACTOR_IGNORED,La fuente señala importe fijo aunque el factor es distinto de 1,Precios unitarios!G1100
+REVIEW,APU-032,APU-032-R005,FIXED_OPERATOR_FACTOR_IGNORED,La fuente señala importe fijo aunque el factor es distinto de 1,Precios unitarios!G1101
+REVIEW,APU-032,APU-032-R006,FIXED_OPERATOR_FACTOR_IGNORED,La fuente señala importe fijo aunque el factor es distinto de 1,Precios unitarios!G1102
+REVIEW,APU-032,APU-032-R007,FIXED_OPERATOR_FACTOR_IGNORED,La fuente señala importe fijo aunque el factor es distinto de 1,Precios unitarios!G1106
+REVIEW,APU-033,APU-033-R002,FIXED_OPERATOR_FACTOR_IGNORED,La fuente señala importe fijo aunque el factor es distinto de 1,Precios unitarios!G1132
+REVIEW,APU-033,APU-033-R003,FIXED_OPERATOR_FACTOR_IGNORED,La fuente señala importe fijo aunque el factor es distinto de 1,Precios unitarios!G1133
+REVIEW,APU-007,,DUPLICATED_SOURCE_APU_CODE,Código fuente INS.ELE.002 también corresponde a APU-009,Precios unitarios!G225
+REVIEW,APU-009,,DUPLICATED_SOURCE_APU_CODE,Código fuente INS.ELE.002 también corresponde a APU-007,Precios unitarios!G296
+REVIEW,APU-014,,DUPLICATED_SOURCE_APU_CODE,Código fuente INS.HID.003 también corresponde a APU-017,Precios unitarios!G476
+REVIEW,APU-017,,DUPLICATED_SOURCE_APU_CODE,Código fuente INS.HID.003 también corresponde a APU-014,Precios unitarios!G588
+REVIEW,APU-015,,DUPLICATED_SOURCE_APU_CODE,Código fuente INS.HID.004 también corresponde a APU-016,Precios unitarios!G512
+REVIEW,APU-016,,DUPLICATED_SOURCE_APU_CODE,Código fuente INS.HID.004 también corresponde a APU-015,Precios unitarios!G550
+REVIEW,APU-019,,DUPLICATED_SOURCE_APU_CODE,Código fuente INS.SAN.002 también corresponde a APU-020,Precios unitarios!G653
+REVIEW,APU-020,,DUPLICATED_SOURCE_APU_CODE,Código fuente INS.SAN.002 también corresponde a APU-019,Precios unitarios!G688
+REVIEW,APU-021,,DUPLICATED_SOURCE_APU_CODE,Código fuente 10901-096 también corresponde a APU-022,Precios unitarios!G722
+REVIEW,APU-022,,DUPLICATED_SOURCE_APU_CODE,Código fuente 10901-096 también corresponde a APU-021,Precios unitarios!G754
+REVIEW,APU-024,,DUPLICATED_SOURCE_APU_CODE,"Código fuente 10701-105 también corresponde a APU-025, APU-026, APU-027, APU-028",Precios unitarios!G824
+REVIEW,APU-025,,DUPLICATED_SOURCE_APU_CODE,"Código fuente 10701-105 también corresponde a APU-024, APU-026, APU-027, APU-028",Precios unitarios!G863
+REVIEW,APU-026,,DUPLICATED_SOURCE_APU_CODE,"Código fuente 10701-105 también corresponde a APU-024, APU-025, APU-027, APU-028",Precios unitarios!G897
+REVIEW,APU-027,,DUPLICATED_SOURCE_APU_CODE,"Código fuente 10701-105 también corresponde a APU-024, APU-025, APU-026, APU-028",Precios unitarios!G931
+REVIEW,APU-028,,DUPLICATED_SOURCE_APU_CODE,"Código fuente 10701-105 también corresponde a APU-024, APU-025, APU-026, APU-027",Precios unitarios!G965
+REVIEW,APU-035,,DUPLICATED_SOURCE_APU_CODE,"Código fuente INS.ELE.009 también corresponde a APU-036, APU-037",Precios unitarios!G1190
+REVIEW,APU-036,,DUPLICATED_SOURCE_APU_CODE,"Código fuente INS.ELE.009 también corresponde a APU-035, APU-037",Precios unitarios!G1221
+REVIEW,APU-037,,DUPLICATED_SOURCE_APU_CODE,"Código fuente INS.ELE.009 también corresponde a APU-035, APU-036",Precios unitarios!G1252
+BLOCK,APU-036,,SOURCE_DESCRIPTION_MATERIAL_CONFLICT,Descripción de interruptor termomagnético; insumo principal incompatible (minisplit YORK 1 TR) según auditoría documental anterior.,Precios unitarios!G1221:G1226
+BLOCK,APU-037,APU-037-R001,UNIT_RATE_VS_EXTENSION_CONFLICT,"Auditoría de origen señala precio base 7,399 y extensión 480 sin fórmula; ficha Recetas guarda 480 como tasa. No reconciliar sin libro origen.",Precios unitarios!G1255

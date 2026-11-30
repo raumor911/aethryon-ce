@@ -1,0 +1,710 @@
+{
+  "schema_version": "FORGARYON-UQ-2.0.0",
+  "project_id": "RAUVIA-WEB-SAAS-BUSINESS-DEMO",
+  "revision": 1,
+  "case_kind": "synthetic",
+  "currency": "MXN",
+  "minor_unit_digits": 2,
+  "horizon": {
+    "start_date": "2026-11-01",
+    "months": 13
+  },
+  "evidence_cutoff": "2026-10-29T00:00:00Z",
+  "evidence": [
+    {
+      "id": "E-SYNTH",
+      "source_reference": "Synthetic arithmetic fixture; not market data",
+      "source_group": "SYNTHETIC",
+      "causal_group": "SYNTHETIC",
+      "fact_date": "2026-10-28T12:00:00Z",
+      "publication_date": "2026-10-28T12:00:00Z",
+      "available_at": "2026-10-28T12:00:00Z",
+      "status": "estimated",
+      "method": "Declared synthetic case for reproducibility testing",
+      "assumptions": [
+        "All prices, qualitative risks and rates are illustrative and uncalibrated"
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "id": "ONE",
+      "unit": "1",
+      "values": {
+        "optimistic": "1",
+        "base": "1",
+        "stress": "1"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "MODULE-COUNT",
+      "unit": "1",
+      "values": {
+        "optimistic": "2",
+        "base": "2",
+        "stress": "2"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "UX-HOURS",
+      "unit": "hour",
+      "values": {
+        "optimistic": "8",
+        "base": "10",
+        "stress": "12"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "BE-HOURS",
+      "unit": "hour",
+      "values": {
+        "optimistic": "20",
+        "base": "30",
+        "stress": "45"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "TOKENS",
+      "unit": "token",
+      "values": {
+        "optimistic": "1000000",
+        "base": "2000000",
+        "stress": "4000000"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "SERVER-Q",
+      "unit": "server",
+      "values": {
+        "optimistic": "1",
+        "base": "1",
+        "stress": "1"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "LICENSE-Q",
+      "unit": "license",
+      "values": {
+        "optimistic": "1",
+        "base": "1",
+        "stress": "1"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "UX-PRICE",
+      "unit": "MXN",
+      "values": {
+        "optimistic": "500",
+        "base": "500",
+        "stress": "500"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "BE-PRICE",
+      "unit": "MXN",
+      "values": {
+        "optimistic": "600",
+        "base": "600",
+        "stress": "600"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "TOKEN-PRICE",
+      "unit": "MXN",
+      "values": {
+        "optimistic": "50",
+        "base": "50",
+        "stress": "50"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "SERVER-PRICE",
+      "unit": "MXN",
+      "values": {
+        "optimistic": "1000",
+        "base": "1000",
+        "stress": "1000"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "LICENSE-PRICE",
+      "unit": "MXN",
+      "values": {
+        "optimistic": "1200",
+        "base": "1200",
+        "stress": "1200"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "VALIDATION-HOURS",
+      "unit": "hour",
+      "values": {
+        "optimistic": "10",
+        "base": "20",
+        "stress": "30"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "VALIDATION-PRICE",
+      "unit": "MXN",
+      "values": {
+        "optimistic": "400",
+        "base": "400",
+        "stress": "400"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "UX",
+      "name": "UX",
+      "kind": "human_time",
+      "unit": "hour",
+      "price_variable_id": "UX-PRICE",
+      "price_basis_quantity": "1",
+      "evidence_ids": [
+        "E-SYNTH"
+      ],
+      "modality": "human",
+      "subtype": "software_development"
+    },
+    {
+      "id": "BACKEND",
+      "name": "BACKEND",
+      "kind": "human_time",
+      "unit": "hour",
+      "price_variable_id": "BE-PRICE",
+      "price_basis_quantity": "1",
+      "evidence_ids": [
+        "E-SYNTH"
+      ],
+      "modality": "human",
+      "subtype": "software_development"
+    },
+    {
+      "id": "API",
+      "name": "API",
+      "kind": "consumable",
+      "unit": "token",
+      "price_variable_id": "TOKEN-PRICE",
+      "price_basis_quantity": "1000000",
+      "evidence_ids": [
+        "E-SYNTH"
+      ],
+      "modality": "digital",
+      "subtype": "tokens"
+    },
+    {
+      "id": "SERVER",
+      "name": "SERVER",
+      "kind": "fixed_asset",
+      "unit": "server",
+      "price_variable_id": "SERVER-PRICE",
+      "price_basis_quantity": "1",
+      "evidence_ids": [
+        "E-SYNTH"
+      ],
+      "modality": "digital",
+      "subtype": "infrastructure"
+    },
+    {
+      "id": "LICENSE",
+      "name": "LICENSE",
+      "kind": "fixed_asset",
+      "unit": "license",
+      "price_variable_id": "LICENSE-PRICE",
+      "price_basis_quantity": "1",
+      "evidence_ids": [
+        "E-SYNTH"
+      ],
+      "modality": "digital",
+      "subtype": "license"
+    },
+    {
+      "id": "VALIDATION",
+      "name": "VALIDATION",
+      "kind": "human_time",
+      "unit": "hour",
+      "price_variable_id": "VALIDATION-PRICE",
+      "price_basis_quantity": "1",
+      "evidence_ids": [
+        "E-SYNTH"
+      ],
+      "modality": "human",
+      "subtype": "consulting"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "PROJECT",
+      "kind": "assembly",
+      "name": "PROJECT",
+      "children": [
+        {
+          "node_id": "MODULE",
+          "multiplier_variable_id": "MODULE-COUNT"
+        },
+        {
+          "node_id": "OPERATIONS",
+          "multiplier_variable_id": "ONE"
+        },
+        {
+          "node_id": "VALIDATION-COST",
+          "multiplier_variable_id": "ONE"
+        }
+      ],
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "MODULE",
+      "kind": "assembly",
+      "name": "MODULE",
+      "children": [
+        {
+          "node_id": "BUILD-UX",
+          "multiplier_variable_id": "ONE"
+        },
+        {
+          "node_id": "BUILD-BE",
+          "multiplier_variable_id": "ONE"
+        }
+      ],
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "OPERATIONS",
+      "kind": "assembly",
+      "name": "OPERATIONS",
+      "children": [
+        {
+          "node_id": "RUN-API",
+          "multiplier_variable_id": "ONE"
+        },
+        {
+          "node_id": "RUN-SERVER",
+          "multiplier_variable_id": "ONE"
+        },
+        {
+          "node_id": "RUN-LICENSE",
+          "multiplier_variable_id": "ONE"
+        }
+      ],
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "BUILD-UX",
+      "kind": "resource_use",
+      "name": "BUILD-UX",
+      "resource_id": "UX",
+      "quantity_variable_id": "UX-HOURS",
+      "cost_class": "capex",
+      "schedule": {
+        "kind": "one_time",
+        "month": 0
+      },
+      "risk_ids": [
+        "R-TECH"
+      ],
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "BUILD-BE",
+      "kind": "resource_use",
+      "name": "BUILD-BE",
+      "resource_id": "BACKEND",
+      "quantity_variable_id": "BE-HOURS",
+      "cost_class": "capex",
+      "schedule": {
+        "kind": "one_time",
+        "month": 0
+      },
+      "risk_ids": [
+        "R-TECH"
+      ],
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "RUN-API",
+      "kind": "resource_use",
+      "name": "RUN-API",
+      "resource_id": "API",
+      "quantity_variable_id": "TOKENS",
+      "cost_class": "opex",
+      "schedule": {
+        "kind": "recurring",
+        "start_month": 0,
+        "end_month_exclusive": 13,
+        "interval_months": 1
+      },
+      "risk_ids": [],
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "RUN-SERVER",
+      "kind": "resource_use",
+      "name": "RUN-SERVER",
+      "resource_id": "SERVER",
+      "quantity_variable_id": "SERVER-Q",
+      "cost_class": "opex",
+      "schedule": {
+        "kind": "recurring",
+        "start_month": 0,
+        "end_month_exclusive": 13,
+        "interval_months": 1
+      },
+      "risk_ids": [
+        "R-OPS"
+      ],
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "RUN-LICENSE",
+      "kind": "resource_use",
+      "name": "RUN-LICENSE",
+      "resource_id": "LICENSE",
+      "quantity_variable_id": "LICENSE-Q",
+      "cost_class": "opex",
+      "schedule": {
+        "kind": "recurring",
+        "start_month": 0,
+        "end_month_exclusive": 13,
+        "interval_months": 12
+      },
+      "risk_ids": [],
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "VALIDATION-COST",
+      "kind": "resource_use",
+      "name": "VALIDATION-COST",
+      "resource_id": "VALIDATION",
+      "quantity_variable_id": "VALIDATION-HOURS",
+      "cost_class": "capex",
+      "schedule": {
+        "kind": "one_time",
+        "month": 0
+      },
+      "risk_ids": [],
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    }
+  ],
+  "root_node_id": "PROJECT",
+  "risk_policy": {
+    "id": "DEMO-CONTINGENCY",
+    "version": "0.1.0",
+    "status": "illustrative",
+    "method": "additive_capped",
+    "cap_rate": "0.25",
+    "dimensions": [
+      {
+        "id": "technological",
+        "rates": {
+          "BAJO": "0.02",
+          "MEDIO": "0.05",
+          "ALTO": "0.10"
+        }
+      },
+      {
+        "id": "operational",
+        "rates": {
+          "BAJO": "0.02",
+          "MEDIO": "0.05",
+          "ALTO": "0.10"
+        }
+      }
+    ],
+    "evidence_ids": [
+      "E-SYNTH"
+    ],
+    "rationale": "Illustrative caller-supplied contingency policy. Not a success probability, learned calibration or commercial markup."
+  },
+  "risk_variables": [
+    {
+      "id": "R-TECH",
+      "dimension_id": "technological",
+      "level": "ALTO",
+      "source_framework": "AETHRYON",
+      "source_run_id": "SYNTHETIC-AETHRYON-R1",
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "R-OPS",
+      "dimension_id": "operational",
+      "level": "MEDIO",
+      "source_framework": "AETHRYON",
+      "source_run_id": "SYNTHETIC-AETHRYON-R1",
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    }
+  ],
+  "deployment_plan": {
+    "schema_version": "1.0.0",
+    "domain": "business",
+    "template_version": "1.0.0",
+    "external_artifacts": [
+      {
+        "id": "BRIEF",
+        "kind": "business_brief",
+        "reference": "fixture://saas/brief",
+        "evidence_ids": [
+          "E-SYNTH"
+        ]
+      },
+      {
+        "id": "SOURCE",
+        "kind": "source",
+        "reference": "fixture://saas/source-v1",
+        "evidence_ids": [
+          "E-SYNTH"
+        ]
+      }
+    ],
+    "phases": [
+      {
+        "id": "validation",
+        "role": "validation",
+        "depends_on": []
+      },
+      {
+        "id": "setup",
+        "role": "setup",
+        "depends_on": []
+      },
+      {
+        "id": "launch",
+        "role": "launch",
+        "depends_on": []
+      },
+      {
+        "id": "operations",
+        "role": "operations",
+        "depends_on": []
+      }
+    ],
+    "tasks": [
+      {
+        "id": "VALIDATE",
+        "name": "VALIDATE",
+        "phase_id": "validation",
+        "execution_kind": "work",
+        "duration_hours": "20",
+        "depends_on": [],
+        "action": {
+          "kind": "business.validate",
+          "parameters": {
+            "input_artifact_id": "BRIEF",
+            "output_artifact_id": "VALIDATED",
+            "hypothesis_ref": "fixture://rauvia-web/problem-hypothesis",
+            "acceptance_criteria_ref": "fixture://rauvia-web/validation-criteria"
+          }
+        },
+        "quantified_node_ids": [
+          "VALIDATION-COST"
+        ],
+        "cost_treatment": "quantified",
+        "cost_rationale": "Owns the linked financial packages over their complete horizon"
+      },
+      {
+        "id": "SETUP",
+        "name": "SETUP",
+        "phase_id": "setup",
+        "execution_kind": "work",
+        "duration_hours": "4",
+        "depends_on": [],
+        "action": {
+          "kind": "business.setup",
+          "parameters": {
+            "input_artifact_id": "VALIDATED",
+            "output_artifact_id": "CONFIG",
+            "service_ref": "rauvia-web-saas-demo",
+            "operating_model_ref": "fixture://rauvia-web/operating-model"
+          }
+        },
+        "quantified_node_ids": [],
+        "cost_treatment": "no_incremental_cost",
+        "cost_rationale": "Synthetic assumption: work included in existing quantified packages; no incremental charge"
+      },
+      {
+        "id": "BUILD",
+        "name": "BUILD",
+        "phase_id": "setup",
+        "execution_kind": "work",
+        "duration_hours": "80",
+        "depends_on": [
+          "SETUP"
+        ],
+        "action": {
+          "kind": "digital.build",
+          "parameters": {
+            "input_artifact_id": "SOURCE",
+            "output_artifact_id": "RELEASE",
+            "project_ref": "rauvia-web-saas-demo",
+            "build_profile": "web_service"
+          }
+        },
+        "quantified_node_ids": [
+          "BUILD-UX",
+          "BUILD-BE"
+        ],
+        "cost_treatment": "quantified",
+        "cost_rationale": "Owns the linked financial packages over their complete horizon"
+      },
+      {
+        "id": "DEPLOY",
+        "name": "DEPLOY",
+        "phase_id": "launch",
+        "execution_kind": "work",
+        "duration_hours": "1",
+        "depends_on": [],
+        "action": {
+          "kind": "digital.deploy",
+          "parameters": {
+            "input_artifact_id": "RELEASE",
+            "output_artifact_id": "PREVIEW",
+            "project_ref": "rauvia-web-saas-demo",
+            "provider": "vercel",
+            "environment": "preview"
+          }
+        },
+        "quantified_node_ids": [],
+        "cost_treatment": "no_incremental_cost",
+        "cost_rationale": "Synthetic assumption: work included in existing quantified packages; no incremental charge"
+      },
+      {
+        "id": "VERIFY",
+        "name": "VERIFY",
+        "phase_id": "launch",
+        "execution_kind": "work",
+        "duration_hours": "2",
+        "depends_on": [
+          "DEPLOY"
+        ],
+        "action": {
+          "kind": "digital.verify",
+          "parameters": {
+            "input_artifact_id": "PREVIEW",
+            "output_artifact_id": "VERIFIED",
+            "checks": [
+              "http_200",
+              "smoke"
+            ],
+            "acceptance_criteria_ref": "fixture://saas/acceptance"
+          }
+        },
+        "quantified_node_ids": [],
+        "cost_treatment": "no_incremental_cost",
+        "cost_rationale": "Synthetic assumption: work included in existing quantified packages; no incremental charge"
+      },
+      {
+        "id": "LAUNCH",
+        "name": "LAUNCH",
+        "phase_id": "launch",
+        "execution_kind": "work",
+        "duration_hours": "1",
+        "depends_on": [
+          "VERIFY"
+        ],
+        "action": {
+          "kind": "business.launch",
+          "parameters": {
+            "input_artifact_id": "VERIFIED",
+            "output_artifact_id": "LAUNCHED",
+            "service_ref": "rauvia-web-saas-demo",
+            "launch_checklist_ref": "fixture://saas/launch-checklist"
+          }
+        },
+        "quantified_node_ids": [],
+        "cost_treatment": "no_incremental_cost",
+        "cost_rationale": "Synthetic assumption: work included in existing quantified packages; no incremental charge"
+      },
+      {
+        "id": "OPERATE",
+        "name": "OPERATE",
+        "phase_id": "operations",
+        "execution_kind": "recurring_operation",
+        "duration_hours": "0",
+        "depends_on": [],
+        "action": {
+          "kind": "business.operate",
+          "parameters": {
+            "input_artifact_id": "LAUNCHED",
+            "output_artifact_id": "RUNNING",
+            "service_ref": "rauvia-web-saas-demo",
+            "runbook_ref": "fixture://saas/runbook"
+          }
+        },
+        "quantified_node_ids": [
+          "RUN-API",
+          "RUN-SERVER",
+          "RUN-LICENSE"
+        ],
+        "cost_treatment": "quantified",
+        "cost_rationale": "Owns the linked financial packages over their complete horizon"
+      }
+    ],
+    "external_actions_enabled": false
+  }
+}

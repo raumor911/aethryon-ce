@@ -1,0 +1,330 @@
+{
+  "schema_version": "1.0.0",
+  "domain": "modular",
+  "mode": "historical_reproduction",
+  "scope_id": "ATSA-OFFICE-ARCHIVE-40FT-20261016",
+  "profile_sha256": "dad15baafd9a2736e987c4f05bd0424fe001ddf18c57ded3202c0f7515dbeb53",
+  "profile": {
+    "schema_version": "1.0.0",
+    "profile_id": "CAL-ATSA-OFFICE-ARCHIVE-40FT-20261016",
+    "version": "1.0.0",
+    "supersedes": null,
+    "domain": "modular",
+    "validation_level": "quote_replay",
+    "created_at": "2026-10-29T06:30:00Z",
+    "valid_from": "2026-10-29T06:30:00Z",
+    "valid_until": "2027-10-29T06:30:00Z",
+    "scope": {
+      "scope_id": "ATSA-OFFICE-ARCHIVE-40FT-20261016",
+      "region": "MX-CDMX",
+      "currency": "MXN",
+      "module_system": "ATSA-OFFICE-ARCHIVE-40FT-20261016",
+      "resource_rules": [
+        {
+          "kind": "consumable",
+          "modality": "physical",
+          "subtype": "physical_consumable",
+          "unit": "MXN"
+        }
+      ]
+    },
+    "history": [
+      {
+        "id": "ATSA-QUOTE-20261016",
+        "source_reference": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "content_sha256": "0990cb14726371064aeac3e983c27caea6126b486b0568a54c6390a7142a8156",
+        "hash_basis": "original_bytes",
+        "locator": "Pages 1-3 detailed cost breakdown; page 4 summary is a separate representation",
+        "event_at": "2026-10-16T00:00:00Z",
+        "available_at": "2026-10-26T19:26:04Z",
+        "record_kind": "historical_quote",
+        "independent_project_id": "ATSA-OFFICE-ARCHIVE-40FT-20261016"
+      }
+    ],
+    "fit": {
+      "method": "H01 printed indirect/direct exact ratio (152.87/2906.18); 8 percent exceptions inferred from printed profit/direct; all rows compared",
+      "training_project_ids": [
+        "ATSA-OFFICE-ARCHIVE-40FT-20261016"
+      ],
+      "validation_project_ids": [],
+      "independent_project_count": 1
+    },
+    "parameters": [
+      {
+        "id": "I",
+        "operation": "commercial_rate",
+        "input_unit": "1",
+        "output_unit": "1",
+        "historical_reference_ids": [
+          "ATSA-QUOTE-20261016"
+        ],
+        "rationale": "Historical quote only; not a current price or transferable production coefficient",
+        "numerator": "152.87",
+        "denominator": "2906.18"
+      },
+      {
+        "id": "F",
+        "operation": "commercial_rate",
+        "input_unit": "1",
+        "output_unit": "1",
+        "historical_reference_ids": [
+          "ATSA-QUOTE-20261016"
+        ],
+        "rationale": "Historical quote only; not a current price or transferable production coefficient",
+        "numerator": "1.5",
+        "denominator": "100"
+      },
+      {
+        "id": "U",
+        "operation": "commercial_rate",
+        "input_unit": "1",
+        "output_unit": "1",
+        "historical_reference_ids": [
+          "ATSA-QUOTE-20261016"
+        ],
+        "rationale": "Historical quote only; not a current price or transferable production coefficient",
+        "numerator": "20",
+        "denominator": "100"
+      },
+      {
+        "id": "C",
+        "operation": "commercial_rate",
+        "input_unit": "1",
+        "output_unit": "1",
+        "historical_reference_ids": [
+          "ATSA-QUOTE-20261016"
+        ],
+        "rationale": "Historical quote only; not a current price or transferable production coefficient",
+        "numerator": "4",
+        "denominator": "100"
+      },
+      {
+        "id": "T",
+        "operation": "commercial_rate",
+        "input_unit": "1",
+        "output_unit": "1",
+        "historical_reference_ids": [
+          "ATSA-QUOTE-20261016"
+        ],
+        "rationale": "Historical quote only; not a current price or transferable production coefficient",
+        "numerator": "16",
+        "denominator": "100"
+      },
+      {
+        "id": "U8",
+        "operation": "commercial_rate",
+        "input_unit": "1",
+        "output_unit": "1",
+        "historical_reference_ids": [
+          "ATSA-QUOTE-20261016"
+        ],
+        "rationale": "Historical quote only; not a current price or transferable production coefficient",
+        "numerator": "8",
+        "denominator": "100"
+      }
+    ],
+    "commercial_line_rules": [
+      {
+        "line_id": "CONT",
+        "indirect_eligible": false,
+        "finance_eligible": false,
+        "profit_eligible": false,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "H01",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "H02",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "H03",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "H04",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "H05",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "MP01",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "MP03",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "IE01",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "IE02",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "IE03",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "IE05",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "IE06",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "AA01",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U8"
+      },
+      {
+        "line_id": "AC02",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "AC03",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "AC04",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "AC05",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "AC06",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "CAN01",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U8"
+      },
+      {
+        "line_id": "CAN02",
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "profit_rate_parameter_id": "U8"
+      },
+      {
+        "line_id": "LOAD",
+        "indirect_eligible": false,
+        "finance_eligible": false,
+        "profit_eligible": false,
+        "profit_rate_parameter_id": "U"
+      },
+      {
+        "line_id": "TRUCK",
+        "indirect_eligible": false,
+        "finance_eligible": false,
+        "profit_eligible": false,
+        "profit_rate_parameter_id": "U"
+      }
+    ],
+    "limitations": [
+      "Quote replay only: no executed costs, consumption or productivity evidence.",
+      "ATSA is independent from Coffee B, but is used for fitting this profile, not held-out validation.",
+      "Detailed printed direct totals take precedence over rounded unit price times quantity; discrepancies remain open.",
+      "Historical 8/20 percent profit and 5.26 percent indirect are not transferred to current CE policy.",
+      "Summary and detail disagree; no final quote may be issued until reconciled.",
+      "Historical availability is not current stock or current price validity."
+    ]
+  },
+  "bindings": [
+    {
+      "parameter_id": "I",
+      "target_kind": "commercial_field",
+      "target_id": "indirect_rate",
+      "resource_ids": []
+    },
+    {
+      "parameter_id": "F",
+      "target_kind": "commercial_field",
+      "target_id": "finance_rate",
+      "resource_ids": []
+    },
+    {
+      "parameter_id": "U",
+      "target_kind": "commercial_field",
+      "target_id": "profit_rate",
+      "resource_ids": []
+    },
+    {
+      "parameter_id": "C",
+      "target_kind": "commercial_field",
+      "target_id": "commission_rate",
+      "resource_ids": []
+    },
+    {
+      "parameter_id": "T",
+      "target_kind": "commercial_field",
+      "target_id": "vat",
+      "resource_ids": []
+    }
+  ]
+}

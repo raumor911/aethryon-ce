@@ -1,0 +1,341 @@
+﻿FIC — Factor de Interés Cognitivo
+Dentro de NEXARYON-CI, FIC debe medir la capacidad de una publicación para detener la atención, provocar curiosidad y generar suficiente procesamiento cognitivo antes de que el usuario evalúe la oferta comercial.
+No mide intención de compra.
+No mide conversión.
+No mide alineación de mercado.
+Mide la probabilidad de que el contenido sea procesado.
+\boxed{FIC \in [0,1]}
+Donde:
+* FIC \approx 0: la pieza se ignora.
+* FIC \approx 0.5: genera atención moderada.
+* FIC \approx 1: alta capacidad de detener, involucrar y provocar exploración.
+________________
+
+
+1. Posición de FIC en NEXARYON-CI
+La secuencia propuesta queda así:
+\text{FIC} \rightarrow \text{CIV} \rightarrow \text{TYCHE} \rightarrow \text{NOX} \rightarrow \text{Convergencia}
+Interpretación:
+* FIC: ¿el usuario presta atención?
+* CIV: ¿percibe una intención comercial clara?
+* TYCHE: ¿la oferta coincide con una oportunidad real?
+* NOX: ¿qué barreras dificultan la decisión?
+* Convergencia: ¿qué tan probable es que la oportunidad avance?
+FIC funciona como una condición de entrada.
+Si FIC es bajo, el resto de los indicadores puede ser alto en teoría, pero la pieza difícilmente llegará a ser procesada.
+________________
+
+
+2. Modelo matemático base
+Propongo calcular FIC mediante seis dimensiones:
+FIC = w_C C + w_R R + w_U U + w_A A + w_D D + w_E E
+Donde:
+* C: curiosidad
+* R: relevancia
+* U: utilidad percibida
+* A: activación atencional
+* D: densidad cognitiva adecuada
+* E: evidencia empírica de interacción
+Con:
+\sum w_i = 1
+Pesos iniciales recomendados:
+\boxed{ FIC = 0.22C + 0.20R + 0.16U + 0.16A + 0.10D + 0.16E }
+________________
+
+
+3. Variables del modelo
+3.1 Curiosidad — C
+Mide cuánto deja abierta una pregunta que el usuario desea resolver.
+C \in [0,1]
+Componentes:
+C = 0.40Q + 0.35G + 0.25S
+Donde:
+* Q: presencia de pregunta o tensión
+* G: brecha de información
+* S: especificidad del estímulo
+Ejemplo:
+¿Qué incluye realmente una cotización de un contenedor modificado?
+Tiene mayor C que:
+Conoce nuestros contenedores.
+Porque introduce una brecha de información.
+________________
+
+
+3.2 Relevancia — R
+Mide qué tan directamente conecta el mensaje con una situación reconocible para el ICP.
+R = 0.45P + 0.30T + 0.25I
+Donde:
+* P: problema identificado
+* T: correspondencia con el momento del proyecto
+* I: identificación del ICP
+Ejemplo:
+La obra comienza el lunes y aún no tienes oficina.
+Tiene mayor relevancia para un responsable de obra que:
+Espacios para cualquier giro de negocio.
+________________
+
+
+3.3 Utilidad percibida — U
+Mide si el usuario espera recibir una respuesta, aprendizaje o criterio práctico.
+U = 0.40V + 0.35K + 0.25X
+Donde:
+* V: valor informativo
+* K: aplicabilidad
+* X: reducción esperada de incertidumbre
+Una publicación sobre:
+Comprar o rentar un contenedor: ¿qué conviene según la duración del proyecto?
+tendrá mayor utilidad percibida que una publicación puramente promocional.
+________________
+
+
+3.4 Activación atencional — A
+Mide la capacidad del mensaje de interrumpir el patrón de navegación.
+A = 0.35H + 0.30N + 0.20M + 0.15F
+Donde:
+* H: fuerza del encabezado
+* N: novedad
+* M: magnitud de la consecuencia
+* F: facilidad de lectura
+Ejemplo:
+Perder una semana de obra por no tener espacio operativo.
+puede activar más atención que:
+Oficinas disponibles para renta.
+________________
+
+
+3.5 Densidad cognitiva adecuada — D
+FIC no aumenta indefinidamente con más información.
+Una pieza demasiado simple puede ser irrelevante.
+Una demasiado compleja puede generar abandono.
+Por ello, D debe modelarse como una función de ajuste óptimo:
+D = \exp \left[ -\frac{(L-L^*)^2}{2\sigma^2} \right]
+Donde:
+* L: carga cognitiva observada
+* L^*: carga cognitiva óptima
+* \sigma: tolerancia al exceso o defecto de información
+Para Instagram, una primera calibración podría considerar:
+L^* \approx 0.45
+Es decir, la pieza debe tener suficiente información para generar interés, pero sin convertirse en una explicación pesada.
+________________
+
+
+4. Evidencia empírica — E
+La dimensión E permite ajustar FIC con resultados reales.
+No debe basarse sólo en interacciones absolutas, porque el alcance cambia entre publicaciones.
+Propongo:
+E = \alpha ER + \beta VR + \gamma SR + \delta RR
+Donde:
+* ER: tasa de interacción
+* VR: tasa de visualización
+* SR: tasa de guardado o compartido
+* RR: retención relativa
+Pesos iniciales:
+E = 0.35ER + 0.25VR + 0.25SR + 0.15RR
+________________
+
+
+5. Tasa de interacción normalizada
+ER = \frac{\text{Interacciones}}{\text{Alcance}}
+Pero para evitar distorsión por publicaciones con alcance muy pequeño, debe aplicarse suavización bayesiana:
+ER^* = \frac{I+\lambda \mu}{A+\lambda}
+Donde:
+* I: interacciones
+* A: alcance
+* \mu: tasa media histórica
+* \lambda: fuerza del prior
+Esto evita que una publicación con:
+* 5 interacciones
+* 20 personas alcanzadas
+parezca extraordinariamente superior a otra con:
+* 50 interacciones
+* 2,000 personas alcanzadas.
+________________
+
+
+6. Tasa de visualización
+VR = \frac{\text{Visualizaciones}}{\text{Alcance}}
+En tus datos, varias publicaciones tienen más visualizaciones que alcance, lo cual indica repeticiones de exposición.
+Esto puede ser positivo, pero debe limitarse para evitar que una repetición excesiva infle FIC.
+Propongo:
+VR_n = \min \left( 1,\frac{VR}{VR_{95}} \right)
+Donde VR_{95} es el percentil 95 histórico.
+________________
+
+
+7. Retención relativa
+Para reels o videos:
+RR = \frac{t_{\text{promedio}}}{t_{\text{duración}}}
+Si no se conoce la duración total, puede usarse una normalización contra la mediana histórica:
+RR_n = \frac{t_{\text{promedio}}}{\widetilde{t}}
+con límite superior:
+RR_n \leq 1
+________________
+
+
+8. FIC teórico y FIC observado
+Conviene separar dos versiones.
+FIC ex ante
+Se calcula antes de publicar:
+FIC_{pre} = 0.26C + 0.24R + 0.18U + 0.18A + 0.14D
+No incluye resultados reales.
+Sirve para evaluar el diseño del contenido.
+________________
+
+
+FIC ex post
+Se calcula después de publicar:
+FIC_{post} = (1-\rho)FIC_{pre} + \rho E
+Donde:
+\rho \in [0,1]
+y representa el peso de la evidencia observada.
+Al inicio:
+\rho = 0.30
+Con más datos históricos:
+\rho \rightarrow 0.60
+Esto permite que el sistema aprenda sin descartar por completo la evaluación estratégica.
+________________
+
+
+9. Modelo recomendado para CE
+Para Creativos Espacios, propongo comenzar con:
+\boxed{ FIC_{pre} = 0.28C + 0.24R + 0.18U + 0.18A + 0.12D }
+y después:
+\boxed{ FIC_{post} = 0.65FIC_{pre} + 0.35E }
+Esta ponderación reconoce que hoy todavía existe poca historia estructurada, por lo que no conviene que unas cuantas publicaciones dominen la calibración.
+________________
+ 
+
+
+10. Umbrales de interpretación
+
+
+FIC
+	Interpretación
+	0.00–0.29
+	Bajo interés cognitivo
+	0.30–0.49
+	Atención débil
+	0.50–0.64
+	Atención funcional
+	0.65–0.79
+	Interés alto
+	0.80–0.89
+	Interés muy alto
+	0.90–1.00
+	Captura cognitiva excepcional
+	
+
+
+
+11. Relación con CIV
+FIC y CIV no deben sumarse directamente como si fueran equivalentes.
+Una publicación puede tener:
+FIC \text{ alto},\quad CIV \text{ bajo}
+Ejemplo:
+¿Qué incluye una cotización?
+Genera curiosidad, pero no necesariamente intención comercial directa.
+También puede ocurrir:
+FIC \text{ bajo},\quad CIV \text{ alto}
+Ejemplo:
+Renta de oficinas disponibles. Solicita cotización.
+Es comercialmente claro, pero poco atractivo.
+Por ello propongo una interacción multiplicativa:
+VIC = FIC^\alpha \cdot CIV^\beta
+Donde VIC sería la visibilidad comercial procesada.
+Para CE:
+\alpha = 0.55,\qquad \beta = 0.45
+Entonces:
+\boxed{ VIC = FIC^{0.55} \cdot CIV^{0.45} }
+Esto penaliza piezas que tengan uno de los dos componentes demasiado bajo.
+________________
+
+
+12. Relación con TYCHE
+TYCHE mide sincronización entre la oferta y una oportunidad de mercado.
+Pero una oportunidad sincronizada no genera efecto si el mensaje no captura atención.
+Propongo:
+TYCHE_{efectivo} = TYCHE \cdot \left[ \eta +(1-\eta)FIC \right]
+Donde \eta representa el mínimo de sincronización que sobrevive aunque el contenido tenga poco interés.
+Para redes sociales:
+\eta = 0.30
+Por ejemplo:
+TYCHE=0.90,\qquad FIC=0.40
+TYCHE_{efectivo} = 0.90 \left[ 0.30+0.70(0.40) \right]
+TYCHE_{efectivo} = 0.90(0.58) = 0.522
+La oportunidad puede ser real, pero el contenido no logra activarla.
+________________
+
+
+13. Relación completa dentro de NEXARYON-CI
+La cadena podría expresarse así:
+P_{\text{avance}} = FIC^\alpha \cdot CIV^\beta \cdot TYCHE^\gamma \cdot (1-NOX)^\delta \cdot HEPHAESTUS^\epsilon
+Donde:
+* FIC permite que el mensaje sea procesado.
+* CIV hace visible la propuesta.
+* TYCHE sincroniza oferta y oportunidad.
+* NOX representa fricción.
+* HEPHAESTUS limita la capacidad de ejecución.
+Una primera parametrización:
+\boxed{ P_{\text{avance}} = FIC^{0.15} \cdot CIV^{0.15} \cdot TYCHE^{0.25} \cdot (1-NOX)^{0.25} \cdot HEPHAESTUS^{0.20} }
+FIC no debe tener el mayor peso porque no convierte por sí solo, pero sí debe actuar como condición previa.
+________________
+
+
+14. Penalización por clickbait
+FIC podría inflarse artificialmente con titulares exagerados.
+Por ello debe existir una penalización de coherencia:
+FIC_c = FIC \cdot (1-P_c)
+Donde:
+P_c = 0.50B + 0.30M + 0.20X
+* B: brecha entre promesa y contenido
+* M: exageración
+* X: irrelevancia respecto al ICP
+Si una publicación genera mucha interacción pero no corresponde a la oferta de CE, no debe considerarse una buena pieza dentro de NEXARYON-CI.
+________________
+
+
+15. Fórmula final recomendada
+Evaluación previa
+\boxed{ FIC_{pre} = 0.28C + 0.24R + 0.18U + 0.18A + 0.12D }
+Evidencia observada
+\boxed{ E = 0.35ER^* + 0.25VR_n + 0.25SR_n + 0.15RR_n }
+Resultado posterior
+\boxed{ FIC_{post} = \left( 0.65FIC_{pre} + 0.35E \right) (1-P_c) }
+________________
+
+
+16. Ejemplo simplificado
+Supongamos una publicación:
+¿Por qué algunas empresas rentan un contenedor en lugar de comprarlo?
+Valores estimados:
+C=0.90
+R=0.85
+U=0.88
+A=0.82
+D=0.90
+Entonces:
+FIC_{pre} = 0.28(0.90) + 0.24(0.85) + 0.18(0.88) + 0.18(0.82) + 0.12(0.90)
+FIC_{pre} = 0.252+ 0.204+ 0.1584+ 0.1476+ 0.108
+\boxed{FIC_{pre}=0.87}
+Si la evidencia posterior es:
+E=0.72
+y no existe penalización:
+FIC_{post} = 0.65(0.87) + 0.35(0.72)
+FIC_{post} = 0.5655+ 0.252
+\boxed{FIC_{post}=0.818}
+Clasificación:
+Interés cognitivo muy alto.
+________________
+
+
+Dictamen
+FIC debe incorporarse a NEXARYON-CI como un indicador antecedente, no como un indicador comercial final.
+Su función es medir:
+\boxed{ \text{probabilidad de que el contenido sea atendido y procesado} }
+La arquitectura queda:
+\boxed{ FIC \rightarrow CIV \rightarrow TYCHE \rightarrow NOX \rightarrow Convergencia }
+Y su valor principal será distinguir tres situaciones que antes podían confundirse:
+1. La oferta es buena, pero nadie presta atención.
+2. El contenido genera atención, pero no tiene intención comercial.
+3. La pieza combina atención, relevancia y oportunidad de mercado.
+Sólo el tercer caso representa una publicación comercialmente útil para NEXARYON-CI.

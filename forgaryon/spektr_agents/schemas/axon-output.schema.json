@@ -1,0 +1,512 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:spektr:agent:axon:0.2.1",
+  "title": "SPEKTR AXON stage output 0.2.1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "SPEKTR-STAGE-0.2.1"
+    },
+    "agent_id": {
+      "const": "SPEKTR_AXON"
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "domain": {
+      "enum": [
+        "architecture_modular",
+        "construction",
+        "software",
+        "business",
+        "operations",
+        "other"
+      ]
+    },
+    "stage_status": {
+      "enum": [
+        "proposed",
+        "requires_review",
+        "blocked"
+      ]
+    },
+    "input_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "model_provenance": {
+      "type": "object",
+      "properties": {
+        "provider": {
+          "enum": [
+            "openai",
+            "anthropic",
+            "human",
+            "other"
+          ]
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prompt_version": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "provider",
+        "model",
+        "prompt_version"
+      ],
+      "additionalProperties": false
+    },
+    "payload": {
+      "type": "object",
+      "properties": {
+        "requirements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+              },
+              "need_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                },
+                "minItems": 1
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1
+              },
+              "verification": {
+                "type": "string",
+                "minLength": 1
+              },
+              "critical": {
+                "type": "boolean"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "known",
+                  "estimated",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                },
+                "uniqueItems": true
+              },
+              "requirement_class": {
+                "enum": [
+                  "functional",
+                  "non_functional"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "need_ids",
+              "description",
+              "verification",
+              "critical",
+              "status",
+              "evidence_ids",
+              "requirement_class"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "system_nodes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "parent_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "level": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 3
+              },
+              "kind": {
+                "enum": [
+                  "system",
+                  "subsystem",
+                  "component",
+                  "unit"
+                ]
+              },
+              "requirement_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                },
+                "minItems": 1
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "known",
+                  "estimated",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                },
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "parent_id",
+              "level",
+              "kind",
+              "requirement_ids",
+              "status",
+              "evidence_ids"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "interfaces": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+              },
+              "from": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+              },
+              "to": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+              },
+              "flow": {
+                "type": "string",
+                "minLength": 1
+              },
+              "requirement_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                },
+                "minItems": 1
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "known",
+                  "estimated",
+                  "unknown",
+                  "not_applicable"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "from",
+              "to",
+              "flow",
+              "requirement_ids",
+              "status"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "dimension_rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+              },
+              "component_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+              },
+              "method": {
+                "enum": [
+                  "rectangle_area",
+                  "capacity_product"
+                ]
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "known",
+                  "estimated",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              "inputs": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "length_m": {
+                        "type": "string",
+                        "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+                      },
+                      "width_m": {
+                        "type": "string",
+                        "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+                      }
+                    },
+                    "required": [
+                      "length_m",
+                      "width_m"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "count": {
+                        "type": "string",
+                        "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+                      },
+                      "quantity_per_unit": {
+                        "type": "string",
+                        "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+                      }
+                    },
+                    "required": [
+                      "count",
+                      "quantity_per_unit"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "maxProperties": 0
+                  }
+                ]
+              },
+              "output_unit": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                },
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "id",
+              "component_id",
+              "method",
+              "status",
+              "inputs",
+              "output_unit",
+              "evidence_ids"
+            ],
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "method": {
+                      "const": "rectangle_area"
+                    },
+                    "status": {
+                      "enum": [
+                        "known",
+                        "estimated"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "method",
+                    "status"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "inputs": {
+                      "required": [
+                        "length_m",
+                        "width_m"
+                      ]
+                    },
+                    "output_unit": {
+                      "const": "m2"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "method": {
+                      "const": "capacity_product"
+                    },
+                    "status": {
+                      "enum": [
+                        "known",
+                        "estimated"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "method",
+                    "status"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "inputs": {
+                      "required": [
+                        "count",
+                        "quantity_per_unit"
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "status": {
+                      "enum": [
+                        "unknown",
+                        "not_applicable"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "inputs": {
+                      "maxProperties": 0
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "minItems": 0
+        },
+        "gaps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1
+              },
+              "related_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                },
+                "uniqueItems": true
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "known",
+                  "estimated",
+                  "unknown",
+                  "not_applicable"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "description",
+              "related_ids",
+              "status"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "requirements",
+        "system_nodes",
+        "interfaces",
+        "dimension_rules",
+        "gaps"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "agent_id",
+    "case_id",
+    "revision",
+    "domain",
+    "stage_status",
+    "input_refs",
+    "model_provenance",
+    "payload"
+  ],
+  "additionalProperties": false
+}

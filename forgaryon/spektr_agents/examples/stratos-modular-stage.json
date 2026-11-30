@@ -1,0 +1,147 @@
+{
+  "schema_version": "SPEKTR-STAGE-0.2.1",
+  "agent_id": "SPEKTR_STRATOS",
+  "case_id": "SPEKTR-DEMO-ARCHITECTURE_MODULAR",
+  "revision": 1,
+  "domain": "architecture_modular",
+  "stage_status": "requires_review",
+  "input_refs": [
+    "CASE:SPEKTR-DEMO-ARCHITECTURE_MODULAR"
+  ],
+  "model_provenance": {
+    "provider": "human",
+    "model": "synthetic-fixture",
+    "prompt_version": "SPEKTR-AGENT-PROMPTS-0.2.1"
+  },
+  "payload": {
+    "context_media": [
+      {
+        "medium": "humano",
+        "status": "unknown",
+        "findings": [],
+        "evidence_ids": [],
+        "non_applicability_reason": null
+      },
+      {
+        "medium": "economico",
+        "status": "unknown",
+        "findings": [],
+        "evidence_ids": [],
+        "non_applicability_reason": null
+      },
+      {
+        "medium": "fisico_climatico",
+        "status": "unknown",
+        "findings": [],
+        "evidence_ids": [],
+        "non_applicability_reason": null
+      },
+      {
+        "medium": "tecnologico",
+        "status": "unknown",
+        "findings": [],
+        "evidence_ids": [],
+        "non_applicability_reason": null
+      },
+      {
+        "medium": "politico_regulatorio",
+        "status": "unknown",
+        "findings": [],
+        "evidence_ids": [],
+        "non_applicability_reason": null
+      },
+      {
+        "medium": "urbano",
+        "status": "unknown",
+        "findings": [],
+        "evidence_ids": [],
+        "non_applicability_reason": null
+      }
+    ],
+    "stakeholders": [
+      {
+        "id": "ACT-01",
+        "role": "Solicitante sintético",
+        "activities": [],
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      }
+    ],
+    "causal_chain": [
+      {
+        "id": "CA-01",
+        "cause": "No existe un espacio operativo definido",
+        "effect": "La atención propuesta no puede organizarse",
+        "objective": "Formular una configuración verificable de módulo operativo",
+        "status": "estimated",
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      }
+    ],
+    "scope_axes": {
+      "ubicacion": {
+        "statement": "No demostrado: caso sintético para pruebas",
+        "status": "unknown",
+        "evidence_ids": []
+      },
+      "funcion": {
+        "statement": "No demostrado: caso sintético para pruebas",
+        "status": "estimated",
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      },
+      "tecnologia": {
+        "statement": "No demostrado: caso sintético para pruebas",
+        "status": "unknown",
+        "evidence_ids": []
+      },
+      "psicologia": {
+        "statement": "No demostrado: caso sintético para pruebas",
+        "status": "unknown",
+        "evidence_ids": []
+      },
+      "flexibilidad": {
+        "statement": "No demostrado: caso sintético para pruebas",
+        "status": "unknown",
+        "evidence_ids": []
+      }
+    },
+    "needs": [
+      {
+        "id": "N1",
+        "description": "Disponer de una capacidad técnica para operar",
+        "evidence_ids": [
+          "E-DEMO"
+        ],
+        "status": "estimated",
+        "acceptance_criterion": "Demostrar que una configuración satisface los requisitos aceptados"
+      }
+    ],
+    "constraints": [
+      {
+        "id": "C-DEMO",
+        "description": "No inferir cantidades ni presupuestos desconocidos",
+        "category": "governance",
+        "critical": true,
+        "status": "known",
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      }
+    ],
+    "unknowns": [
+      {
+        "id": "U01",
+        "question": "¿Cuáles son las dimensiones medidas del sitio y el programa aprobado?",
+        "blocks": [
+          "G-S2",
+          "G-S3"
+        ],
+        "resolution_owner": null
+      }
+    ]
+  }
+}

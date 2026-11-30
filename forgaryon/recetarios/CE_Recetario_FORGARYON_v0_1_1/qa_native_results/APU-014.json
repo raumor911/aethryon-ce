@@ -1,0 +1,175 @@
+{
+  "runtime": "2.3.0",
+  "project_id": "CE-APU-QA-APU-014",
+  "scope_version": "RESOURCE-REPLAY-0.1.0",
+  "input_sha256": "e173bbabf1ff34eb9dc49bb9f4449bdba5bd626da3b08e10353c6a65343cf35b",
+  "state": "E3",
+  "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+  "lines": [
+    {
+      "id": "APU-014",
+      "description": "Salida hidraulica para regadera de TUBOPLUS DE 1/2 incluye: 2 codos, 1 tee reducción de 19x13, 1 tapón, 1 conector cuerda exterior, 1.5 m. de tubo 13 mm. para alimentación el preico incluye, materiales, mano de obra, instalación, pruebas, equipo y herramienta.",
+      "quantity": "1",
+      "unit": "PZA",
+      "direct_unrounded": "1571.8666126436782433333333333333333333",
+      "direct": "1571.87",
+      "resources": [
+        {
+          "id": "APU-014-R001",
+          "amount_unrounded": "74.14"
+        },
+        {
+          "id": "APU-014-R002",
+          "amount_unrounded": "12.93"
+        },
+        {
+          "id": "APU-014-R003",
+          "amount_unrounded": "24.34"
+        },
+        {
+          "id": "APU-014-R004",
+          "amount_unrounded": "6.9905"
+        },
+        {
+          "id": "APU-014-R005",
+          "amount_unrounded": "5.2"
+        },
+        {
+          "id": "APU-014-R006",
+          "amount_unrounded": "52.17"
+        },
+        {
+          "id": "APU-014-R007",
+          "amount_unrounded": "5.11"
+        },
+        {
+          "id": "APU-014-R008",
+          "amount_unrounded": "507.75862068965523"
+        },
+        {
+          "id": "APU-014-R009",
+          "amount_unrounded": "234.48275862068968"
+        },
+        {
+          "id": "APU-014-R010",
+          "amount_unrounded": "612.02333333333333333333333333333333333"
+        },
+        {
+          "id": "APU-014-R011",
+          "amount_unrounded": "18.360700000000000000000000000000000000"
+        },
+        {
+          "id": "APU-014-R012",
+          "amount_unrounded": "18.360700000000000000000000000000000000"
+        }
+      ]
+    }
+  ],
+  "budget_analysis": {
+    "status": "NOT_ASSESSED",
+    "stage": "preliminary",
+    "band": "0.15",
+    "reason": "client budget not provided",
+    "final_fit": false,
+    "direct_cost_drivers": [
+      {
+        "id": "APU-014",
+        "description": "Salida hidraulica para regadera de TUBOPLUS DE 1/2 incluye: 2 codos, 1 tee reducción de 19x13, 1 tapón, 1 conector cuerda exterior, 1.5 m. de tubo 13 mm. para alimentación el preico incluye, materiales, mano de obra, instalación, pruebas, equipo y herramienta.",
+        "direct": "1571.87"
+      }
+    ]
+  },
+  "compliance_analysis": {
+    "status": "REVIEW",
+    "issues": [
+      "Municipality, state and MX country required for local applicability",
+      "Use case and complete process/hazard inventory required",
+      "LOCAL-CONSTRUCTION-PC: applicability review missing",
+      "Material zone inventory not defined"
+    ],
+    "rules": [
+      {
+        "rule_id": "LOCAL-CONSTRUCTION-PC",
+        "status": "REVIEW",
+        "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+        "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+      }
+    ],
+    "materials": [],
+    "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+  },
+  "totals": {
+    "commercial_model": "standard_company",
+    "direct": "1571.87",
+    "indirect": "0.00",
+    "finance": "0.00",
+    "risk": "0.00",
+    "cost": "1571.87",
+    "production_cost": "1571.87",
+    "sale_net": "2200.62",
+    "vat": "352.10",
+    "sale_total": "2552.72",
+    "gross_profit": "628.75",
+    "commission": "0.00",
+    "profit_after_commission": "628.75",
+    "markup_on_production_cost": "0.40000127236985246871560625242545503127",
+    "margin_on_sale_net": "0.28571493488198780343721314902163935618",
+    "retained_markup_on_cost": "0.40000127236985246871560625242545503127",
+    "rounding": "round direct lines then sale net then tax; HALF_UP",
+    "indirect_base": "1571.87",
+    "profit_basis": "full production cost"
+  },
+  "issues": [],
+  "audit": [
+    {
+      "module": "M00",
+      "status": "PASS",
+      "detail": "Version and identifiers checked"
+    },
+    {
+      "module": "M01",
+      "status": "PASS",
+      "detail": "Intake and evidence registered"
+    },
+    {
+      "module": "M02",
+      "status": "PROVISIONAL",
+      "detail": "Design recorded; runtime does not infer structure from imagery"
+    },
+    {
+      "module": "M02C",
+      "status": "REVIEW",
+      "detail": "Regulatory and material screening; no certification issued"
+    },
+    {
+      "module": "M03",
+      "status": "PASS",
+      "detail": "Quantity generators and units checked"
+    },
+    {
+      "module": "M04",
+      "status": "PASS",
+      "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+    },
+    {
+      "module": "M05",
+      "status": "PASS",
+      "detail": "Resources, purchasing and recipe totals calculated"
+    },
+    {
+      "module": "M06",
+      "status": "PASS",
+      "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+    },
+    {
+      "module": "M07",
+      "status": "PASS",
+      "detail": "Arithmetic validated; empirical precision remains unvalidated"
+    },
+    {
+      "module": "M08",
+      "status": "PROVISIONAL",
+      "detail": "Calculated data ready for agent draft; no document or external sending performed"
+    }
+  ]
+}

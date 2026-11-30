@@ -1,0 +1,124 @@
+{
+  "schema_version": "SPEKTR-AGENT-EXECUTION-POLICY-0.2.1",
+  "status": "draft_experimental",
+  "parent": "SPEKTR-POLICY-0.2.0",
+  "provider_neutral": true,
+  "execution_order": [
+    "STRATOS",
+    "AXON",
+    "MORPHO"
+  ],
+  "artifact_contract": "SPEKTR-STAGE-0.2.1",
+  "gates_owner": "AETHRYON_ORCHESTRATOR",
+  "gate_eligibility": "Only external reviewed, never from stage model output",
+  "stage_state_values": [
+    "proposed",
+    "blocked",
+    "requires_review"
+  ],
+  "status_values": [
+    "known",
+    "estimated",
+    "unknown",
+    "not_applicable"
+  ],
+  "stratos_domain_media": {
+    "architecture_modular": [
+      "humano",
+      "economico",
+      "fisico_climatico",
+      "tecnologico",
+      "politico_regulatorio",
+      "urbano"
+    ],
+    "construction": [
+      "humano",
+      "economico",
+      "fisico_climatico",
+      "tecnologico",
+      "politico_regulatorio",
+      "urbano"
+    ],
+    "software": [
+      "usuarios",
+      "presupuesto",
+      "plataforma",
+      "seguridad",
+      "regulacion",
+      "operaciones"
+    ],
+    "business": [
+      "humanos",
+      "economicos",
+      "mercado",
+      "regulacion",
+      "tecnologia",
+      "operaciones"
+    ],
+    "operations": [
+      "actores",
+      "presupuesto",
+      "instalaciones",
+      "equipos",
+      "regulacion",
+      "procesos"
+    ],
+    "other": []
+  },
+  "axon_levels": {
+    "system": 0,
+    "subsystem": 1,
+    "component": 2,
+    "unit": 3
+  },
+  "dimension_ops": {
+    "rectangle_area": {
+      "required_inputs": [
+        "length_m",
+        "width_m"
+      ],
+      "output_unit": "m2",
+      "law": "length_m * width_m"
+    },
+    "capacity_product": {
+      "required_inputs": [
+        "count",
+        "quantity_per_unit"
+      ],
+      "output_unit": "from_input",
+      "law": "count * quantity_per_unit"
+    }
+  },
+  "morpho_architecture_relation_grades": [
+    "A",
+    "E",
+    "I",
+    "O",
+    "U",
+    "X"
+  ],
+  "alternative_selection": "proposed_only",
+  "model_grants": {
+    "decide_gate": false,
+    "authorize_external_action": false,
+    "declare_normative_compliance": false,
+    "calculate_money": false
+  },
+  "core_compatibility": {
+    "solution_schema": "SPEKTR-SOLUTION-0.2.0",
+    "forgaryon_schema": "FORGARYON-UQ-2.0.0",
+    "aethryon_runtime": "2.0.0"
+  },
+  "numeric": {
+    "representation": "decimal_string",
+    "python_decimal": true,
+    "floating_point_critical": false
+  },
+  "change_control": "Any change to upstream IDs or assumptions creates new revision; prior outputs immutable",
+  "missing_data": {
+    "unknown_is_zero": false,
+    "status_unknown_requires_null_or_missing_parameter": true,
+    "unjustified_defaults": false
+  },
+  "source_ref": "ARKHÉ SPEKTR diseño + AETHRYON DRAFT v2 / FORGARYON Universal 0.2.0"
+}

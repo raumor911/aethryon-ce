@@ -1,0 +1,35 @@
+{
+  "version": "2.2.0",
+  "id": "CE-MARKUP-40",
+  "confirmed_by": "User in current chat",
+  "profit_mode": "markup",
+  "profit_rate": "0.40",
+  "cost_base": [
+    "direct",
+    "indirect",
+    "finance",
+    "explicit_risk_reserve"
+  ],
+  "formula": "sale_net=production_cost*1.40 before any explicit commission coverage",
+  "margin_equivalent": "0.285714285714285714",
+  "commission_default": "0, assumption pending a company rule",
+  "protect_after_commission_default": false,
+  "historical_profiles": "separate reproduction only; do not inherit exclusions or 20% historical rate into new projects",
+  "precision_status": "Commercial replay accepted for one case; predictive accuracy unvalidated",
+  "prohibit": [
+    "double markup on selling prices",
+    "tax counted as profit",
+    "silent overrides",
+    "transferring historical project exemptions without review"
+  ],
+  "budget_tolerance": {
+    "preliminary": "0.15",
+    "final_quote": "0.05",
+    "comparison": "same tax basis versus client budget",
+    "lower_band": "review omissions; preserve valid savings",
+    "over_budget": "always show full calculated price, explain drivers and offer scope alternatives",
+    "final_overrun_acceptance": "actual approval required for 0 < deviation <= .05",
+    "precision": "independent from budget fit; still unvalidated for new projects"
+  },
+  "scope_rule": "Never silently remove essential or client-mandated requirements. Recalculate whole alternatives; retain 40% markup."
+}

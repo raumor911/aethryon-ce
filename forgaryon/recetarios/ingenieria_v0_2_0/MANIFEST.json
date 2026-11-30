@@ -1,0 +1,67 @@
+{
+  "package": "CE_FORGARYON_Piloto_Recetas_v0_2_0",
+  "date": "2026-11-02",
+  "approval": "E3_NOT_RELEASED",
+  "files": [
+    {
+      "relative_path": "FLUJO_DE_LIBERACION.md",
+      "sha256": "39f721c36d50a410ebfbe43650d09edcb4b961377340fe1f36f46e9e359c3b6e",
+      "bytes": 1019
+    },
+    {
+      "relative_path": "README.md",
+      "sha256": "f1052f1ff1c199dbd2a1253248cc187cc0199be27db10335012e8cc27566b0a3",
+      "bytes": 7685
+    },
+    {
+      "relative_path": "captura_taller_APU-001.csv",
+      "sha256": "46902706a9952e1681227a1c4d3e1d4cc305e478a4aa31fad9e0a54b3e38389d",
+      "bytes": 672
+    },
+    {
+      "relative_path": "captura_taller_APU-002.csv",
+      "sha256": "f4220a8d390dd1c0d7e97c6cb3528caa4fa2abb15b39c43099f3d0138bef794f",
+      "bytes": 829
+    },
+    {
+      "relative_path": "ejemplo_sintetico_4ml.json",
+      "sha256": "045ea1dd923f7755368cbf285ff7cba62ff890295b8eb282ceff7850410bc115",
+      "bytes": 1288
+    },
+    {
+      "relative_path": "native_inputs/APU-001-4ML-SYNTHETIC.json",
+      "sha256": "0c3b4f7e585ba544ea7b13ff6a59cc4958619312d0db92c6d343d49f3dfaf6b8",
+      "bytes": 7602
+    },
+    {
+      "relative_path": "native_inputs/APU-002-4ML-SYNTHETIC.json",
+      "sha256": "4b15bfb9ac5fc39b89ec139ebce8cc169b88ff1dcff3ff69eb422b0bf1ea8c5e",
+      "bytes": 7670
+    },
+    {
+      "relative_path": "native_results/APU-001-4ML-SYNTHETIC.json",
+      "sha256": "c2cdf4e795bcb2b524d1f1a4688df3df41e1b4e49c24001d4ae147a776b15a93",
+      "bytes": 5248
+    },
+    {
+      "relative_path": "native_results/APU-002-4ML-SYNTHETIC.json",
+      "sha256": "6ddf582aaac3c2f789ac2e98a90bbd5ad607a6788b61b5243536144cf0f220d5",
+      "bytes": 5300
+    },
+    {
+      "relative_path": "qa_piloto.py",
+      "sha256": "c9872d64d25eaa49a800ae8547f312dd92bdae9c870298e5f59cc4769c8c3a77",
+      "bytes": 3639
+    },
+    {
+      "relative_path": "recetario_ce_v0_1_1.json",
+      "sha256": "7ad5d9acf52f6386dfbaeb88b63987f1668cd1cb450baa65cf5bff89cb796b90",
+      "bytes": 474911
+    },
+    {
+      "relative_path": "recetas_piloto_v0_2_0.json",
+      "sha256": "982de6d34693063ff40c460a39cadf7bd84f3eb2721128e875a76003cebf2f57",
+      "bytes": 21169
+    }
+  ]
+}

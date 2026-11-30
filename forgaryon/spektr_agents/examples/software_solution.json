@@ -1,0 +1,100 @@
+{
+  "schema_version": "SPEKTR-SOLUTION-0.2.0",
+  "case_id": "SPEKTR-DEMO-SOFTWARE",
+  "revision": 1,
+  "domain": "software",
+  "model_provenance": {
+    "provider": "human",
+    "model": "fixture-human-reviewed",
+    "generated_at": "2026-10-31T00:00:00Z",
+    "prompt_version": "SPEKTR-PROMPT-0.2.0"
+  },
+  "evidence": [
+    {
+      "id": "E-DEMO",
+      "source": "fixture://spektr/demo",
+      "status": "estimated",
+      "description": "Dato sintético declarado para demostrar el contrato; no evidencia de mercado"
+    }
+  ],
+  "needs": [
+    {
+      "id": "N1",
+      "description": "Disponer de una capacidad técnica para operar",
+      "evidence_ids": [
+        "E-DEMO"
+      ],
+      "status": "estimated"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "need_ids": [
+        "N1"
+      ],
+      "description": "El sistema debe cubrir el funcionamiento requerido",
+      "verification": "Revisión documental y de aceptación explícita",
+      "status": "estimated",
+      "critical": true,
+      "evidence_ids": [
+        "E-DEMO"
+      ]
+    }
+  ],
+  "components": [
+    {
+      "id": "CMP1",
+      "name": "Servicio de software",
+      "requirement_ids": [
+        "R1"
+      ],
+      "status": "estimated",
+      "quantity": "1",
+      "unit": "service",
+      "evidence_ids": [
+        "E-DEMO"
+      ]
+    }
+  ],
+  "relations": [],
+  "alternatives": [
+    {
+      "id": "ALT1",
+      "description": "Primera solución candidata, sujeta a validación",
+      "component_ids": [
+        "CMP1"
+      ],
+      "status": "estimated"
+    }
+  ],
+  "selected_alternative_id": "ALT1",
+  "gates": [
+    {
+      "id": "G-S1",
+      "status": "pending",
+      "reason": "No hay evidencia validada ni autorización humana"
+    },
+    {
+      "id": "G-S2",
+      "status": "pending",
+      "reason": "No hay evidencia validada ni autorización humana"
+    },
+    {
+      "id": "G-S3",
+      "status": "pending",
+      "reason": "No hay evidencia validada ni autorización humana"
+    },
+    {
+      "id": "G-S4",
+      "status": "pending",
+      "reason": "No hay evidencia validada ni autorización humana"
+    },
+    {
+      "id": "G-S5",
+      "status": "pending",
+      "reason": "No hay evidencia validada ni autorización humana"
+    }
+  ],
+  "notes": "Ejemplo sin precios, no utilizable para una cotización real"
+}

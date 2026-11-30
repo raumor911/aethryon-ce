@@ -1,0 +1,629 @@
+NEXARYON
+Framework de Diseño de Producto,
+Arquitectura de Valor y Construcción de Mercado
+Tercera capa del sistema AETHRYON → TESSARYON → NEXARYON
+Una solución no se convierte en producto hasta que puede ser
+entendida, comprada, entregada, operada y repetida.
+Documento metodológico · Versión 1.0
+Control de cambios
+Registro oficial de versiones, cambios metodológicos y estado de aprobación del framework.
+Convención de versiones
+Cambio mayor (V2.0, V3.0): modifica arquitectura, lógica de decisión o alcance metodológico.
+Cambio menor (V1.1, V1.2): agrega módulos, métricas, campos o reglas sin cambiar la estructura principal.
+Corrección (V1.0.1): corrige redacción, fórmula, dato, formato o inconsistencia sin alterar el método.
+Regla de actualización
+Toda modificación deberá registrar versión, fecha, elementos agregados, modificados o eliminados, motivo, responsable y estado de aprobación.
+1. Definición y propósito
+NEXARYON es el framework que transforma una necesidad u oportunidad validada en un producto comprable, diferenciable, operable y repetible, junto con el modelo de valor y las condiciones de mercado necesarias para sostenerlo.
+NEXARYON no pregunta únicamente qué solución puede funcionar. Determina qué producto debe construirse, para quién, con qué características, bajo qué modelo y mediante qué evidencia puede entrar y permanecer en el mercado.
+1.1 Posición dentro del sistema
+1.2 Resultados obligatorios
+Definición precisa del producto.
+Segmento, comprador, usuario, decisor y pagador.
+Problema, resultado deseado y costo de no resolverlo.
+Matriz de características sustentadas en evidencia.
+Arquitectura funcional, operativa, económica y regulatoria.
+Alcance estándar, configurable, opcional y excluido.
+Modelo de creación, entrega y captura de valor.
+Propuesta de diferenciación y razones de elección.
+Plan de validación, entrada, repetición y escala.
+Criterios de aceptación y señales para invertir, rediseñar o detener.
+2. Distinciones fundamentales
+Producto = solución + evidencia + empaquetado + operación + modelo + compra + repetición.
+3. Rutas de operación
+NEXARYON se activa de manera distinta según la madurez confirmada por TESSARYON.
+3.1 Regla de selección
+4. Arquitectura de NEXARYON
+5. Principios metodológicos
+Las características se derivan de evidencia. Ninguna característica entra al producto sin necesidad, evidencia, métrica y prioridad.
+El comprador no siempre es el usuario. Se distinguen usuario, decisor, pagador, influenciador y operador.
+El producto no es una lista de funciones. Incluye experiencia, operación, economía, regulación, soporte y compra.
+La inversión crece conforme disminuye la incertidumbre. Las decisiones se ejecutan por etapas y con opciones reversibles.
+Mercado maduro no significa problema resuelto. El foco es encontrar brechas de desempeño, experiencia, costo, operación o modelo.
+La diferenciación debe ser defendible. Debe sostenerse en capacidades, evidencia, activos, operación o modelo, no sólo en comunicación.
+La repetición es condición de producto. Si sólo puede entregarse como proyecto irrepetible, aún no está productizado.
+La narrativa no sustituye la evidencia. Las decisiones se sustentan en pruebas de problema, uso, pago, entrega y resultado.
+El alcance protege el margen. Se define con precisión qué es estándar, configurable, opcional y excluido.
+Toda hipótesis tiene umbral y criterio de abandono. NEXARYON obliga a decidir continuar, modificar o detener.
+6. Estructura del artefacto
+7. Modelo de evidencia
+Cada decisión de producto debe vincularse con un registro de evidencia trazable.
+7.1 Calidad de fuente
+7.2 Puntuación de evidencia por hipótesis
+EH = 0.35F + 0.20Q + 0.15I + 0.15R + 0.15B
+Donde F es fuerza directa, Q calidad, I independencia, R recencia y B evidencia conductual o transaccional.
+7.3 Estado de hipótesis
+8. Desarrollo de módulos
+8.1 N1 — Tesis de oportunidad
+8.2 N2 — Problema, segmento y comprador
+Criterio de prioridad del segmento
+PS = 0.25U + 0.20C + 0.15A + 0.15P + 0.15D + 0.10R
+8.3 N3 — Resultado de valor
+8.4 N4 — Arquitectura de solución
+Identificar capacidades necesarias, no sólo componentes.
+Distinguir capacidad propia, de socio, comprada o subcontratada.
+Registrar dependencias técnicas, regulatorias, de datos y de infraestructura.
+Definir interfaces entre módulos y puntos críticos de falla.
+Separar solución mínima, solución completa y habilitadores externos.
+8.5 N5 — Arquitectura de producto y características
+Cada característica debe derivarse mediante la cadena: problema → resultado → requisito → característica → métrica → evidencia → prioridad.
+Clasificación de características
+Puntuación de prioridad de característica
+PC = (0.30V + 0.20E + 0.15F + 0.15D + 0.10R + 0.10C) × G
+8.6 N6 — Modelo de valor
+8.7 N7 — Productización
+8.8 N8 — Entrada y adopción
+Definir primer segmento accesible y caso de uso estrecho.
+Reducir riesgo mediante piloto, garantía, pago por resultado, financiamiento o reversibilidad.
+Convertir la evidencia técnica en caso de negocio.
+Diseñar el mecanismo de compra: cotización, RFP, suscripción, contrato marco o socio integrador.
+Especificar señal mínima de adopción: pago, uso, renovación, recomendación o expansión.
+8.9 N9 — Repetición y escala
+8.10 N10 — Construcción de categoría
+Definir el problema y la categoría con lenguaje que el comprador pueda adoptar.
+Establecer criterios de comparación y especificaciones comunes.
+Crear evidencia pública, casos, estándares y referencias.
+Desarrollar socios, canales, certificaciones y ecosistema.
+Evitar que la categoría dependa exclusivamente de la marca fundadora.
+9. Dirección bajo ambigüedad
+NEXARYON no elimina la incertidumbre. La administra mediante hipótesis, experimentos, límites de inversión y decisiones reversibles.
+9.1 Registro de hipótesis y experimentos
+10. Compuertas de avance
+11. Índice de preparación de producto
+IPP = 0.15S + 0.15P + 0.15V + 0.15A + 0.15M + 0.10O + 0.10E + 0.05R
+11.1 Regla de no compensación
+El IPP no habilita avance si alguna compuerta previa está fallida. Un buen promedio no compensa ausencia de comprador, pago, operación o evidencia de resultado.
+12. Entregable final de NEXARYON
+13. Ejemplo sintético de aplicación
+Idea: oficina modular temporal para empresas industriales con proyectos de 6 a 24 meses en ubicaciones con infraestructura limitada.
+14. Gobierno del framework
+Cada evaluación debe indicar fecha de corte y versión.
+Las evidencias deben conservar identificador, fuente y estado de vigencia.
+Las modificaciones de hipótesis, características o modelo deben quedar en control de cambios.
+Las decisiones de avance requieren compuerta cumplida, no sólo acuerdo del equipo.
+Las excepciones deben documentar motivo, responsable, exposición económica y fecha de revisión.
+El framework debe revisarse después de cada piloto, compra, rechazo o cambio regulatorio relevante.
+15. Definición institucional
+NEXARYON es el framework de diseño de producto, arquitectura de valor y construcción de mercado que convierte una oportunidad validada en una oferta comprable, diferenciada, operable y repetible, mediante hipótesis trazables, características sustentadas, compuertas de evidencia y decisiones de inversión bajo ambigüedad.
+Versión
+Fecha
+Tipo de cambio
+Descripción
+Responsable
+Estado
+V1.0
+13 julio 2026
+Creación inicial
+Primera versión formal. Incluye arquitectura de producto, mercado y modelo; rutas para mercado maduro y emergente; sistema de hipótesis, evidencia, compuertas y artefactos; definición de características; criterios de aceptación; control de ambigüedad; productización; entrada, repetición y escala.
+RAUVIA / AETHRYON
+Vigente
+Framework
+Función
+AETHRYON
+Detecta e interpreta señales, cambios y oportunidades.
+TESSARYON
+Valida la madurez y la materialización industrial mediante transiciones evidenciadas.
+NEXARYON
+Diseña el producto, la arquitectura de valor, el modelo comercial y la entrada al mercado.
+Concepto
+Definición
+Necesidad
+Problema, tensión o resultado no alcanzado.
+Solución
+Mecanismo posible para resolver la necesidad.
+Producto
+Solución empaquetada con alcance, características, operación, precio, evidencia y mecanismo de compra.
+Modelo de negocio
+Sistema mediante el cual se crea, entrega y captura valor.
+Mercado
+Conjunto de compradores, proveedores, reglas, precios y comportamientos de compra repetidos.
+Categoría
+Lenguaje y referencia compartida que permiten reconocer y comparar ofertas.
+Ruta
+Condición de uso
+Ruta M — Mercado maduro
+Existen compradores, categoría, precios, proveedores y especificaciones comparables. La prioridad es diseñar un producto competitivo y diferenciado.
+Ruta E — Mercado emergente
+El problema es reconocido, pero la categoría o la compra no están estabilizadas. Se diseña producto y simultáneamente se reduce riesgo de adopción.
+Ruta C — Construcción de mercado
+El comprador aún no reconoce plenamente el problema, no existe presupuesto o no sabe especificar la compra. El producto debe habilitar lenguaje, evidencia y mecanismo de adquisición.
+Condición observada
+Ruta NEXARYON
+TESSARYON T8 ≥ 75 y mercado repetido
+Ruta M
+TESSARYON T5–T7 entre 60 y 89, con primeras compras o especificaciones
+Ruta E
+TESSARYON T5 < 60 o ausencia de especificación y compra
+Ruta C
+Código
+Módulo
+Pregunta crítica
+Salida
+N1
+Tesis de oportunidad
+¿Qué cambio hace posible o necesario el producto?
+Tesis de producto y límites de oportunidad.
+N2
+Problema, segmento y comprador
+¿Quién tiene el problema, quién usa, quién decide y quién paga?
+Mapa de actores y segmento prioritario.
+N3
+Resultado de valor
+¿Qué resultado observable debe producir el producto?
+Resultado objetivo, urgencia y costo de no actuar.
+N4
+Arquitectura de solución
+¿Qué capacidades deben combinarse para producir el resultado?
+Mapa de componentes, dependencias e integraciones.
+N5
+Arquitectura de producto
+¿Qué características, niveles de desempeño y experiencia debe contener?
+Matriz de características y requisitos.
+N6
+Modelo de valor
+¿Cómo se crea, entrega y captura valor?
+Modelo comercial, precio, riesgo y economía unitaria.
+N7
+Productización
+¿Cómo se convierte en una oferta entendible, entregable y comprable?
+Paquete, alcance, versiones, criterios de aceptación y soporte.
+N8
+Entrada y adopción
+¿Cómo se reduce el riesgo de la primera compra?
+Piloto comercial, canal, garantías y prueba de adopción.
+N9
+Repetición y escala
+¿Cómo se vende y entrega varias veces sin degradar margen ni calidad?
+Sistema de repetición, operación, métricas y escalabilidad.
+N10
+Construcción de categoría
+¿Cómo se convierte la oferta en referencia reconocida?
+Lenguaje, estándar, ecosistema, narrativa y expansión de categoría.
+Pestaña / artefacto
+Función
+1. Ficha de oportunidad
+Origen AETHRYON/TESSARYON, alcance, madurez, restricciones y fecha de corte.
+2. Mapa de actores
+Segmento, usuario, comprador, decisor, pagador, operador e influenciadores.
+3. Registro de evidencias
+Entrevistas, datos, licitaciones, benchmarks, contratos, métricas y evidencia contraria.
+4. Matriz problema–resultado
+Problemas, frecuencia, severidad, urgencia, costo y resultado esperado.
+5. Matriz de características
+Requisito, característica, evidencia, prioridad, métrica, costo y complejidad.
+6. Arquitectura de producto
+Módulos, componentes, integraciones, variantes, dependencias y límites.
+7. Modelo de valor
+Precio, modalidad, unidad económica, canal, riesgo y captura de valor.
+8. Productización
+Paquetes, versiones, implementación, soporte, garantía y criterios de aceptación.
+9. Portafolio de experimentos
+Hipótesis, prueba, inversión máxima, señal, umbral y decisión.
+10. Entrada y repetición
+Canales, primera compra, replicación, métricas de adopción y escalamiento.
+11. Diagnóstico ejecutivo
+Producto recomendado, brechas, riesgos, decisión y siguiente inversión.
+12. Control de cambios
+Versiones, modificaciones y aprobación.
+Código
+Tipo de evidencia
+Valor base
+E-P0
+Opinión no verificable
+0
+E-P1
+Mención o tendencia secundaria
+10
+E-P2
+Entrevista o observación individual
+20
+E-P3
+Patrón en varias entrevistas o datos
+35
+E-P4
+Requisito, queja, licitación o comportamiento verificable
+50
+E-P5
+Pago, contrato, uso recurrente o resultado medido
+70
+E-P6
+Repetición independiente en varios compradores
+100
+Clase
+Fuente
+Valor
+Q0
+No verificable
+0
+Q1
+Fuente secundaria
+30
+Q2
+Actor relacionado sin documento primario
+50
+Q3
+Comprador, usuario o proveedor directamente involucrado
+70
+Q4
+Documento contractual, operativo, regulatorio o financiero primario
+90
+Q5
+Resultado medido, auditado o repetido independientemente
+100
+Variable
+Definición
+Peso
+F
+Fuerza directa de la evidencia
+35%
+Q
+Calidad de fuente
+20%
+I
+Independencia
+15%
+R
+Recencia
+15%
+B
+Conducta observada: uso, pago, contratación o repetición
+15%
+EH
+Estado
+0–29
+No sustentada
+30–49
+Indicio
+50–64
+Parcialmente sustentada
+65–79
+Sustentada para piloto
+80–89
+Sustentada para inversión limitada
+90–100
+Sustentada y repetible
+Campo
+Pregunta de llenado
+Cambio habilitador
+Qué cambió en tecnología, regulación, economía, comportamiento o infraestructura.
+Ventana temporal
+Por qué la oportunidad existe ahora y no antes.
+Restricción crítica
+Qué puede impedirla.
+Ventaja posible
+Qué capacidad permitiría capturarla.
+No oportunidad
+Qué queda fuera para evitar amplitud excesiva.
+Actor
+Definición
+Usuario
+Quién utiliza el producto.
+Comprador
+Quién conduce el proceso de compra.
+Decisor
+Quién autoriza.
+Pagador
+De qué presupuesto sale el dinero.
+Operador
+Quién implementa y mantiene.
+Influenciador
+Quién condiciona la decisión.
+Segmento inicial
+Dónde coinciden urgencia, capacidad de pago y accesibilidad.
+Variable
+Significado
+Peso
+U
+Urgencia del problema
+25%
+C
+Capacidad de pago
+20%
+A
+Accesibilidad comercial
+15%
+P
+Frecuencia o prevalencia
+15%
+D
+Diferenciación posible
+15%
+R
+Repetibilidad
+10%
+Campo
+Contenido
+Problema observado
+Qué ocurre hoy.
+Resultado deseado
+Qué debe cambiar.
+Métrica de resultado
+Cómo se medirá.
+Línea base
+Situación actual.
+Objetivo
+Nivel esperado.
+Plazo
+Cuándo debe observarse.
+Costo de no resolver
+Pérdida, riesgo, tiempo o restricción asociada.
+Capa
+Pregunta
+Funcional
+Qué debe hacer.
+Desempeño
+Qué tan bien debe hacerlo.
+Experiencia
+Cómo debe sentirse el uso.
+Operativa
+Cómo se instala, entrega y mantiene.
+Económica
+Cómo afecta costo, retorno y riesgo del comprador.
+Regulatoria y de riesgo
+Qué debe cumplir para ser adquirido y operado.
+Interoperabilidad
+Con qué sistemas, procesos o infraestructura debe conectarse.
+Servicio
+Qué soporte, garantía, capacitación y continuidad requiere.
+Tipo
+Definición
+Obligatoria
+Sin ella el producto no resuelve o no puede operar.
+Esperada
+El mercado asume que debe existir.
+Diferenciadora
+Inclina la elección frente a alternativas.
+Facilitadora
+Reduce fricción de compra, instalación o uso.
+Opcional
+Aporta valor a segmentos específicos.
+Descartada
+No justifica costo, riesgo o complejidad.
+Variable
+Significado
+Peso
+V
+Valor sobre el resultado del cliente
+30%
+E
+Fuerza de evidencia
+20%
+F
+Frecuencia de necesidad
+15%
+D
+Potencial de diferenciación
+15%
+R
+Reducción de riesgo o fricción
+10%
+C
+Contribución económica o de margen
+10%
+G
+Compuerta por requisito obligatorio o evidencia mínima
+Factor
+Puntuación
+Decisión
+PC ≥ 80
+Incluir en núcleo del producto.
+65–79
+Incluir en piloto o versión prioritaria.
+50–64
+Validar antes de incorporar.
+30–49
+Mantener como opcional o experimento.
+< 30
+Descartar o diferir.
+Componente
+Pregunta
+Creación de valor
+Qué resultado produce.
+Entrega de valor
+Cómo llega, se implementa y opera.
+Captura de valor
+Cómo y cuándo se cobra.
+Unidad de cobro
+Activo, usuario, uso, capacidad, resultado, suscripción o proyecto.
+Riesgo asumido
+Qué riesgo conserva proveedor y comprador.
+Estructura de costos
+Costos fijos, variables, implementación y soporte.
+Economía unitaria
+Margen, CAC, payback, utilización y renovación.
+Modelo alternativo
+Venta, renta, as-a-service, pago por resultado, licencia, plataforma o buy-back.
+Elemento
+Contenido
+Definición
+Qué es, para quién y qué resultado produce.
+Paquete estándar
+Qué se entrega siempre.
+Configurable
+Qué puede adaptarse sin convertirse en proyecto único.
+Opcional
+Qué se cobra como módulo adicional.
+Exclusiones
+Qué no forma parte del producto.
+Implementación
+Pasos, tiempo y responsabilidades.
+Soporte
+Cobertura, niveles de servicio y mantenimiento.
+Garantía
+Qué riesgo se cubre y por cuánto tiempo.
+Criterios de aceptación
+Condiciones objetivas para considerar cumplida la entrega.
+Documentación
+Especificaciones, manuales, checklist y evidencias.
+Dimensión
+Criterio
+Repetición comercial
+Se vende a más de un comprador sin rediseño total.
+Repetición operativa
+Se entrega con proceso, tiempos y calidad consistentes.
+Repetición económica
+Mantiene o mejora margen.
+Repetición de resultado
+Produce beneficios comparables.
+Escalabilidad
+Aumenta volumen sin crecimiento proporcional de complejidad.
+Transferibilidad
+Puede operarse por equipos distintos al creador original.
+Condición
+Acción
+Alta incertidumbre / bajo costo
+Experimentar rápidamente.
+Alta incertidumbre / alto costo
+Investigar y reducir exposición antes de construir.
+Evidencia creciente / inversión reversible
+Pilotear.
+Evidencia fuerte / capacidad disponible
+Escalar de manera controlada.
+Evidencia contradictoria
+Reducir alcance, redefinir o separar segmentos.
+Señal crítica ausente
+Detener o rediseñar.
+Campo
+Definición
+Hipótesis
+Afirmación falsable.
+Evidencia actual
+Qué la sostiene hoy.
+Experimento
+Prueba mínima para reducir incertidumbre.
+Inversión máxima
+Límite antes de observar evidencia.
+Umbral de éxito
+Resultado cuantitativo requerido.
+Criterio de abandono
+Condición para detener.
+Decisión
+Continuar, modificar, escalar o detener.
+Compuerta
+Condición mínima
+Decisión
+G1 — Oportunidad
+Tesis clara, alcance definido y al menos tres señales independientes.
+Avanzar a definición de segmento.
+G2 — Segmento
+Segmento prioritario con PS ≥ 65 y evidencia de urgencia y pago.
+Avanzar a diseño de resultado.
+G3 — Resultado
+Problema repetido, línea base y resultado medible aceptado por comprador.
+Avanzar a arquitectura.
+G4 — Solución
+Arquitectura viable, dependencias identificadas y prueba técnica suficiente.
+Avanzar a características.
+G5 — Producto
+Características críticas con PC ≥ 65, alcance y criterios de aceptación.
+Avanzar a modelo y productización.
+G6 — Modelo
+Economía unitaria viable y mecanismo de compra aceptable.
+Avanzar a piloto comercial.
+G7 — Adopción
+Pago, contrato o compromiso verificable y uso real.
+Avanzar a repetición.
+G8 — Repetición
+Al menos tres entregas o compradores independientes con resultado y margen comparables.
+Avanzar a escala/categoría.
+Variable
+Significado
+Peso
+S
+Claridad de segmento
+15%
+P
+Fuerza del problema
+15%
+V
+Resultado y propuesta de valor
+15%
+A
+Arquitectura y características
+15%
+M
+Modelo económico
+15%
+O
+Capacidad operativa
+10%
+E
+Evidencia de adopción
+10%
+R
+Repetibilidad
+5%
+IPP
+Estado
+0–29
+Concepto no definido
+30–49
+Hipótesis de producto
+50–64
+Producto en diseño
+65–74
+Listo para piloto
+75–84
+Producto validado para entrada limitada
+85–94
+Producto repetible
+95–100
+Producto escalable y categoría en consolidación
+Salida
+Contenido
+Producto recomendado
+Definición, segmento, resultado y alcance.
+Matriz de características
+Características obligatorias, esperadas, diferenciadoras y descartadas.
+Arquitectura
+Módulos, integraciones, dependencias y variantes.
+Modelo de valor
+Precio, modalidad, economía unitaria y riesgo.
+Oferta productizada
+Paquetes, implementación, soporte, garantía y criterios de aceptación.
+Plan de entrada
+Canal, piloto, caso de negocio y reducción de riesgo.
+Plan de repetición
+Procesos, métricas, capacidad y escalabilidad.
+Diagnóstico
+IPP, compuerta actual, brecha crítica y siguiente inversión.
+Respuesta ejecutiva
+Qué construir, por qué, para quién, con qué evidencia y qué no construir todavía.
+Elemento
+Resultado NEXARYON
+Segmento
+Constructoras e integradores industriales con despliegues temporales.
+Problema
+Tiempo alto de instalación y costo hundido de infraestructura convencional.
+Resultado
+Espacio operativo funcional en menos de 30 días, reubicable y con costo total controlado.
+Características obligatorias
+Instalación rápida, aislamiento, energía, seguridad, cumplimiento y resistencia.
+Diferenciadoras
+Reconfiguración, recompra, monitoreo remoto y mantenimiento incluido.
+Modelo
+Renta o capacidad como servicio con opción de compra y recompra.
+Prueba de entrada
+Contrato piloto con tiempo, costo y desempeño acordados.
+Repetición
+Tres instalaciones en clientes independientes con margen y tiempos comparables.

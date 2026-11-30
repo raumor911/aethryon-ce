@@ -1,0 +1,194 @@
+{
+  "version": "0.7.0",
+  "orden_calculos": [
+    "motor_intencion.py",
+    "calculo_referencia.py",
+    "calculo_triada.py",
+    "aethryon_autocal.py",
+    "calibracion.py",
+    "analizador_procesos.py"
+  ],
+  "enlaces": [
+    {
+      "id": "gsc",
+      "patrones": [
+        "gsc/*/*.csv"
+      ],
+      "descripcion": "Exportaciones de Search Console",
+      "calculos": [
+        "motor_intencion.py",
+        "calculo_referencia.py",
+        "aethryon_autocal.py",
+        "calibracion.py"
+      ],
+      "indicadores": [
+        "señal de búsqueda",
+        "prox_TYCHE",
+        "prox_CIV",
+        "CTR agrupado por nicho"
+      ],
+      "n_columna": "Impresiones",
+      "n_archivo": "busqueda_paginas.csv"
+    },
+    {
+      "id": "observaciones_serp",
+      "patrones": [
+        "observaciones_google_*.csv"
+      ],
+      "descripcion": "Barridos manuales de Google",
+      "calculos": [
+        "motor_intencion.py",
+        "calibracion.py"
+      ],
+      "indicadores": [
+        "cobertura por intención",
+        "proporción en SERP"
+      ]
+    },
+    {
+      "id": "intenciones_piezas",
+      "patrones": [
+        "intenciones.csv",
+        "piezas.csv"
+      ],
+      "descripcion": "Intenciones y piezas del calendario",
+      "calculos": [
+        "motor_intencion.py"
+      ],
+      "indicadores": [
+        "cruce de intenciones",
+        "cobertura por ICP",
+        "huecos"
+      ]
+    },
+    {
+      "id": "codificacion",
+      "patrones": [
+        "referencias/codificacion_*.csv",
+        "referencias/mapeo_paginas_nicho.csv"
+      ],
+      "descripcion": "Codificación de fuentes y mapeo de páginas a nicho",
+      "calculos": [
+        "calculo_referencia.py",
+        "aethryon_autocal.py",
+        "calibracion.py"
+      ],
+      "indicadores": [
+        "prox_NOX",
+        "prox_CONV",
+        "participación por nicho"
+      ]
+    },
+    {
+      "id": "entradas_triada",
+      "patrones": [
+        "triada/entradas_*.csv"
+      ],
+      "descripcion": "Entradas de TYCHE, NOX de vitrina y ELYTHERION por ICP",
+      "calculos": [
+        "calculo_triada.py",
+        "aethryon_autocal.py"
+      ],
+      "indicadores": [
+        "TEI",
+        "NOX_V",
+        "NPE",
+        "E",
+        "CARS",
+        "TCI"
+      ]
+    },
+    {
+      "id": "resultados",
+      "patrones": [
+        "resultados.csv"
+      ],
+      "descripcion": "Observaciones posteriores a las predicciones",
+      "calculos": [
+        "calibracion.py",
+        "aethryon_autocal.py"
+      ],
+      "indicadores": [
+        "estado de predicciones",
+        "campeón contra retador"
+      ]
+    },
+    {
+      "id": "predicciones_hipotesis",
+      "patrones": [
+        "predicciones.csv",
+        "hipotesis.csv",
+        "relaciones.csv"
+      ],
+      "descripcion": "Registro ex ante e hipótesis",
+      "calculos": [
+        "calibracion.py"
+      ],
+      "indicadores": [
+        "predicciones",
+        "hipótesis",
+        "relaciones"
+      ]
+    },
+    {
+      "id": "icp",
+      "patrones": [
+        "icp_necesidades.json",
+        "config.json"
+      ],
+      "descripcion": "Definición de ICP y reglas del tenant",
+      "calculos": [
+        "motor_intencion.py"
+      ],
+      "indicadores": [
+        "cobertura por ICP",
+        "E (requiere revisar a mano las entradas de la tríada)"
+      ]
+    },
+    {
+      "id": "evidencia_web",
+      "patrones": [
+        "evidencia/*.jsonl"
+      ],
+      "descripcion": "Evidencia web ingerida por el motor de búsqueda",
+      "calculos": [],
+      "indicadores": [
+        "entradas de la tríada (revisión manual)",
+        "plan editorial",
+        "colas de módulos"
+      ]
+    },
+    {
+      "id": "procesos",
+      "patrones": [
+        "procesos/*/eventos.csv",
+        "procesos/*/definicion.json"
+      ],
+      "descripcion": "Registros de eventos y definición declarada de procesos",
+      "calculos": [
+        "analizador_procesos.py"
+      ],
+      "indicadores": [
+        "tiempo de ciclo",
+        "restricción observada y su estabilidad",
+        "retrabajo por actividad",
+        "conformidad con la secuencia declarada",
+        "candidatas a revisar con ORDARYON"
+      ]
+    },
+    {
+      "id": "calendario_civ",
+      "patrones": [
+        "calendario/salidas/civ_inverso_*.md",
+        "calendario/metas_*.json"
+      ],
+      "descripcion": "Metas de calendario y referencia matemática de entradas de visibilidad (CIV bruto). Referencia de meta, no observación.",
+      "calculos": [],
+      "indicadores": [
+        "CIV bruto (meta)",
+        "entradas de visibilidad (referencia, no observadas)"
+      ],
+      "nota": "Sin cálculos enlazados: aceptar registra la decisión, no recalcula. Patrones relativos a tenants/<T>/. Aprobado por Raúl Morales el 2026-11-10."
+    }
+  ]
+}

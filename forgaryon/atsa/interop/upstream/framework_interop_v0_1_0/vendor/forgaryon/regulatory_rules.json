@@ -1,0 +1,11 @@
+{
+  "version": "2026-10-28-screening-1",
+  "jurisdiction": "Mexico; verify site-specific local rules separately",
+  "rules": [
+    {"id":"NOM-251-SSA1-2009","trigger_tags":["food_preparation","beverage_preparation","food_service"],"checks":["cleanable_food_surfaces","cleanable_premises","washing_and_hygiene","pest_exclusion"],"source":"https://dof.gob.mx/normasOficiales/3980/salud/salud.htm","scope_note":"Sections 5.1, 5.2, 5.3 and food-service provisions as applicable; stainless steel is a design choice, not a blanket material mandate."},
+    {"id":"NOM-127-SSA1-2021","trigger_tags":["water_for_consumption","beverage_preparation"],"checks":["potable_water_evidence"],"source":"https://www.dof.gob.mx/nota_detalle.php?codigo=5650705&fecha=02/05/2022","scope_note":"Water quality standard; responsibility, testing and supply interface need site review."},
+    {"id":"NOM-001-SEDE-2012","trigger_tags":["electrical_installation"],"checks":["load_schedule","electrical_design","testing_and_inspection"],"source":"https://platiica.economia.gob.mx/normalizacion/NOM-001-SEDE-2012/","scope_note":"Official registry shows vigente on 2026-10-28; electrical design and verification by competent parties."},
+    {"id":"NOM-002-STPS-2010","trigger_tags":["workplace"],"checks":["fire_risk_classification","fire_protection_scope"],"source":"https://dof.gob.mx/normasOficiales/4228/stps/stps.htm","scope_note":"Applies to workplaces; required measures depend on risk classification and site context."},
+    {"id":"LOCAL-CONSTRUCTION-PC","always_review":true,"trigger_tags":[],"checks":["local_permits_and_protection_civil","container_structural_review"],"source":"LOCAL_AUTHORITY_TO_IDENTIFY","scope_note":"Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."}
+  ]
+}

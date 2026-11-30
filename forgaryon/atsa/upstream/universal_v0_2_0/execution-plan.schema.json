@@ -1,0 +1,2023 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:forgaryon:universal:execution-plan:2.0.0",
+  "title": "FORGARYON Universal Quantification and Deployment — 2.0.0",
+  "description": "Universal resource axes, financial assembly DAG and domain-typed operational DAG. The engine validates references, artifact types, budgets and cycles.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "FORGARYON-UQ-2.0.0"
+    },
+    "project_id": {
+      "$ref": "#/$defs/identifier"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2147483647
+    },
+    "case_kind": {
+      "type": "string",
+      "enum": [
+        "synthetic",
+        "live"
+      ]
+    },
+    "currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "minor_unit_digits": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 6
+    },
+    "horizon": {
+      "type": "object",
+      "properties": {
+        "start_date": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-01$"
+        },
+        "months": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1200
+        }
+      },
+      "required": [
+        "start_date",
+        "months"
+      ],
+      "additionalProperties": false
+    },
+    "evidence_cutoff": {
+      "$ref": "#/$defs/timestamp"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      },
+      "minItems": 1,
+      "maxItems": 10000
+    },
+    "variables": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/variable"
+      },
+      "minItems": 1,
+      "maxItems": 10000
+    },
+    "resources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/resource"
+      },
+      "minItems": 1,
+      "maxItems": 10000
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/node"
+      },
+      "minItems": 1,
+      "maxItems": 10000
+    },
+    "root_node_id": {
+      "$ref": "#/$defs/identifier"
+    },
+    "risk_policy": {
+      "$ref": "#/$defs/risk_policy"
+    },
+    "risk_variables": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/risk_variable"
+      },
+      "minItems": 0,
+      "maxItems": 100
+    },
+    "deployment_plan": {
+      "$ref": "#/$defs/deployment_plan"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "revision",
+    "case_kind",
+    "currency",
+    "minor_unit_digits",
+    "horizon",
+    "evidence_cutoff",
+    "evidence",
+    "variables",
+    "resources",
+    "nodes",
+    "root_node_id",
+    "risk_policy",
+    "risk_variables",
+    "deployment_plan"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "identifier": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]{1,96}$"
+    },
+    "decimal": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]{0,17})(\\.[0-9]{1,12})?$",
+      "maxLength": 31,
+      "description": "Nonnegative fixed-point decimal string; no exponent, binary float or implicit zero."
+    },
+    "timestamp": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{1,6})?(Z|[+-][0-9]{2}:[0-9]{2})$"
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "source_reference": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "source_group": {
+          "$ref": "#/$defs/identifier"
+        },
+        "causal_group": {
+          "$ref": "#/$defs/identifier"
+        },
+        "fact_date": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "publication_date": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "available_at": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "observed",
+            "estimated",
+            "unknown",
+            "disputed"
+          ]
+        },
+        "method": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 4096
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          },
+          "minItems": 0,
+          "maxItems": 100
+        }
+      },
+      "required": [
+        "id",
+        "source_reference",
+        "source_group",
+        "causal_group",
+        "fact_date",
+        "publication_date",
+        "available_at",
+        "status",
+        "method",
+        "assumptions"
+      ],
+      "additionalProperties": false
+    },
+    "variable": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "values": {
+          "type": "object",
+          "properties": {
+            "optimistic": {
+              "$ref": "#/$defs/decimal"
+            },
+            "base": {
+              "$ref": "#/$defs/decimal"
+            },
+            "stress": {
+              "$ref": "#/$defs/decimal"
+            }
+          },
+          "required": [
+            "optimistic",
+            "base",
+            "stress"
+          ],
+          "additionalProperties": false
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 1,
+          "maxItems": 10000,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "unit",
+        "values",
+        "evidence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "resource": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/identifier"
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "kind": {
+              "const": "consumable"
+            },
+            "unit": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "price_variable_id": {
+              "$ref": "#/$defs/identifier"
+            },
+            "price_basis_quantity": {
+              "$ref": "#/$defs/decimal"
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/identifier"
+              },
+              "minItems": 1,
+              "maxItems": 10000,
+              "uniqueItems": true
+            },
+            "modality": {
+              "const": "physical"
+            },
+            "subtype": {
+              "type": "string",
+              "enum": [
+                "material",
+                "physical_consumable"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "kind",
+            "unit",
+            "price_variable_id",
+            "price_basis_quantity",
+            "evidence_ids",
+            "modality",
+            "subtype"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/identifier"
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "kind": {
+              "const": "consumable"
+            },
+            "unit": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "price_variable_id": {
+              "$ref": "#/$defs/identifier"
+            },
+            "price_basis_quantity": {
+              "$ref": "#/$defs/decimal"
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/identifier"
+              },
+              "minItems": 1,
+              "maxItems": 10000,
+              "uniqueItems": true
+            },
+            "modality": {
+              "const": "digital"
+            },
+            "subtype": {
+              "type": "string",
+              "enum": [
+                "tokens",
+                "digital_consumable"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "kind",
+            "unit",
+            "price_variable_id",
+            "price_basis_quantity",
+            "evidence_ids",
+            "modality",
+            "subtype"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/identifier"
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "kind": {
+              "const": "human_time"
+            },
+            "unit": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "price_variable_id": {
+              "$ref": "#/$defs/identifier"
+            },
+            "price_basis_quantity": {
+              "$ref": "#/$defs/decimal"
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/identifier"
+              },
+              "minItems": 1,
+              "maxItems": 10000,
+              "uniqueItems": true
+            },
+            "modality": {
+              "const": "human"
+            },
+            "subtype": {
+              "type": "string",
+              "enum": [
+                "labor",
+                "consulting",
+                "software_development"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "kind",
+            "unit",
+            "price_variable_id",
+            "price_basis_quantity",
+            "evidence_ids",
+            "modality",
+            "subtype"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/identifier"
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "kind": {
+              "const": "fixed_asset"
+            },
+            "unit": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "price_variable_id": {
+              "$ref": "#/$defs/identifier"
+            },
+            "price_basis_quantity": {
+              "$ref": "#/$defs/decimal"
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/identifier"
+              },
+              "minItems": 1,
+              "maxItems": 10000,
+              "uniqueItems": true
+            },
+            "modality": {
+              "const": "physical"
+            },
+            "subtype": {
+              "type": "string",
+              "enum": [
+                "prefabricated_module",
+                "equipment"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "kind",
+            "unit",
+            "price_variable_id",
+            "price_basis_quantity",
+            "evidence_ids",
+            "modality",
+            "subtype"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/identifier"
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "kind": {
+              "const": "fixed_asset"
+            },
+            "unit": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "price_variable_id": {
+              "$ref": "#/$defs/identifier"
+            },
+            "price_basis_quantity": {
+              "$ref": "#/$defs/decimal"
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/identifier"
+              },
+              "minItems": 1,
+              "maxItems": 10000,
+              "uniqueItems": true
+            },
+            "modality": {
+              "const": "digital"
+            },
+            "subtype": {
+              "type": "string",
+              "enum": [
+                "license",
+                "infrastructure"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "kind",
+            "unit",
+            "price_variable_id",
+            "price_basis_quantity",
+            "evidence_ids",
+            "modality",
+            "subtype"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "schedule": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "one_time"
+            },
+            "month": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1199
+            }
+          },
+          "required": [
+            "kind",
+            "month"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "recurring"
+            },
+            "start_month": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1199
+            },
+            "end_month_exclusive": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1200
+            },
+            "interval_months": {
+              "type": "integer",
+              "enum": [
+                1,
+                12
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "start_month",
+            "end_month_exclusive",
+            "interval_months"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "risk_dimension": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "rates": {
+          "type": "object",
+          "properties": {
+            "BAJO": {
+              "$ref": "#/$defs/decimal"
+            },
+            "MEDIO": {
+              "$ref": "#/$defs/decimal"
+            },
+            "ALTO": {
+              "$ref": "#/$defs/decimal"
+            }
+          },
+          "required": [
+            "BAJO",
+            "MEDIO",
+            "ALTO"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "rates"
+      ],
+      "additionalProperties": false
+    },
+    "risk_policy": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "illustrative",
+            "draft",
+            "approved"
+          ]
+        },
+        "method": {
+          "const": "additive_capped"
+        },
+        "cap_rate": {
+          "$ref": "#/$defs/decimal"
+        },
+        "dimensions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/risk_dimension"
+          },
+          "minItems": 1,
+          "maxItems": 100
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 1,
+          "maxItems": 10000,
+          "uniqueItems": true
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "status",
+        "method",
+        "cap_rate",
+        "dimensions",
+        "evidence_ids",
+        "rationale"
+      ],
+      "additionalProperties": false
+    },
+    "risk_variable": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "dimension_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "level": {
+          "type": "string",
+          "enum": [
+            "BAJO",
+            "MEDIO",
+            "ALTO",
+            "DESCONOCIDO"
+          ]
+        },
+        "source_framework": {
+          "const": "AETHRYON"
+        },
+        "source_run_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 1,
+          "maxItems": 10000,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "dimension_id",
+        "level",
+        "source_framework",
+        "source_run_id",
+        "evidence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "edge": {
+      "type": "object",
+      "properties": {
+        "node_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "multiplier_variable_id": {
+          "$ref": "#/$defs/identifier"
+        }
+      },
+      "required": [
+        "node_id",
+        "multiplier_variable_id"
+      ],
+      "additionalProperties": false
+    },
+    "assembly": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "kind": {
+          "const": "assembly"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/edge"
+          },
+          "minItems": 1,
+          "maxItems": 10000
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 1,
+          "maxItems": 10000,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "name",
+        "children",
+        "evidence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "resource_use": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "kind": {
+          "const": "resource_use"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "resource_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "quantity_variable_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "cost_class": {
+          "type": "string",
+          "enum": [
+            "capex",
+            "opex"
+          ]
+        },
+        "schedule": {
+          "$ref": "#/$defs/schedule"
+        },
+        "risk_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 0,
+          "maxItems": 100,
+          "uniqueItems": true
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 1,
+          "maxItems": 10000,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "name",
+        "resource_id",
+        "quantity_variable_id",
+        "cost_class",
+        "schedule",
+        "risk_ids",
+        "evidence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "node": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/assembly"
+        },
+        {
+          "$ref": "#/$defs/resource_use"
+        }
+      ]
+    },
+    "deployment_action": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "engineering.design"
+            },
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "input_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "output_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "design_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "discipline": {
+                  "type": "string",
+                  "enum": [
+                    "civil",
+                    "modular"
+                  ]
+                }
+              },
+              "required": [
+                "input_artifact_id",
+                "output_artifact_id",
+                "design_ref",
+                "discipline"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "resource.procure"
+            },
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "input_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "output_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "resource_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "quantity_variable_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "destination_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                }
+              },
+              "required": [
+                "input_artifact_id",
+                "output_artifact_id",
+                "resource_id",
+                "quantity_variable_id",
+                "destination_ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "construction.prepare_site"
+            },
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "input_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "output_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "site_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "method_statement_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                }
+              },
+              "required": [
+                "input_artifact_id",
+                "output_artifact_id",
+                "site_ref",
+                "method_statement_ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "construction.execute"
+            },
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "input_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "output_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "site_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "work_package_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                }
+              },
+              "required": [
+                "input_artifact_id",
+                "output_artifact_id",
+                "site_ref",
+                "work_package_ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "construction.inspect"
+            },
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "input_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "output_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "site_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "acceptance_criteria_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                }
+              },
+              "required": [
+                "input_artifact_id",
+                "output_artifact_id",
+                "site_ref",
+                "acceptance_criteria_ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "modular.prefabricate"
+            },
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "input_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "output_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "module_resource_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "quantity_variable_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "workshop_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                }
+              },
+              "required": [
+                "input_artifact_id",
+                "output_artifact_id",
+                "module_resource_id",
+                "quantity_variable_id",
+                "workshop_ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "modular.transport"
+            },
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "input_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "output_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "module_resource_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "quantity_variable_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "origin_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "destination_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "transport_plan_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                }
+              },
+              "required": [
+                "input_artifact_id",
+                "output_artifact_id",
+                "module_resource_id",
+                "quantity_variable_id",
+                "origin_ref",
+                "destination_ref",
+                "transport_plan_ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "modular.assemble"
+            },
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "input_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "output_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "module_resource_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "quantity_variable_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "site_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "assembly_method_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                }
+              },
+              "required": [
+                "input_artifact_id",
+                "output_artifact_id",
+                "module_resource_id",
+                "quantity_variable_id",
+                "site_ref",
+                "assembly_method_ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "modular.commission"
+            },
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "input_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "output_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "site_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "acceptance_criteria_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                }
+              },
+              "required": [
+                "input_artifact_id",
+                "output_artifact_id",
+                "site_ref",
+                "acceptance_criteria_ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "business.validate"
+            },
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "input_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "output_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "hypothesis_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "acceptance_criteria_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                }
+              },
+              "required": [
+                "input_artifact_id",
+                "output_artifact_id",
+                "hypothesis_ref",
+                "acceptance_criteria_ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "business.setup"
+            },
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "input_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "output_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "service_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "operating_model_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                }
+              },
+              "required": [
+                "input_artifact_id",
+                "output_artifact_id",
+                "service_ref",
+                "operating_model_ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "business.launch"
+            },
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "input_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "output_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "service_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "launch_checklist_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                }
+              },
+              "required": [
+                "input_artifact_id",
+                "output_artifact_id",
+                "service_ref",
+                "launch_checklist_ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "business.operate"
+            },
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "input_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "output_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "service_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "runbook_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                }
+              },
+              "required": [
+                "input_artifact_id",
+                "output_artifact_id",
+                "service_ref",
+                "runbook_ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "digital.build"
+            },
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "input_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "output_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "project_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "build_profile": {
+                  "type": "string",
+                  "enum": [
+                    "static_web",
+                    "web_service"
+                  ]
+                }
+              },
+              "required": [
+                "input_artifact_id",
+                "output_artifact_id",
+                "project_ref",
+                "build_profile"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "digital.deploy"
+            },
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "input_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "output_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "project_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "provider": {
+                  "type": "string",
+                  "enum": [
+                    "vercel",
+                    "hostinger",
+                    "generic"
+                  ]
+                },
+                "environment": {
+                  "type": "string",
+                  "enum": [
+                    "preview",
+                    "production"
+                  ]
+                }
+              },
+              "required": [
+                "input_artifact_id",
+                "output_artifact_id",
+                "project_ref",
+                "provider",
+                "environment"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "digital.verify"
+            },
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "input_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "output_artifact_id": {
+                  "$ref": "#/$defs/identifier"
+                },
+                "checks": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "http_200",
+                      "tls",
+                      "smoke",
+                      "asset_integrity"
+                    ]
+                  },
+                  "minItems": 1,
+                  "maxItems": 4,
+                  "uniqueItems": true
+                },
+                "acceptance_criteria_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                }
+              },
+              "required": [
+                "input_artifact_id",
+                "output_artifact_id",
+                "checks",
+                "acceptance_criteria_ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "deployment_task": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "phase_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "execution_kind": {
+          "type": "string",
+          "enum": [
+            "work",
+            "milestone",
+            "recurring_operation"
+          ]
+        },
+        "duration_hours": {
+          "$ref": "#/$defs/decimal"
+        },
+        "depends_on": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 0,
+          "maxItems": 10000,
+          "uniqueItems": true
+        },
+        "action": {
+          "$ref": "#/$defs/deployment_action"
+        },
+        "quantified_node_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 0,
+          "maxItems": 10000,
+          "uniqueItems": true
+        },
+        "cost_treatment": {
+          "type": "string",
+          "enum": [
+            "quantified",
+            "no_incremental_cost"
+          ]
+        },
+        "cost_rationale": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "phase_id",
+        "execution_kind",
+        "duration_hours",
+        "depends_on",
+        "action",
+        "quantified_node_ids",
+        "cost_treatment",
+        "cost_rationale"
+      ],
+      "additionalProperties": false
+    },
+    "external_artifact": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "requirements",
+            "source",
+            "business_brief",
+            "design"
+          ]
+        },
+        "reference": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 1,
+          "maxItems": 10000,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "reference",
+        "evidence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "deployment_plan": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "schema_version": {
+              "const": "1.0.0"
+            },
+            "domain": {
+              "const": "construction"
+            },
+            "template_version": {
+              "const": "1.0.0"
+            },
+            "external_artifacts": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/external_artifact"
+              },
+              "minItems": 1,
+              "maxItems": 1000
+            },
+            "phases": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "$ref": "#/$defs/identifier"
+                  },
+                  "role": {
+                    "type": "string",
+                    "enum": [
+                      "planning",
+                      "procurement",
+                      "site_preparation",
+                      "civil_works",
+                      "inspection",
+                      "handover"
+                    ]
+                  },
+                  "depends_on": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/identifier"
+                    },
+                    "minItems": 0,
+                    "maxItems": 10000,
+                    "uniqueItems": true
+                  }
+                },
+                "required": [
+                  "id",
+                  "role",
+                  "depends_on"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1,
+              "maxItems": 100
+            },
+            "tasks": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/deployment_task"
+              },
+              "minItems": 1,
+              "maxItems": 10000
+            },
+            "external_actions_enabled": {
+              "const": false
+            }
+          },
+          "required": [
+            "schema_version",
+            "domain",
+            "template_version",
+            "external_artifacts",
+            "phases",
+            "tasks",
+            "external_actions_enabled"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "schema_version": {
+              "const": "1.0.0"
+            },
+            "domain": {
+              "const": "modular"
+            },
+            "template_version": {
+              "const": "1.0.0"
+            },
+            "external_artifacts": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/external_artifact"
+              },
+              "minItems": 1,
+              "maxItems": 1000
+            },
+            "phases": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "$ref": "#/$defs/identifier"
+                  },
+                  "role": {
+                    "type": "string",
+                    "enum": [
+                      "design",
+                      "prefabrication",
+                      "logistics",
+                      "site_assembly",
+                      "commissioning"
+                    ]
+                  },
+                  "depends_on": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/identifier"
+                    },
+                    "minItems": 0,
+                    "maxItems": 10000,
+                    "uniqueItems": true
+                  }
+                },
+                "required": [
+                  "id",
+                  "role",
+                  "depends_on"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1,
+              "maxItems": 100
+            },
+            "tasks": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/deployment_task"
+              },
+              "minItems": 1,
+              "maxItems": 10000
+            },
+            "external_actions_enabled": {
+              "const": false
+            }
+          },
+          "required": [
+            "schema_version",
+            "domain",
+            "template_version",
+            "external_artifacts",
+            "phases",
+            "tasks",
+            "external_actions_enabled"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "schema_version": {
+              "const": "1.0.0"
+            },
+            "domain": {
+              "const": "business"
+            },
+            "template_version": {
+              "const": "1.0.0"
+            },
+            "external_artifacts": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/external_artifact"
+              },
+              "minItems": 1,
+              "maxItems": 1000
+            },
+            "phases": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "$ref": "#/$defs/identifier"
+                  },
+                  "role": {
+                    "type": "string",
+                    "enum": [
+                      "validation",
+                      "setup",
+                      "launch",
+                      "operations"
+                    ]
+                  },
+                  "depends_on": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/identifier"
+                    },
+                    "minItems": 0,
+                    "maxItems": 10000,
+                    "uniqueItems": true
+                  }
+                },
+                "required": [
+                  "id",
+                  "role",
+                  "depends_on"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1,
+              "maxItems": 100
+            },
+            "tasks": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/deployment_task"
+              },
+              "minItems": 1,
+              "maxItems": 10000
+            },
+            "external_actions_enabled": {
+              "const": false
+            }
+          },
+          "required": [
+            "schema_version",
+            "domain",
+            "template_version",
+            "external_artifacts",
+            "phases",
+            "tasks",
+            "external_actions_enabled"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "schema_version": {
+              "const": "1.0.0"
+            },
+            "domain": {
+              "const": "it"
+            },
+            "template_version": {
+              "const": "1.0.0"
+            },
+            "external_artifacts": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/external_artifact"
+              },
+              "minItems": 1,
+              "maxItems": 1000
+            },
+            "phases": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "$ref": "#/$defs/identifier"
+                  },
+                  "role": {
+                    "type": "string",
+                    "enum": [
+                      "build",
+                      "deploy",
+                      "verify"
+                    ]
+                  },
+                  "depends_on": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/identifier"
+                    },
+                    "minItems": 0,
+                    "maxItems": 10000,
+                    "uniqueItems": true
+                  }
+                },
+                "required": [
+                  "id",
+                  "role",
+                  "depends_on"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1,
+              "maxItems": 100
+            },
+            "tasks": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/deployment_task"
+              },
+              "minItems": 1,
+              "maxItems": 10000
+            },
+            "external_actions_enabled": {
+              "const": false
+            }
+          },
+          "required": [
+            "schema_version",
+            "domain",
+            "template_version",
+            "external_artifacts",
+            "phases",
+            "tasks",
+            "external_actions_enabled"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

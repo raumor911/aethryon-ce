@@ -1,0 +1,15 @@
+{
+  "package_version": "2.3.1",
+  "core_version": "2.3.0",
+  "date": "2026-10-28",
+  "tests": 97,
+  "test_status": "PASS",
+  "added_adapter_tests": 12,
+  "historical_replay_mxn": "162710.49",
+  "predictive_precision": "UNVALIDATED",
+  "claude_account_execution": "NOT_PERFORMED",
+  "api_end_to_end": "NOT_PERFORMED",
+  "api_or_sdk_required_for_local_execution": false,
+  "external_actions": "No upload, sending, purchasing or deployment",
+  "verification_scope": "Local Python and deterministic cross-directory CLI tests; no actual Claude session"
+}

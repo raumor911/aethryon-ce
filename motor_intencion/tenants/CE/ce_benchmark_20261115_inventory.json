@@ -1,0 +1,20 @@
+{
+  "run_id": "CE-BENCH-20261115-001",
+  "captured_date": "2026-11-15",
+  "scope": "Creativos Espacios y 12 referencias históricas de infraestructura modular/contenedores; conjunto curado, no censo.",
+  "sites": [
+    {"id":"CE","name":"Creativos Espacios","url":"https://creativosespacios.mx/","role":"focal"},
+    {"id":"FLEXPACE","name":"Flexpace","url":"https://www.flexpace.com.mx/","role":"adjacent_modular"},
+    {"id":"COMMOSA","name":"COMMOSA","url":"https://commosa.com.mx/","role":"adjacent_modular"},
+    {"id":"ALZA","name":"ALZA Solutions","url":"https://alzasolutions.com.mx/","role":"national_reference"},
+    {"id":"DRACONTAINERS","name":"Dracontainers","url":"https://www.dracontainers.com/","role":"national_reference"},
+    {"id":"ARQCONTEN","name":"ArqConten","url":"https://arqconten.com/","role":"direct"},
+    {"id":"MAS","name":"Contenedores MAS+","url":"https://contenedoresmas.com/","role":"direct"},
+    {"id":"OSCON","name":"OSCON","url":"https://oscon.com.mx/","role":"direct"},
+    {"id":"TPS","name":"TPS Container","url":"https://www.tpscontainer.com.mx/","role":"direct"},
+    {"id":"CONTEMEX","name":"CONTEMEX","url":"https://www.contemex.com/","role":"direct"},
+    {"id":"MOVILBOX","name":"MóvilBox","url":"https://movilbox.mx/","role":"direct"},
+    {"id":"SMARTCONTAINER","name":"SmartContainer","url":"https://smartcontainer.com.mx/","role":"direct"},
+    {"id":"KBOX","name":"KBOX","url":"https://kbox.com.mx/","role":"direct"}
+  ]
+}

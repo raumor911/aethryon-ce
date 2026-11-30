@@ -1,0 +1,11 @@
+﻿pilot_id,order_id,container_serial,drawing_rev,operation_id,measurement,value,unit,date,source_evidence,technician,checker,status
+CE-PILOT-CUT-001,,,,,unit_id,,,,,,,PENDING
+CE-PILOT-CUT-001,,,,,source_evidence,,,,,,,PENDING
+CE-PILOT-CUT-001,,,,,drawing_revision,,,,,,,PENDING
+CE-PILOT-CUT-001,,,,,developed_cut_length_m,,,,,,,PENDING
+CE-PILOT-CUT-001,,,,,actual_crew_hours,,,,,,,PENDING
+CE-PILOT-CUT-001,,,,,actual_plasma_hours,,,,,,,PENDING
+CE-PILOT-CUT-001,,,,,actual_compressor_hours,,,,,,,PENDING
+CE-PILOT-CUT-001,,,,,consumables_quantity,,,,,,,PENDING
+CE-PILOT-CUT-001,,,,,actual_scrap,,,,,,,PENDING
+CE-PILOT-CUT-001,,,,,inspection_result,,,,,,,PENDING

@@ -1,0 +1,93 @@
+{
+  "framework": "FORGARYON",
+  "version": "2.2.0",
+  "project_id": null,
+  "scope_version": null,
+  "objective": null,
+  "modules": [
+    {
+      "id": "M00",
+      "status": "PENDING",
+      "input_sha256": null,
+      "output_path": null,
+      "blocking_dependencies": []
+    },
+    {
+      "id": "M01",
+      "status": "PENDING",
+      "input_sha256": null,
+      "output_path": null,
+      "blocking_dependencies": []
+    },
+    {
+      "id": "M02",
+      "status": "PENDING",
+      "input_sha256": null,
+      "output_path": null,
+      "blocking_dependencies": []
+    },
+    {
+      "id": "M03",
+      "status": "PENDING",
+      "input_sha256": null,
+      "output_path": null,
+      "blocking_dependencies": []
+    },
+    {
+      "id": "M04",
+      "status": "PENDING",
+      "input_sha256": null,
+      "output_path": null,
+      "blocking_dependencies": []
+    },
+    {
+      "id": "M05",
+      "status": "PENDING",
+      "input_sha256": null,
+      "output_path": null,
+      "blocking_dependencies": []
+    },
+    {
+      "id": "M06",
+      "status": "PENDING",
+      "input_sha256": null,
+      "output_path": null,
+      "blocking_dependencies": []
+    },
+    {
+      "id": "M07",
+      "status": "PENDING",
+      "input_sha256": null,
+      "output_path": null,
+      "blocking_dependencies": []
+    },
+    {
+      "id": "M08",
+      "status": "PENDING",
+      "input_sha256": null,
+      "output_path": null,
+      "blocking_dependencies": []
+    },
+    {
+      "id": "M09",
+      "status": "PENDING",
+      "input_sha256": null,
+      "output_path": null,
+      "blocking_dependencies": []
+    }
+  ],
+  "tool_capabilities": {
+    "files": null,
+    "python": null,
+    "drive": null,
+    "web": null
+  },
+  "state": "E0",
+  "assumptions": [],
+  "contradictions": [],
+  "next_action": null,
+  "commercial_policy": "CE-MARKUP-40",
+  "estimate_stage": "preliminary",
+  "client_budget": null,
+  "budget_basis": "gross"
+}

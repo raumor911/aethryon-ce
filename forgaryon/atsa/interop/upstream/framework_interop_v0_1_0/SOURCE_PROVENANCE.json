@@ -1,0 +1,74 @@
+[
+  {
+    "name": "AETHRYON_Nucleo_Determinista_Python_v0_1_0.zip",
+    "drive_id": "1Z_cUd5KcOtjZofKCPlSpU9kVQeGAIsLd",
+    "url": "https://drive.google.com/file/d/1Z_cUd5KcOtjZofKCPlSpU9kVQeGAIsLd/view",
+    "sha256": "e9008dff080c8e6da835246a8f469379a152937edac9ca6ef9173d5feb10e536",
+    "read_scope": "complete archive",
+    "read_date": "2026-10-29"
+  },
+  {
+    "name": "FORGARYON_Claude_v2_3_1_Python.zip",
+    "drive_id": "1ABb6nKz-b5pHmC1-pq8r0YU6ANpVV7O4",
+    "url": "https://drive.google.com/file/d/1ABb6nKz-b5pHmC1-pq8r0YU6ANpVV7O4/view",
+    "sha256": "7d79b78477d682394def91a26961e34ef34f3806faf67447bb53839d5fde850e",
+    "read_scope": "complete archive",
+    "read_date": "2026-10-29"
+  },
+  {
+    "snapshot": "references/11rfgisvv_NAoRhqYGIlXxwrqEpHQmI2DvwETxI57fKQ.txt",
+    "drive_id": "11rfgisvv_NAoRhqYGIlXxwrqEpHQmI2DvwETxI57fKQ",
+    "url": "url-redactada",
+    "sha256": "7ee17e0601355b4e256bce3d31f6cc83e8621bfe67a9623ec23960d3c83416cf",
+    "read_scope": "complete returned text",
+    "read_date": "2026-10-29"
+  },
+  {
+    "snapshot": "references/12qxbPtMH8wGo3tW0QFMOw84dyBvM_0p3sicoFXCh9_8.txt",
+    "drive_id": "12qxbPtMH8wGo3tW0QFMOw84dyBvM_0p3sicoFXCh9_8",
+    "url": "url-redactada",
+    "sha256": "efb4e8d6238bd3e84dcb33d429078863349a10f56f9e9204730873898171186f",
+    "read_scope": "complete returned text",
+    "read_date": "2026-10-29"
+  },
+  {
+    "snapshot": "references/1DjLmw_Ak4oY3RfDXSzbSEcRSTN53rC3tPHzDEAj1a_A.txt",
+    "drive_id": "1DjLmw_Ak4oY3RfDXSzbSEcRSTN53rC3tPHzDEAj1a_A",
+    "url": "url-redactada",
+    "sha256": "6b99f5c803ed329697ff33ddff979d70cb5b7899f8d25610aee760b79c64ff16",
+    "read_scope": "complete returned text",
+    "read_date": "2026-10-29"
+  },
+  {
+    "snapshot": "references/1ciiHCNwVGItieRqbujdjVRusbfGHN3BiNkaPVlOOY1w.txt",
+    "drive_id": "1ciiHCNwVGItieRqbujdjVRusbfGHN3BiNkaPVlOOY1w",
+    "url": "url-redactada",
+    "sha256": "0bc8b91abc64ecd92fa0f0c089cf67fb790346e8d5d2756cd870dc60d85baee9",
+    "read_scope": "complete returned text",
+    "read_date": "2026-10-29"
+  },
+  {
+    "snapshot": "references/1ixIPr5aZZCXLtwThAv9NOycYyeJH7FRml24JDoA1p8w.txt",
+    "drive_id": "1ixIPr5aZZCXLtwThAv9NOycYyeJH7FRml24JDoA1p8w",
+    "url": "url-redactada",
+    "sha256": "2887ffdbd3ec6cfd4ffa9e20a4a59443df8c77890a96547dab7e38964b681036",
+    "read_scope": "complete returned text",
+    "read_date": "2026-10-29"
+  },
+  {
+    "snapshot": "references/1lSgAhrl20PcN3UKYt1CUqCQLTS2vIhXTOvmNW-PEB6s.txt",
+    "drive_id": "1lSgAhrl20PcN3UKYt1CUqCQLTS2vIhXTOvmNW-PEB6s",
+    "url": "url-redactada",
+    "sha256": "8e2c25e3d4144d802a9b4cec8fe97dba4cf04b9d3d6759a3d908aa70a0bdfbce",
+    "read_scope": "complete returned text",
+    "read_date": "2026-10-29"
+  },
+  {
+    "snapshot": "references/1sxZXknyZ2U8MaG2s53S8BN0GI4jfZ5EQZmPrankEIvY.txt",
+    "drive_id": "1sxZXknyZ2U8MaG2s53S8BN0GI4jfZ5EQZmPrankEIvY",
+    "url": "url-redactada",
+    "sha256": "c39a7114a8d5b665276b7cd72e079d29bc8c2336ae27d27bccd4040866691dc5",
+    "read_scope": "complete returned text",
+    "read_date": "2026-10-29"
+  }
+]

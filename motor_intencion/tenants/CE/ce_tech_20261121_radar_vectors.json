@@ -1,0 +1,104 @@
+{
+  "run_id": "CE-TECH-20261121-001",
+  "scale": "Each raw axis is normalized to 0–5 only for radar display; ranking remains raw /16.",
+  "axes": [
+    {
+      "label": "Descubrimiento\n0–4",
+      "raw_cap": 4
+    },
+    {
+      "label": "Higiene\n0–4",
+      "raw_cap": 4
+    },
+    {
+      "label": "Semántica\n0–4",
+      "raw_cap": 4
+    },
+    {
+      "label": "Entrega/navegación\n0–2",
+      "raw_cap": 2
+    },
+    {
+      "label": "Trazabilidad\nactualización 0–2",
+      "raw_cap": 2
+    }
+  ],
+  "series": [
+    {
+      "id": "CE",
+      "name": "Creativos Espacios",
+      "raw": [
+        3,
+        4,
+        3,
+        2,
+        2
+      ],
+      "normalized_0_5": [
+        3.75,
+        5.0,
+        3.75,
+        5.0,
+        5.0
+      ],
+      "total_16": 14
+    },
+    {
+      "id": "COMMOSA",
+      "name": "COMMOSA",
+      "raw": [
+        4,
+        4,
+        3,
+        2,
+        2
+      ],
+      "normalized_0_5": [
+        5.0,
+        5.0,
+        3.75,
+        5.0,
+        5.0
+      ],
+      "total_16": 15
+    },
+    {
+      "id": "DRACONTAINERS",
+      "name": "Dracontainers",
+      "raw": [
+        4,
+        4,
+        2,
+        1,
+        2
+      ],
+      "normalized_0_5": [
+        5.0,
+        5.0,
+        2.5,
+        2.5,
+        5.0
+      ],
+      "total_16": 13
+    },
+    {
+      "id": "TPS",
+      "name": "TPS Container",
+      "raw": [
+        2,
+        4,
+        0,
+        2,
+        2
+      ],
+      "normalized_0_5": [
+        2.5,
+        5.0,
+        0.0,
+        5.0,
+        5.0
+      ],
+      "total_16": 10
+    }
+  ]
+}

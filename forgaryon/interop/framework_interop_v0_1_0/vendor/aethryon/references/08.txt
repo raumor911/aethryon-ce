@@ -1,0 +1,255 @@
+RAUVIA INTELLIGENCE SYSTEMS
+ORYON by RAUVIA
+Playbook de Profundidad de Senal, Niebla de Guerra y Anticipacion Estrategica
+v1.0 | Manual operativo editable
+Principio RAUVIA: no basta ver senales; hay que medir profundidad, niebla, momentum y transmision antes de decidir.
+1. Proposito de ORYON
+ORYON es la capa de AETHRYON que mide en que fase de materializacion se encuentra una senal y que tan util es para anticipar un cambio estrategico. Su funcion es evitar que una narrativa temprana sea tratada igual que una licitacion, un contrato, una importacion o una obra en ejecucion.
+ORYON trabaja junto con VYRA, VAELKOR y el Mapa de Transmision. VYRA valida la calidad de evidencia; ORYON clasifica la profundidad; NOX cuantifica la niebla de guerra; VAELKOR mide poder y momentum; SAS integra todo en un puntaje de anticipacion.
+2. Los cinco niveles de profundidad
+La visibilidad mas valiosa suele encontrarse entre los niveles 2 y 4: exploracion, construccion de capacidad y asignacion de presupuesto. El nivel 1 anticipa mucho pero tiene ruido; el nivel 5 confirma demanda, pero puede llegar tarde para anticipacion estrategica.
+3. AVI - Anticipatory Value Index
+AVI mide el valor anticipatorio sugerido para cada nivel ORYON. No mide certeza pura; mide utilidad para anticipar accion. Por eso el nivel 5 no tiene el valor maximo: aunque es el mas real, su ventana de anticipacion es menor.
+4. NOX - Coeficiente de Niebla de Guerra
+NOX mide la opacidad estructural de una senal, sector o industria. Permite reconocer que no todos los entornos tienen la misma transparencia. Sectores como defensa, minerales criticos, data centers privados o compras gubernamentales sensibles pueden tener alta niebla aun cuando la senal sea estrategicamente relevante.
+NOX bruto = Disponibilidad + Frecuencia + Auditabilidad + Transparencia contractual + Riesgo narrativo
+NOX = NOX bruto / 10
+5. Momentum Real vs Momentum Confiable
+El momentum real mide lo que la evidencia sugiere. El momentum confiable mide cuanto de ese momentum puede sostenerse considerando la opacidad del entorno. NOX no elimina la senal: la ajusta.
+Momentum Confiable = Momentum Real x (1 - NOX x 0.5)
+6. SAS - Strategic Anticipation Score
+SAS integra calidad de fuente, profundidad, momentum confiable y transmision. Responde: que tan valiosa es esta senal para anticipar un cambio estrategico?
+SAS = (SQS / 10) x AVI x (1 + |Momentum Confiable| / 2) x T
+7. Flujo operativo ORYON
+Identificar la senal origen.
+Validar fuente, fecha y evidencia con VYRA.
+Clasificar la senal en los cinco niveles ORYON.
+Asignar AVI segun nivel.
+Calcular NOX con los cinco factores de opacidad.
+Calcular Momentum Confiable.
+Asignar T segun claridad del Mapa de Transmision.
+Calcular SAS.
+Definir accion: observar, monitorear, investigar, priorizar o ejecutar.
+8. Plantilla operativa ORYON
+9. Regla final ORYON
+AETHRYON no busca ver todo. Busca saber cuanto puede ver, que parte no puede ver y que senal sigue siendo util aun dentro de la niebla.
+Formula central actualizada:
+Senal validada + profundidad + niebla de guerra + momentum confiable + transmision = valor anticipatorio estrategico
+Nivel
+Nombre
+Que observas
+Que significa
+Anticipacion
+AVI
+1
+Narrativa
+Foros, discursos, reportes de tendencias
+El tema entra en la agenda
+2-5 anos
+2
+2
+Exploracion
+Patentes, investigacion, pilotos y fondos publicos
+Se busca como resolverlo
+18-48 meses
+4
+3
+Construccion de capacidad
+Vacantes, alianzas, adquisiciones y nuevos departamentos
+Las organizaciones se preparan
+6-24 meses
+5
+4
+Asignacion de presupuesto
+Licitaciones, fondos, contratos y CAPEX
+El dinero ya fue autorizado
+3-18 meses
+5
+5
+Ejecucion fisica
+Importaciones, permisos, construccion y compra de equipos
+La demanda ya se materializa
+0-12 meses
+3
+Nivel ORYON
+AVI
+Razon
+1 Narrativa
+2
+Alta anticipacion, baja certeza y alto ruido
+2 Exploracion
+4
+Senal temprana con evidencia de busqueda o inversion inicial
+3 Construccion de capacidad
+5
+Organizaciones ya preparan talento, alianzas o departamentos
+4 Asignacion de presupuesto
+5
+Existe dinero, contrato, fondo, licitacion o CAPEX
+5 Ejecucion fisica
+3
+Alta certeza, pero menor anticipacion
+Factor NOX
+Pregunta
+Criterio de puntuacion
+Disponibilidad de datos
+Hay datos publicos y accesibles?
+0 = alta disponibilidad; 2 = baja disponibilidad
+Frecuencia de actualizacion
+Los datos se actualizan rapido?
+0 = frecuente; 2 = lenta o irregular
+Auditabilidad
+Se puede verificar con fuentes independientes?
+0 = verificable; 2 = dificil de auditar
+Transparencia contractual
+Los acuerdos son publicos o privados?
+0 = publicos; 2 = confidenciales
+Riesgo narrativo
+La informacion puede estar politizada o sesgada?
+0 = bajo; 2 = alto
+NOX
+Lectura
+Descripcion
+0.00-0.20
+Transparencia alta
+Datos publicos, frecuentes y auditables
+0.21-0.40
+Opacidad baja
+Datos suficientes con algo de rezago
+0.41-0.60
+Opacidad media
+Informacion parcial, fragmentada o con retraso
+0.61-0.80
+Opacidad alta
+Poca visibilidad y datos incompletos
+0.81-1.00
+Niebla critica
+Informacion limitada, manipulable o confidencial
+Senal
+Momentum Real
+NOX
+Momentum Confiable
+Lectura
+ETF de oro subiendo
++1
+0.10
++0.95
+Senal liquida y bastante visible
+Licitacion publica energetica
++2
+0.40
++1.60
+Fuerte, pero requiere confirmar ejecucion
+Contrato privado de chips
++2
+0.75
++1.25
+Fuerte, pero opaca
+Rumor de defensa
++1
+1.00
++0.50
+No se descarta, pero no soporta decision fuerte
+Variable
+Escala
+Descripcion
+SQS
+0-10
+Signal Quality Score de VYRA
+AVI
+2-5
+Valor anticipatorio por nivel ORYON
+Momentum Confiable
+-2 a +2
+Momentum ajustado por NOX
+T
+0.5, 1.0, 1.5, 2.0
+Claridad del Mapa de Transmision
+T
+Lectura
+0.5
+Transmision debil
+1.0
+Transmision plausible
+1.5
+Transmision clara
+2.0
+Transmision fuerte y accionable
+SAS
+Lectura
+Accion
+0-3
+Senal debil
+Observar
+3.1-6
+Senal a monitorear
+Monitorear / buscar confirmacion
+6.1-9
+Senal relevante
+Investigar / preparar hipotesis
+9.1-13
+Senal prioritaria
+Priorizar / prototipar / preparar oferta
+13+
+Senal critica
+Accion estrategica inmediata o cobertura de riesgo
+Senal
+Nivel ORYON
+AVI
+SQS
+NOX
+Momentum Real
+Momentum Confiable
+T
+SAS
+Accion
+Foro IA soberana
+1
+2
+5
+0.40
++1
++0.80
+0.5
+0.7
+Observar
+Patentes enfriamiento
+2
+4
+7
+0.30
++1
++0.85
+1.0
+4.9
+Monitorear
+Vacantes DC/energia
+3
+5
+7
+0.40
++2
++1.60
+1.0
+6.3
+Investigar
+Licitacion subestaciones
+4
+5
+8
+0.35
++2
++1.65
+1.5
+10.9
+Priorizar
+Imp. equipos electricos
+5
+3
+9
+0.20
++2
++1.80
+2.0
+10.3
+Ejecutar

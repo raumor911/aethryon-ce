@@ -1,0 +1,19 @@
+{
+  "reference": "jsonschema 4.25.1 / Draft202012Validator",
+  "schemas": [
+    {
+      "file": "execution-plan.schema.json",
+      "meta_schema": "PASS"
+    },
+    {
+      "file": "calibration-context.schema.json",
+      "meta_schema": "PASS"
+    },
+    {
+      "file": "historical-replay.schema.json",
+      "meta_schema": "PASS"
+    }
+  ],
+  "cases": 3274,
+  "disagreements": 0
+}

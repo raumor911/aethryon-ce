@@ -1,0 +1,155 @@
+{
+  "runtime": "2.3.0",
+  "project_id": "CE-APU-QA-APU-020",
+  "scope_version": "RESOURCE-REPLAY-0.1.0",
+  "input_sha256": "f30d7dc63042e88f842e4f2617d87d26224b7ca30c48a4150071248a8d41cd03",
+  "state": "E3",
+  "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+  "lines": [
+    {
+      "id": "APU-020",
+      "description": "SUMINSITRO Y COLOCACION DE MUEBLES DE BAÑO LINEA FURURA DUAL II SANITARIO CON LAVABO Y PEDESTAL COLOR BLANCO, INCLUYE MATERIAL MANO DE OBRA Y HERRAMIENTA",
+      "quantity": "1",
+      "unit": "SAL",
+      "direct_unrounded": "3459.0038103448279400000000000000000000",
+      "direct": "3459.00",
+      "resources": [
+        {
+          "id": "APU-020-R001",
+          "amount_unrounded": "2154.3103448275865"
+        },
+        {
+          "id": "APU-020-R002",
+          "amount_unrounded": "202.58620689655174"
+        },
+        {
+          "id": "APU-020-R003",
+          "amount_unrounded": "349.1379310344828"
+        },
+        {
+          "id": "APU-020-R004",
+          "amount_unrounded": "110.3448275862069"
+        },
+        {
+          "id": "APU-020-R005",
+          "amount_unrounded": "612.02333333333333333333333333333333333"
+        },
+        {
+          "id": "APU-020-R006",
+          "amount_unrounded": "18.360700000000000000000000000000000000"
+        },
+        {
+          "id": "APU-020-R007",
+          "amount_unrounded": "12.240466666666666666666666666666666667"
+        }
+      ]
+    }
+  ],
+  "budget_analysis": {
+    "status": "NOT_ASSESSED",
+    "stage": "preliminary",
+    "band": "0.15",
+    "reason": "client budget not provided",
+    "final_fit": false,
+    "direct_cost_drivers": [
+      {
+        "id": "APU-020",
+        "description": "SUMINSITRO Y COLOCACION DE MUEBLES DE BAÑO LINEA FURURA DUAL II SANITARIO CON LAVABO Y PEDESTAL COLOR BLANCO, INCLUYE MATERIAL MANO DE OBRA Y HERRAMIENTA",
+        "direct": "3459.00"
+      }
+    ]
+  },
+  "compliance_analysis": {
+    "status": "REVIEW",
+    "issues": [
+      "Municipality, state and MX country required for local applicability",
+      "Use case and complete process/hazard inventory required",
+      "LOCAL-CONSTRUCTION-PC: applicability review missing",
+      "Material zone inventory not defined"
+    ],
+    "rules": [
+      {
+        "rule_id": "LOCAL-CONSTRUCTION-PC",
+        "status": "REVIEW",
+        "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+        "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+      }
+    ],
+    "materials": [],
+    "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+  },
+  "totals": {
+    "commercial_model": "standard_company",
+    "direct": "3459.00",
+    "indirect": "0.00",
+    "finance": "0.00",
+    "risk": "0.00",
+    "cost": "3459.00",
+    "production_cost": "3459.00",
+    "sale_net": "4842.60",
+    "vat": "774.82",
+    "sale_total": "5617.42",
+    "gross_profit": "1383.60",
+    "commission": "0.00",
+    "profit_after_commission": "1383.60",
+    "markup_on_production_cost": "0.4",
+    "margin_on_sale_net": "0.28571428571428571428571428571428571429",
+    "retained_markup_on_cost": "0.40",
+    "rounding": "round direct lines then sale net then tax; HALF_UP",
+    "indirect_base": "3459.00",
+    "profit_basis": "full production cost"
+  },
+  "issues": [],
+  "audit": [
+    {
+      "module": "M00",
+      "status": "PASS",
+      "detail": "Version and identifiers checked"
+    },
+    {
+      "module": "M01",
+      "status": "PASS",
+      "detail": "Intake and evidence registered"
+    },
+    {
+      "module": "M02",
+      "status": "PROVISIONAL",
+      "detail": "Design recorded; runtime does not infer structure from imagery"
+    },
+    {
+      "module": "M02C",
+      "status": "REVIEW",
+      "detail": "Regulatory and material screening; no certification issued"
+    },
+    {
+      "module": "M03",
+      "status": "PASS",
+      "detail": "Quantity generators and units checked"
+    },
+    {
+      "module": "M04",
+      "status": "PASS",
+      "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+    },
+    {
+      "module": "M05",
+      "status": "PASS",
+      "detail": "Resources, purchasing and recipe totals calculated"
+    },
+    {
+      "module": "M06",
+      "status": "PASS",
+      "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+    },
+    {
+      "module": "M07",
+      "status": "PASS",
+      "detail": "Arithmetic validated; empirical precision remains unvalidated"
+    },
+    {
+      "module": "M08",
+      "status": "PROVISIONAL",
+      "detail": "Calculated data ready for agent draft; no document or external sending performed"
+    }
+  ]
+}

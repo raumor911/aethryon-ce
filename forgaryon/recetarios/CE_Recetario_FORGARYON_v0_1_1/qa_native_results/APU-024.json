@@ -1,0 +1,179 @@
+{
+  "runtime": "2.3.0",
+  "project_id": "CE-APU-QA-APU-024",
+  "scope_version": "RESOURCE-REPLAY-0.1.0",
+  "input_sha256": "63960f809b22d54ab0b2e6e81a3e48cb768425562d8823c49ccf106871045bdb",
+  "state": "E3",
+  "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+  "lines": [
+    {
+      "id": "APU-024",
+      "description": "Muro de 8.9 cm. de espesor, compuesto por 2 paneles de yeso tipo resistente a la humedad de 13 mm. de espesor, bastidor armado a base canales y postes de lámina galvanizada cal. 26 de 6.3 cm. de ancho, a cada 0.61 m. de separación, incluye: materiales, acarreos, elevaciones, cortes, desperdicios, fijación, pasta y cinta de refuerzo de acuerdo al tipo de panel, mano de obra, equipo y herramienta.",
+      "quantity": "1",
+      "unit": "M2",
+      "direct_unrounded": "640.68981714285714285714285714285714286",
+      "direct": "640.69",
+      "resources": [
+        {
+          "id": "APU-024-R001",
+          "amount_unrounded": "175.1484"
+        },
+        {
+          "id": "APU-024-R002",
+          "amount_unrounded": "20.25128"
+        },
+        {
+          "id": "APU-024-R003",
+          "amount_unrounded": "64.45692"
+        },
+        {
+          "id": "APU-024-R004",
+          "amount_unrounded": "0.84436"
+        },
+        {
+          "id": "APU-024-R005",
+          "amount_unrounded": "0.62216"
+        },
+        {
+          "id": "APU-024-R006",
+          "amount_unrounded": "1.22775"
+        },
+        {
+          "id": "APU-024-R007",
+          "amount_unrounded": "14.70804"
+        },
+        {
+          "id": "APU-024-R008",
+          "amount_unrounded": "7.28364"
+        },
+        {
+          "id": "APU-024-R009",
+          "amount_unrounded": "82.09881"
+        },
+        {
+          "id": "APU-024-R010",
+          "amount_unrounded": "253.74857142857142857142857142857142857"
+        },
+        {
+          "id": "APU-024-R011",
+          "amount_unrounded": "7.6124571428571428571428571428571428571"
+        },
+        {
+          "id": "APU-024-R012",
+          "amount_unrounded": "7.6124571428571428571428571428571428571"
+        },
+        {
+          "id": "APU-024-R013",
+          "amount_unrounded": "5.0749714285714285714285714285714285714"
+        }
+      ]
+    }
+  ],
+  "budget_analysis": {
+    "status": "NOT_ASSESSED",
+    "stage": "preliminary",
+    "band": "0.15",
+    "reason": "client budget not provided",
+    "final_fit": false,
+    "direct_cost_drivers": [
+      {
+        "id": "APU-024",
+        "description": "Muro de 8.9 cm. de espesor, compuesto por 2 paneles de yeso tipo resistente a la humedad de 13 mm. de espesor, bastidor armado a base canales y postes de lámina galvanizada cal. 26 de 6.3 cm. de ancho, a cada 0.61 m. de separación, incluye: materiales, acarreos, elevaciones, cortes, desperdicios, fijación, pasta y cinta de refuerzo de acuerdo al tipo de panel, mano de obra, equipo y herramienta.",
+        "direct": "640.69"
+      }
+    ]
+  },
+  "compliance_analysis": {
+    "status": "REVIEW",
+    "issues": [
+      "Municipality, state and MX country required for local applicability",
+      "Use case and complete process/hazard inventory required",
+      "LOCAL-CONSTRUCTION-PC: applicability review missing",
+      "Material zone inventory not defined"
+    ],
+    "rules": [
+      {
+        "rule_id": "LOCAL-CONSTRUCTION-PC",
+        "status": "REVIEW",
+        "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+        "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+      }
+    ],
+    "materials": [],
+    "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+  },
+  "totals": {
+    "commercial_model": "standard_company",
+    "direct": "640.69",
+    "indirect": "0.00",
+    "finance": "0.00",
+    "risk": "0.00",
+    "cost": "640.69",
+    "production_cost": "640.69",
+    "sale_net": "896.97",
+    "vat": "143.52",
+    "sale_total": "1040.49",
+    "gross_profit": "256.28",
+    "commission": "0.00",
+    "profit_after_commission": "256.28",
+    "markup_on_production_cost": "0.40000624326897563564282258190388487412",
+    "margin_on_sale_net": "0.28571747104139491844766268660044371607",
+    "retained_markup_on_cost": "0.40000624326897563564282258190388487412",
+    "rounding": "round direct lines then sale net then tax; HALF_UP",
+    "indirect_base": "640.69",
+    "profit_basis": "full production cost"
+  },
+  "issues": [],
+  "audit": [
+    {
+      "module": "M00",
+      "status": "PASS",
+      "detail": "Version and identifiers checked"
+    },
+    {
+      "module": "M01",
+      "status": "PASS",
+      "detail": "Intake and evidence registered"
+    },
+    {
+      "module": "M02",
+      "status": "PROVISIONAL",
+      "detail": "Design recorded; runtime does not infer structure from imagery"
+    },
+    {
+      "module": "M02C",
+      "status": "REVIEW",
+      "detail": "Regulatory and material screening; no certification issued"
+    },
+    {
+      "module": "M03",
+      "status": "PASS",
+      "detail": "Quantity generators and units checked"
+    },
+    {
+      "module": "M04",
+      "status": "PASS",
+      "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+    },
+    {
+      "module": "M05",
+      "status": "PASS",
+      "detail": "Resources, purchasing and recipe totals calculated"
+    },
+    {
+      "module": "M06",
+      "status": "PASS",
+      "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+    },
+    {
+      "module": "M07",
+      "status": "PASS",
+      "detail": "Arithmetic validated; empirical precision remains unvalidated"
+    },
+    {
+      "module": "M08",
+      "status": "PROVISIONAL",
+      "detail": "Calculated data ready for agent draft; no document or external sending performed"
+    }
+  ]
+}

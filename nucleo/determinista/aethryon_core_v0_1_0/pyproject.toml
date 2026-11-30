@@ -1,0 +1,6 @@
+[project]
+name = "aethryon-deterministic-core"
+version = "0.1.0"
+description = "Frozen mathematical core for AETHRYON DRAFT v2"
+requires-python = ">=3.9"
+dependencies = []

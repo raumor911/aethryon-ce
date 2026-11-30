@@ -1,0 +1,1463 @@
+{
+  "schema_version": "1.0.0",
+  "policy_version": "AF-INTEROP-0.1.0",
+  "run_id": "ATSA-OFFICE-ARCHIVE-40FT-20261016-R1",
+  "revision": 1,
+  "previous_result_sha256": null,
+  "project_id": "ATSA-OFFICE-ARCHIVE-40FT-20261016",
+  "case_kind": "synthetic",
+  "evidence_cutoff": "2026-10-29T07:30:00Z",
+  "executor": {
+    "provider": "offline_historical_regression",
+    "model": null,
+    "model_version": null,
+    "interface": "python",
+    "reasoning_mode": "explicit_assumptions"
+  },
+  "aethryon_job": {
+    "schema_version": "1.0.0",
+    "core_version": "0.1.0",
+    "evidence_cutoff": "2026-10-29T07:30:00Z",
+    "source_manifest_sha256": "4f3d482233ea0cbef6bdfce364d4780bd6ffb066d52266c2319b8241ab04ba26",
+    "executor": {
+      "provider": "offline_historical_regression",
+      "model": null,
+      "configuration_status": "not_applicable"
+    },
+    "evidence": [
+      {
+        "id": "ATSA-PDF",
+        "source_reference": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "source_group": "ATSA-QUOTE",
+        "causal_group": "ATSA-PROJECT",
+        "status": "estimated",
+        "fact_date": "2026-10-16T00:00:00Z",
+        "publication_date": "2026-10-16T00:00:00Z",
+        "available_at": "2026-10-26T19:26:04Z",
+        "method": "Observed quote provenance; SAS scores remain unvalidated test assumptions",
+        "assumptions": [
+          "SAS arguments inherited as test control, not measured from PDF",
+          "No conversion from SAS to a money reserve"
+        ]
+      }
+    ],
+    "tasks": [
+      {
+        "id": "sas-critical-opacity",
+        "op": "sas",
+        "args": {
+          "sqs": 10,
+          "oryon_level": 3,
+          "momentum_real": 2,
+          "nox": "0.20",
+          "transmission": 2
+        },
+        "evidence_ids": [
+          "ATSA-PDF"
+        ]
+      }
+    ]
+  },
+  "sas_task_id": "sas-critical-opacity",
+  "forgaryon_project": {
+    "schema_version": "2.3.0",
+    "purpose": "new_quote",
+    "project_id": "ATSA-OFFICE-ARCHIVE-40FT-20261016",
+    "scope_version": "ATSA-HISTORICAL-REGRESSION-1",
+    "date": "2026-10-16",
+    "currency": "MXN",
+    "budget": "266986.11",
+    "design": {
+      "basis": "ATSA oficina y archivo 40 ft: historical direct totals, current policy scenario only; no current quote",
+      "status": "provisional",
+      "required_coverage": [
+        "CONT",
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "MP01",
+        "MP03",
+        "IE01",
+        "IE02",
+        "IE03",
+        "IE05",
+        "IE06",
+        "AA01",
+        "AC02",
+        "AC03",
+        "AC04",
+        "AC06",
+        "CAN01",
+        "CAN02",
+        "LOAD",
+        "TRUCK"
+      ],
+      "issues": [
+        {
+          "id": "ATSA-1",
+          "status": "pending",
+          "detail": "No executed costs or current vendor validation"
+        },
+        {
+          "id": "ATSA-2",
+          "status": "pending",
+          "detail": "Door summary says 1x1 m; detail says 1/0.8 x 2.15 m"
+        },
+        {
+          "id": "ATSA-3",
+          "status": "pending",
+          "detail": "Summary title says without wall finishing while body includes finishes"
+        },
+        {
+          "id": "ATSA-4",
+          "status": "pending",
+          "detail": "Rounded unit quantities and detailed totals differ; detailed rows used"
+        },
+        {
+          "id": "ATSA-5",
+          "status": "pending",
+          "detail": "Summary and detail may contain different component totals; reconcile before issue"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "id": "PDF1",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "locator": "Pages 1-3 detailed costs; discrepancy with summary page 4",
+        "status": "observed"
+      }
+    ],
+    "prices": [
+      {
+        "id": "CONT",
+        "amount": "56100",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "CONT",
+        "spec_observed": "CONT",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "H01",
+        "amount": "2906.18",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "H01",
+        "spec_observed": "H01",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "H02",
+        "amount": "4738.30",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "H02",
+        "spec_observed": "H02",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "H03",
+        "amount": "3186.31",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "H03",
+        "spec_observed": "H03",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "H04",
+        "amount": "4242.55",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "H04",
+        "spec_observed": "H04",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "H05",
+        "amount": "2632.80",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "H05",
+        "spec_observed": "H05",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "MP01",
+        "amount": "20161.10",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "MP01",
+        "spec_observed": "MP01",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "MP03",
+        "amount": "3075.85",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "MP03",
+        "spec_observed": "MP03",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "IE01",
+        "amount": "3877.60",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "IE01",
+        "spec_observed": "IE01",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "IE02",
+        "amount": "545.61",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "IE02",
+        "spec_observed": "IE02",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "IE03",
+        "amount": "4189.50",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "IE03",
+        "spec_observed": "IE03",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "IE05",
+        "amount": "798.92",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "IE05",
+        "spec_observed": "IE05",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "IE06",
+        "amount": "3337.61",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "IE06",
+        "spec_observed": "IE06",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "AA01",
+        "amount": "11458.05",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "AA01",
+        "spec_observed": "AA01",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "AC02",
+        "amount": "20262.42",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "AC02",
+        "spec_observed": "AC02",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "AC03",
+        "amount": "446.58",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "AC03",
+        "spec_observed": "AC03",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "AC04",
+        "amount": "3751.38",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "AC04",
+        "spec_observed": "AC04",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "AC06",
+        "amount": "7407.75",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "AC06",
+        "spec_observed": "AC06",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "CAN01",
+        "amount": "5168",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "CAN01",
+        "spec_observed": "CAN01",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "CAN02",
+        "amount": "13440",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "CAN02",
+        "spec_observed": "CAN02",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "LOAD",
+        "amount": "1600",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "LOAD",
+        "spec_observed": "LOAD",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      },
+      {
+        "id": "TRUCK",
+        "amount": "29500",
+        "purchase_unit": "item",
+        "content": "1",
+        "content_unit": "item",
+        "source": "https://drive.google.com/file/d/1UyNLkgTe6C22Gt3Wqtz8Pgg8YrVzJbvr/view",
+        "date": "2026-10-16",
+        "currency": "MXN",
+        "tax_basis": "net",
+        "vat": ".16",
+        "spec_expected": "TRUCK",
+        "spec_observed": "TRUCK",
+        "match": "exact",
+        "stock": "historical_not_current",
+        "freight_status": "as quoted, freight separate",
+        "freight": "0",
+        "nonrecoverable": "0",
+        "evidence_id": "PDF1",
+        "cost_level": "historical_lump_direct",
+        "note": "Printed historical aggregate direct total, not a production recipe"
+      }
+    ],
+    "lines": [
+      {
+        "id": "CONT",
+        "description": "CONT",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "CONT"
+        ],
+        "indirect_eligible": false,
+        "finance_eligible": false,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-CONT",
+            "category": "subcontract",
+            "price_id": "CONT",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "H01",
+        "description": "H01",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "H01"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-H01",
+            "category": "subcontract",
+            "price_id": "H01",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "H02",
+        "description": "H02",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "H02"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-H02",
+            "category": "subcontract",
+            "price_id": "H02",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "H03",
+        "description": "H03",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "H03"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-H03",
+            "category": "subcontract",
+            "price_id": "H03",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "H04",
+        "description": "H04",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "H04"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-H04",
+            "category": "subcontract",
+            "price_id": "H04",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "H05",
+        "description": "H05",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "H05"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-H05",
+            "category": "subcontract",
+            "price_id": "H05",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "MP01",
+        "description": "MP01",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "MP01"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-MP01",
+            "category": "subcontract",
+            "price_id": "MP01",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "MP03",
+        "description": "MP03",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "MP03"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-MP03",
+            "category": "subcontract",
+            "price_id": "MP03",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "IE01",
+        "description": "IE01",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "IE01"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-IE01",
+            "category": "subcontract",
+            "price_id": "IE01",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "IE02",
+        "description": "IE02",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "IE02"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-IE02",
+            "category": "subcontract",
+            "price_id": "IE02",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "IE03",
+        "description": "IE03",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "IE03"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-IE03",
+            "category": "subcontract",
+            "price_id": "IE03",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "IE05",
+        "description": "IE05",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "IE05"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-IE05",
+            "category": "subcontract",
+            "price_id": "IE05",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "IE06",
+        "description": "IE06",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "IE06"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-IE06",
+            "category": "subcontract",
+            "price_id": "IE06",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "AA01",
+        "description": "AA01",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "AA01"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-AA01",
+            "category": "subcontract",
+            "price_id": "AA01",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "AC02",
+        "description": "AC02",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "AC02"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-AC02",
+            "category": "subcontract",
+            "price_id": "AC02",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "AC03",
+        "description": "AC03",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "AC03"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-AC03",
+            "category": "subcontract",
+            "price_id": "AC03",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "AC04",
+        "description": "AC04",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "AC04"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-AC04",
+            "category": "subcontract",
+            "price_id": "AC04",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "AC06",
+        "description": "AC06",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "AC06"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-AC06",
+            "category": "subcontract",
+            "price_id": "AC06",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "CAN01",
+        "description": "CAN01",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "CAN01"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-CAN01",
+            "category": "subcontract",
+            "price_id": "CAN01",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "CAN02",
+        "description": "CAN02",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "CAN02"
+        ],
+        "indirect_eligible": true,
+        "finance_eligible": true,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-CAN02",
+            "category": "subcontract",
+            "price_id": "CAN02",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "LOAD",
+        "description": "LOAD",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "LOAD"
+        ],
+        "indirect_eligible": false,
+        "finance_eligible": false,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-LOAD",
+            "category": "subcontract",
+            "price_id": "LOAD",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      },
+      {
+        "id": "TRUCK",
+        "description": "TRUCK",
+        "scope": "included",
+        "unit": "item",
+        "generator": {
+          "kind": "manual",
+          "value": "1",
+          "unit": "item"
+        },
+        "evidence_id": "PDF1",
+        "cost_basis": "direct",
+        "coverage": [
+          "TRUCK"
+        ],
+        "indirect_eligible": false,
+        "finance_eligible": false,
+        "profit_eligible": true,
+        "resources": [
+          {
+            "id": "R-TRUCK",
+            "category": "subcontract",
+            "price_id": "TRUCK",
+            "unit": "item",
+            "mode": "consumption",
+            "consumption": "1",
+            "waste": "0",
+            "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+          }
+        ],
+        "allowances": []
+      }
+    ],
+    "commercial": {
+      "commercial_model": "standard_company",
+      "indirect_rate": "0.052601697073133804513140961674775822557446544949039632782553042137789125243446724",
+      "indirect_fixed": "0",
+      "finance_rate": "0",
+      "finance_fixed": "1734.40",
+      "risk_fixed": "0",
+      "profit_mode": "markup",
+      "profit_rate": "0.40",
+      "commission_rate": "0",
+      "commission_basis": "profit_internal",
+      "vat": ".16",
+      "protect_company_markup_after_commission": false
+    },
+    "responsible_approval": false,
+    "price_review_approved": false,
+    "estimate_stage": "preliminary",
+    "budget_basis": "gross",
+    "essential_coverage": [
+      "CONT",
+      "H01",
+      "H02",
+      "H03",
+      "H04",
+      "H05",
+      "MP01",
+      "MP03",
+      "IE01",
+      "IE02",
+      "IE03",
+      "IE05",
+      "IE06",
+      "AA01",
+      "AC02",
+      "AC03",
+      "AC04",
+      "AC06",
+      "CAN01",
+      "CAN02",
+      "LOAD",
+      "TRUCK"
+    ],
+    "regulatory_scope": {
+      "jurisdiction": {
+        "country": "MX",
+        "state": null,
+        "municipality": null
+      },
+      "use_cases": [
+        "office"
+      ],
+      "processes": [],
+      "hazards": [
+        "workplace"
+      ],
+      "features": [
+        "electrical_installation"
+      ],
+      "declared_processes_complete": false,
+      "declared_hazards_complete": false,
+      "comparison_years": 8,
+      "rule_reviews": [],
+      "checks": [],
+      "material_zones": [],
+      "required_material_zones": []
+    }
+  },
+  "forgaryon_evidence_timeline": [
+    {
+      "id": "PDF1",
+      "fact_date": "2026-10-16T00:00:00Z",
+      "publication_date": "2026-10-16T00:00:00Z",
+      "available_at": "2026-10-26T19:26:04Z"
+    }
+  ],
+  "reviews": [
+    {
+      "dimension": "causal",
+      "status": "pending",
+      "reason": "Historical regression: no independent semantic validation",
+      "reviewer": "pending independent reviewer",
+      "independence": "not_established"
+    },
+    {
+      "dimension": "mathematical",
+      "status": "pending",
+      "reason": "Historical regression: no independent semantic validation",
+      "reviewer": "pending independent reviewer",
+      "independence": "not_established"
+    },
+    {
+      "dimension": "empirical",
+      "status": "pending",
+      "reason": "Historical regression: no independent semantic validation",
+      "reviewer": "pending independent reviewer",
+      "independence": "not_established"
+    },
+    {
+      "dimension": "strategic",
+      "status": "pending",
+      "reason": "Historical regression: no independent semantic validation",
+      "reviewer": "pending independent reviewer",
+      "independence": "not_established"
+    }
+  ],
+  "gates": [
+    {
+      "id": "evidence_sufficiency",
+      "status": "pending",
+      "reason": "ATSA unresolved scope and current price evidence",
+      "affected_outputs": [
+        "final_quote"
+      ],
+      "required_resolution": "Reconcile detail and summary, acquire current prices and technical review"
+    },
+    {
+      "id": "scope_integrity",
+      "status": "pending",
+      "reason": "ATSA unresolved scope and current price evidence",
+      "affected_outputs": [
+        "final_quote"
+      ],
+      "required_resolution": "Reconcile detail and summary, acquire current prices and technical review"
+    },
+    {
+      "id": "technical_constraints",
+      "status": "pending",
+      "reason": "ATSA unresolved scope and current price evidence",
+      "affected_outputs": [
+        "final_quote"
+      ],
+      "required_resolution": "Reconcile detail and summary, acquire current prices and technical review"
+    }
+  ],
+  "risk_reserve": {
+    "mode": "preserve_native",
+    "items": []
+  }
+}

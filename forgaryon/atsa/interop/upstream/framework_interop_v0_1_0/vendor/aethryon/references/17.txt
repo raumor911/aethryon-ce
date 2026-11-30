@@ -1,0 +1,439 @@
+﻿ISC — Índice de Sincronía Comunicacional
+Diseño para NEXARYON-CI
+El ISC medirá qué tan alineados están los distintos elementos de una pieza de comunicación para producir una interpretación única, clara y coherente.
+No mide si la pieza “se ve bien”.
+Mide si imagen, titular, copy, CTA y público objetivo cuentan la misma historia.
+________________
+
+
+1. Posición dentro de NEXARYON-CI
+La arquitectura quedaría:
+ISC \rightarrow FIC \rightarrow CIV \rightarrow TYCHE \rightarrow NOX \rightarrow Convergencia
+Función de cada indicador
+* ISC: ¿La pieza comunica una sola idea sin contradicciones?
+* FIC: ¿La pieza logra detener la atención y generar procesamiento?
+* CIV: ¿El usuario reconoce valor comercial?
+* TYCHE: ¿Existe oportunidad real de mercado?
+* NOX: ¿Qué barreras impiden avanzar?
+* Convergencia: ¿Qué tan probable es que la oportunidad se materialice?
+El ISC no sustituye al FIC. Lo condiciona.
+Una pieza puede tener:
+* alto impacto visual;
+* buen titular;
+* buen diseño;
+pero si la imagen contradice el mensaje, el FIC puede parecer alto al inicio y caer rápidamente por confusión.
+
+
+
+
+
+
+
+
+2. Definición formal
+ISC \in [0,1]
+Donde:
+* 0.00 = contradicción completa;
+* 0.50 = coherencia parcial o ambigua;
+* 1.00 = sincronía comunicacional total.
+Definición:
+El ISC representa el grado de correspondencia semántica, narrativa y comercial entre los componentes visuales y textuales de una pieza, considerando además su adecuación al público objetivo y al contexto de publicación.
+
+
+
+
+3. Dimensiones del ISC
+Propongo seis dimensiones.
+
+
+Código
+	Dimensión
+	Qué evalúa
+	STI
+	Sincronía texto–imagen
+	Si la imagen representa el mensaje principal
+	SNA
+	Sincronía narrativa
+	Si todos los elementos construyen la misma historia
+	AICP
+	Alineación con ICP
+	Si la escena corresponde al público objetivo
+	SVC
+	Sincronía valor–caso de uso
+	Si el beneficio prometido coincide con la aplicación mostrada
+	SCTA
+	Sincronía con CTA
+	Si la llamada a la acción es lógica respecto al mensaje
+	CCON
+	Coherencia contextual
+	Si la pieza encaja con canal, etapa del funnel y posicionamiento
+	
+
+
+
+
+
+4. Fórmula base
+ISC = 0.25(STI) + 0.20(SNA) + 0.20(AICP) + 0.15(SVC) + 0.10(SCTA) + 0.10(CCON)
+Los pesos priorizan dos elementos:
+1. la relación imagen–mensaje;
+2. la correspondencia con el ICP.
+Esto es importante porque en redes sociales la imagen suele procesarse antes que el texto.
+________________
+
+
+5. Escala de evaluación
+Cada dimensión se califica de 0 a 1.
+0.00–0.20 — Contradicción
+El elemento visual o textual comunica algo diferente.
+Ejemplo:
+Texto: infraestructura temporal industrial
+Imagen: cafetería para público B2C
+0.21–0.40 — Desalineación alta
+Existe relación superficial, pero el contexto cambia el significado.
+0.41–0.60 — Coherencia parcial
+La pieza puede entenderse, pero requiere interpretación adicional.
+0.61–0.80 — Sincronía funcional
+La mayoría de los elementos se apoyan entre sí.
+0.81–0.90 — Sincronía alta
+El mensaje es claro, consistente y orientado al ICP.
+0.91–1.00 — Sincronía crítica
+No existen contradicciones relevantes y la pieza comunica una sola lectura dominante.
+________________
+
+
+6. Rúbrica operativa
+STI — Sincronía texto–imagen
+Pregunta:
+¿La imagen demuestra exactamente lo que el titular afirma?
+
+
+
+
+Puntaje
+	Criterio
+	0.0
+	Imagen contradice el mensaje
+	0.25
+	Relación débil o genérica
+	0.50
+	Relación parcial
+	0.75
+	Relación clara
+	1.0
+	La imagen funciona como evidencia del titular
+	
+
+SNA — Sincronía narrativa
+Pregunta:
+¿Titular, imagen, copy y CTA forman una secuencia lógica?
+
+
+Puntaje
+	Criterio
+	0.0
+	Cada elemento comunica algo distinto
+	0.25
+	Narrativa fragmentada
+	0.50
+	Narrativa comprensible con esfuerzo
+	0.75
+	Secuencia clara
+	1.0
+	Cada elemento refuerza al siguiente
+	
+
+AICP — Alineación con ICP
+Pregunta:
+¿La persona objetivo se reconoce en la escena?
+
+
+Puntaje
+	Criterio
+	0.0
+	Público completamente distinto
+	0.25
+	Uso poco relevante
+	0.50
+	Puede aplicar, pero no es representativo
+	0.75
+	Escenario cercano al ICP
+	1.0
+	Escenario exacto del ICP prioritario
+	
+
+SVC — Sincronía valor–caso de uso
+Pregunta:
+¿El beneficio prometido es visible o inferible en la aplicación mostrada?
+Ejemplo:
+* “Capacidad operativa” + oficina en obra = alto.
+* “Capacidad operativa” + coffee bar = bajo.
+________________
+
+
+SCTA — Sincronía con CTA
+Pregunta:
+¿La acción solicitada corresponde con el nivel de interés generado?
+Ejemplo:
+* pieza educativa + “Conoce las opciones” = coherente;
+* pieza ambigua + “Compra hoy” = incoherente.
+________________
+
+
+CCON — Coherencia contextual
+Pregunta:
+¿La pieza es adecuada para el canal y la etapa del funnel?
+Una pieza puede ser coherente internamente, pero incorrecta para el canal.
+Ejemplo:
+* LinkedIn: enfoque operativo B2B;
+* Instagram: mayor apertura a producto y visualidad;
+* Google Business Profile: intención local y conversión;
+* Facebook: problema práctico, aplicación y contacto.
+________________
+
+
+7. Penalizaciones
+El ISC no debería ser únicamente una suma positiva. Debe incluir penalizaciones.
+ISC_{ajustado} = ISC_{base} - P_{contradicción} - P_{ambigüedad} - P_{promesa}
+Penalización por contradicción visual
+P_{contradicción} \in [0,0.20]
+Se activa cuando la imagen induce una interpretación distinta al titular.
+Penalización por ambigüedad de categoría
+P_{ambigüedad} \in [0,0.10]
+Ejemplo:
+La pieza no permite saber si CE vende:
+* cafeterías;
+* oficinas;
+* contenedores;
+* arquitectura modular;
+* renta;
+* proyectos especiales.
+Penalización por promesa no demostrada
+P_{promesa} \in [0,0.10]
+Ejemplo:
+“Disponibilidad inmediata” sin mostrar inventario, unidad lista o contexto verificable.
+________________
+
+
+8. Fórmula completa
+ISC_{final} = \max \left[ 0, \, 0.25(STI) + 0.20(SNA) + 0.20(AICP) + 0.15(SVC) + 0.10(SCTA) + 0.10(CCON) - P_c - P_a - P_p \right]
+________________
+
+
+9. Evaluación de las dos piezas actuales
+Pieza 1
+Titular:
+¿Tu proyecto necesita un espacio para operar?
+Imagen:
+Food container.
+Estimación:
+
+
+Dimensión
+	Valor
+	STI
+	0.40
+	SNA
+	0.45
+	AICP
+	0.30
+	SVC
+	0.35
+	SCTA
+	0.65
+	CCON
+	0.55
+	
+
+ISC_{base} \approx 0.42
+Penalizaciones:
+* contradicción visual: 0.08;
+* ambigüedad de categoría: 0.05.
+ISC_{final} \approx 0.29
+Lectura:
+La pieza tiene identidad visual, pero comunica un caso de uso diferente al posicionamiento actual.
+________________
+
+
+Pieza 2
+Titular:
+Una solución reubicable y adaptable.
+Imagen:
+Dos módulos comerciales tipo cafetería.
+Estimación:
+
+
+Dimensión
+	Valor
+	STI
+	0.60
+	SNA
+	0.60
+	AICP
+	0.40
+	SVC
+	0.50
+	SCTA
+	0.60
+	CCON
+	0.55
+	
+
+ISC_{base} \approx 0.53
+Penalización por ambigüedad:
+0.05
+ISC_{final} \approx 0.48
+Lectura:
+Existe coherencia entre “adaptable” y módulos comerciales, pero no con el reposicionamiento hacia infraestructura temporal y capacidad operativa.
+________________
+
+
+10. Relación entre ISC y FIC
+El ISC debe modificar el FIC esperado.
+Propongo:
+FIC_{ajustado} = FIC_{base} \times \left( 0.60 + 0.40ISC \right)
+Esto evita que un ISC bajo elimine completamente el interés, pero refleja pérdida de procesamiento útil.
+Ejemplo:
+FIC_{base}=0.82
+ISC=0.35
+FIC_{ajustado} = 0.82(0.60+0.14)
+FIC_{ajustado} \approx 0.61
+La pieza puede detener la atención, pero no transformar esa atención en comprensión consistente.
+________________
+
+
+11. Efecto sobre CIV
+El ISC también debe influir en el valor percibido.
+CIV_{ajustado} = CIV_{base} \times \left( 0.50+0.50ISC \right)
+La razón es que una persona difícilmente percibe valor comercial si no entiende con precisión:
+* qué se ofrece;
+* para quién;
+* en qué contexto;
+* con qué beneficio.
+________________
+
+
+12. Umbrales de aprobación
+Para CE propondría:
+
+
+SC
+	Decisión
+	<0.50
+	No publicar
+	0.50–0.64
+	Corregir imagen o titular
+	0.65–0.79
+	Publicable con ajustes
+	0.80–0.89
+	Aprobada
+	≥0.90
+	Pieza de referencia
+	
+
+Umbral mínimo recomendado:
+ISC_{\min}=0.75
+Para campañas pagadas:
+ISC_{\min}=0.85
+Porque una pieza desalineada no sólo reduce desempeño: también consume presupuesto y entrena incorrectamente al algoritmo sobre el tipo de audiencia que responde.
+________________
+
+
+13. Registro dentro de NEXARYON-CI
+Cada pieza debería guardar:
+ID de pieza
+Fecha
+Canal
+ICP objetivo
+Etapa del funnel
+Producto/solución
+Titular
+Tipo de imagen
+Caso de uso mostrado
+CTA
+STI
+SNA
+AICP
+SVC
+SCTA
+CCON
+Penalizaciones
+ISC_pre
+FIC_pre
+CIV_pre
+Resultados reales
+ISC_post
+Observaciones
+
+
+
+
+14. ISC pre y post
+ISC pre
+Evaluación antes de publicar.
+Se basa en juicio experto y rúbrica.
+ISC post
+Se ajusta con evidencia de comportamiento.
+Indicadores útiles:
+* retención inicial;
+* comentarios que revelan comprensión;
+* mensajes recibidos;
+* tipo de preguntas;
+* clics alineados con la oferta;
+* consultas incorrectas;
+* confusión sobre producto;
+* tasa de interacción cualificada.
+Una pieza puede tener buen engagement, pero bajo ISC post si genera consultas equivocadas.
+Ejemplo:
+publicación de infraestructura temporal que genera mensajes preguntando por cafeterías.
+Eso revelaría una falla semántica aunque la interacción sea alta.
+________________
+
+
+15. Evidencia observada
+Propongo una actualización bayesiana sencilla:
+ISC_{post} = \lambda ISC_{pre} + (1-\lambda)ISC_{observado}
+Inicialmente:
+\lambda=0.70
+Mientras no exista suficiente historial.
+Con mayor volumen de datos:
+\lambda \rightarrow 0.40
+El componente observado podría construirse con:
+ISC_{observado} = 0.35Q_c + 0.25M_a + 0.20C_s + 0.20I_q
+Donde:
+* Q_c: proporción de consultas correctas;
+* M_a: alineación de mensajes recibidos;
+* C_s: comprensión semántica en comentarios;
+* I_q: interacción cualificada.
+________________
+
+
+16. Distinción importante
+El ISC no debe premiar únicamente que texto e imagen sean parecidos.
+Una pieza puede tener sincronía visual, pero reforzar una estrategia equivocada.
+Ejemplo:
+Texto:
+Módulo comercial para tu cafetería.
+Imagen:
+Coffee container.
+ISC alto.
+Pero alineación estratégica con CE actual:
+baja.
+Por eso el ISC debe convivir con una variable superior:
+AEP — Alineación Estratégica de Posicionamiento
+El ISC responde:
+¿La pieza es coherente consigo misma?
+El AEP responde:
+¿La pieza es coherente con la estrategia vigente?
+Para evitar complejidad excesiva, AEP puede integrarse inicialmente dentro de CCON.
+________________
+
+
+17. Resultado esperado para CE
+El flujo de aprobación quedaría:
+\text{Estrategia} \rightarrow \text{ICP} \rightarrow \text{Caso de uso} \rightarrow \text{Imagen} \rightarrow \text{Titular} \rightarrow \text{Copy} \rightarrow \text{CTA} \rightarrow ISC \rightarrow FIC \rightarrow CIV
+Esto corrige el problema actual: diseñar primero y validar el significado después.
+La regla operativa debe ser:
+La imagen no debe ilustrar el producto de forma genérica; debe demostrar el problema, el contexto y el beneficio que el texto promete.
+Definición final para NEXARYON-CI
+ISC — Índice de Sincronía Comunicacional: indicador compuesto que mide el grado de alineación semántica, narrativa, comercial y contextual entre imagen, titular, copy, CTA, público objetivo y posicionamiento estratégico, con el propósito de detectar contradicciones que reduzcan comprensión, interés cognitivo y valor percibido antes de la publicación.

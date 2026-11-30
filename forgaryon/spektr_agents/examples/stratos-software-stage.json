@@ -1,0 +1,144 @@
+{
+  "schema_version": "SPEKTR-STAGE-0.2.1",
+  "agent_id": "SPEKTR_STRATOS",
+  "case_id": "SPEKTR-DEMO-SOFTWARE",
+  "revision": 1,
+  "domain": "software",
+  "stage_status": "requires_review",
+  "input_refs": [
+    "CASE:SPEKTR-DEMO-SOFTWARE"
+  ],
+  "model_provenance": {
+    "provider": "human",
+    "model": "synthetic-fixture",
+    "prompt_version": "SPEKTR-AGENT-PROMPTS-0.2.1"
+  },
+  "payload": {
+    "context_media": [
+      {
+        "medium": "usuarios",
+        "status": "unknown",
+        "findings": [],
+        "evidence_ids": [],
+        "non_applicability_reason": null
+      },
+      {
+        "medium": "presupuesto",
+        "status": "unknown",
+        "findings": [],
+        "evidence_ids": [],
+        "non_applicability_reason": null
+      },
+      {
+        "medium": "plataforma",
+        "status": "unknown",
+        "findings": [],
+        "evidence_ids": [],
+        "non_applicability_reason": null
+      },
+      {
+        "medium": "seguridad",
+        "status": "unknown",
+        "findings": [],
+        "evidence_ids": [],
+        "non_applicability_reason": null
+      },
+      {
+        "medium": "regulacion",
+        "status": "unknown",
+        "findings": [],
+        "evidence_ids": [],
+        "non_applicability_reason": null
+      },
+      {
+        "medium": "operaciones",
+        "status": "unknown",
+        "findings": [],
+        "evidence_ids": [],
+        "non_applicability_reason": null
+      }
+    ],
+    "stakeholders": [
+      {
+        "id": "USR",
+        "role": "Usuario final sintético",
+        "activities": [],
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      }
+    ],
+    "causal_chain": [
+      {
+        "id": "CA1",
+        "cause": "No existe un canal unificado",
+        "effect": "Fricción en atención",
+        "objective": "Proponer capacidad digital de atención",
+        "status": "estimated",
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      }
+    ],
+    "scope_axes": {
+      "ubicacion": {
+        "statement": "No demostrado: caso sintético para pruebas",
+        "status": "unknown",
+        "evidence_ids": []
+      },
+      "funcion": {
+        "statement": "No demostrado: caso sintético para pruebas",
+        "status": "unknown",
+        "evidence_ids": []
+      },
+      "tecnologia": {
+        "statement": "No demostrado: caso sintético para pruebas",
+        "status": "unknown",
+        "evidence_ids": []
+      },
+      "psicologia": {
+        "statement": "No demostrado: caso sintético para pruebas",
+        "status": "unknown",
+        "evidence_ids": []
+      },
+      "flexibilidad": {
+        "statement": "No demostrado: caso sintético para pruebas",
+        "status": "unknown",
+        "evidence_ids": []
+      }
+    },
+    "needs": [
+      {
+        "id": "N1",
+        "description": "Registrar solicitudes con identidad de usuario",
+        "evidence_ids": [
+          "E-DEMO"
+        ],
+        "status": "estimated",
+        "acceptance_criterion": "Caso de uso de registro aceptado"
+      }
+    ],
+    "constraints": [
+      {
+        "id": "C1",
+        "description": "No exponer datos de terceros",
+        "category": "privacy",
+        "critical": true,
+        "status": "estimated",
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      }
+    ],
+    "unknowns": [
+      {
+        "id": "U1",
+        "question": "¿Qué volumen y autorización de datos?",
+        "blocks": [
+          "G-S2"
+        ],
+        "resolution_owner": null
+      }
+    ]
+  }
+}

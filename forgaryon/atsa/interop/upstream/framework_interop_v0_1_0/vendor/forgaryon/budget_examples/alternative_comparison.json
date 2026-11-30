@@ -1,0 +1,308 @@
+{
+  "removed_coverage": [
+    "H08"
+  ],
+  "reason": "Eliminar plataforma transitable de techo, declarada opcional solo en esta demostración; se pierde el uso de esa superficie.",
+  "saving_total_mxn": "26930.62",
+  "base_total": "205529.51",
+  "candidate_total": "178598.89",
+  "budget_analysis": {
+    "status": "WITHIN_BAND",
+    "stage": "preliminary",
+    "budget_basis": "gross",
+    "client_budget": "180000.00",
+    "calculated_price": "178598.89",
+    "difference": "-1401.11",
+    "over_budget": false,
+    "gap": "0.00",
+    "deviation": "-0.007783944444444444444444444444",
+    "band": "0.15",
+    "lower_bound": "153000.00",
+    "upper_bound": "207000.00",
+    "above_band_amount": "0.00",
+    "final_fit": true,
+    "requires_budget_acceptance": false,
+    "precision_status": "separate from budget fit; predictive precision unvalidated",
+    "rule": "Do not lower price, pad cheaper scopes or reduce 40 percent markup to fit.",
+    "direct_cost_drivers": [
+      {
+        "id": "CONT",
+        "description": "Contenedor usado 20 ft",
+        "direct": "44500.00"
+      },
+      {
+        "id": "H02",
+        "description": "Refuerzo en cara cortada",
+        "direct": "16106.22"
+      },
+      {
+        "id": "H06",
+        "description": "Ventana proyectable 2.3 por 1 m",
+        "direct": "12209.28"
+      },
+      {
+        "id": "H07",
+        "description": "Ventana proyectable 1.5 por 1 m",
+        "direct": "10385.70"
+      },
+      {
+        "id": "H04b",
+        "description": "Reconstrucción pared transversal",
+        "direct": "9043.14"
+      }
+    ]
+  },
+  "requires_scope_acceptance": true,
+  "candidate_result": {
+    "runtime": "2.2.0",
+    "project_id": "OMAR-20260716-COFFEE-B",
+    "scope_version": "BUDGET-ALT-1",
+    "input_sha256": "6242e8c6e579af78895974f14153a94fc432867d23caf42c7946892784aa0330",
+    "state": "E3",
+    "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+    "lines": [
+      {
+        "id": "CONT",
+        "description": "Contenedor usado 20 ft",
+        "quantity": "1",
+        "unit": "item",
+        "direct_unrounded": "44500.00",
+        "direct": "44500.00",
+        "resources": [
+          {
+            "id": "R-CONT",
+            "amount_unrounded": "44500.00"
+          }
+        ]
+      },
+      {
+        "id": "H01",
+        "description": "Corte transversal",
+        "quantity": "1",
+        "unit": "item",
+        "direct_unrounded": "2641.47",
+        "direct": "2641.47",
+        "resources": [
+          {
+            "id": "R-H01",
+            "amount_unrounded": "2641.47"
+          }
+        ]
+      },
+      {
+        "id": "H02",
+        "description": "Refuerzo en cara cortada",
+        "quantity": "1",
+        "unit": "item",
+        "direct_unrounded": "16106.22",
+        "direct": "16106.22",
+        "resources": [
+          {
+            "id": "R-H02",
+            "amount_unrounded": "16106.22"
+          }
+        ]
+      },
+      {
+        "id": "H04b",
+        "description": "Reconstrucción pared transversal",
+        "quantity": "1",
+        "unit": "item",
+        "direct_unrounded": "9043.14",
+        "direct": "9043.14",
+        "resources": [
+          {
+            "id": "R-H04b",
+            "amount_unrounded": "9043.14"
+          }
+        ]
+      },
+      {
+        "id": "H06",
+        "description": "Ventana proyectable 2.3 por 1 m",
+        "quantity": "1",
+        "unit": "item",
+        "direct_unrounded": "12209.28",
+        "direct": "12209.28",
+        "resources": [
+          {
+            "id": "R-H06",
+            "amount_unrounded": "12209.28"
+          }
+        ]
+      },
+      {
+        "id": "H07",
+        "description": "Ventana proyectable 1.5 por 1 m",
+        "quantity": "1",
+        "unit": "item",
+        "direct_unrounded": "10385.70",
+        "direct": "10385.70",
+        "resources": [
+          {
+            "id": "R-H07",
+            "amount_unrounded": "10385.70"
+          }
+        ]
+      },
+      {
+        "id": "AC01",
+        "description": "Preparación y primer 55.62 m2",
+        "quantity": "55.62",
+        "unit": "m2",
+        "direct_unrounded": "2360.700000000000000000000000",
+        "direct": "2360.70",
+        "resources": [
+          {
+            "id": "R-AC01",
+            "amount_unrounded": "2360.700000000000000000000000"
+          }
+        ]
+      },
+      {
+        "id": "LOAD",
+        "description": "Maniobra de carga",
+        "quantity": "1",
+        "unit": "item",
+        "direct_unrounded": "1600.00",
+        "direct": "1600.00",
+        "resources": [
+          {
+            "id": "R-LOAD",
+            "amount_unrounded": "1600.00"
+          }
+        ]
+      },
+      {
+        "id": "TRUCK",
+        "description": "Transporte CDMX",
+        "quantity": "1",
+        "unit": "item",
+        "direct_unrounded": "7500.00",
+        "direct": "7500.00",
+        "resources": [
+          {
+            "id": "R-TRUCK",
+            "amount_unrounded": "7500.00"
+          }
+        ]
+      }
+    ],
+    "budget_analysis": {
+      "status": "WITHIN_BAND",
+      "stage": "preliminary",
+      "budget_basis": "gross",
+      "client_budget": "180000.00",
+      "calculated_price": "178598.89",
+      "difference": "-1401.11",
+      "over_budget": false,
+      "gap": "0.00",
+      "deviation": "-0.007783944444444444444444444444",
+      "band": "0.15",
+      "lower_bound": "153000.00",
+      "upper_bound": "207000.00",
+      "above_band_amount": "0.00",
+      "final_fit": true,
+      "requires_budget_acceptance": false,
+      "precision_status": "separate from budget fit; predictive precision unvalidated",
+      "rule": "Do not lower price, pad cheaper scopes or reduce 40 percent markup to fit.",
+      "direct_cost_drivers": [
+        {
+          "id": "CONT",
+          "description": "Contenedor usado 20 ft",
+          "direct": "44500.00"
+        },
+        {
+          "id": "H02",
+          "description": "Refuerzo en cara cortada",
+          "direct": "16106.22"
+        },
+        {
+          "id": "H06",
+          "description": "Ventana proyectable 2.3 por 1 m",
+          "direct": "12209.28"
+        },
+        {
+          "id": "H07",
+          "description": "Ventana proyectable 1.5 por 1 m",
+          "direct": "10385.70"
+        },
+        {
+          "id": "H04b",
+          "description": "Reconstrucción pared transversal",
+          "direct": "9043.14"
+        }
+      ]
+    },
+    "totals": {
+      "commercial_model": "standard_company",
+      "direct": "106346.51",
+      "indirect": "2599.91",
+      "finance": "1028.26",
+      "risk": "0.00",
+      "cost": "109974.68",
+      "production_cost": "109974.68",
+      "sale_net": "153964.56",
+      "vat": "24634.33",
+      "sale_total": "178598.89",
+      "gross_profit": "43989.88",
+      "commission": "0.00",
+      "profit_after_commission": "43989.88",
+      "markup_on_production_cost": "0.4000000181199094401510342430",
+      "margin_on_sale_net": "0.2857142949591373498106173726",
+      "retained_markup_on_cost": "0.4000000181199094401510342430",
+      "rounding": "round direct lines then sale net then tax; HALF_UP",
+      "indirect_base": "52746.51",
+      "profit_basis": "full production cost",
+      "budget_gap": "0.00"
+    },
+    "issues": [],
+    "audit": [
+      {
+        "module": "M00",
+        "status": "PASS",
+        "detail": "Version and identifiers checked"
+      },
+      {
+        "module": "M01",
+        "status": "PASS",
+        "detail": "Intake and evidence registered"
+      },
+      {
+        "module": "M02",
+        "status": "PROVISIONAL",
+        "detail": "Design recorded; runtime does not infer structure from imagery"
+      },
+      {
+        "module": "M03",
+        "status": "PASS",
+        "detail": "Quantity generators and units checked"
+      },
+      {
+        "module": "M04",
+        "status": "PASS",
+        "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+      },
+      {
+        "module": "M05",
+        "status": "PASS",
+        "detail": "Resources, purchasing and recipe totals calculated"
+      },
+      {
+        "module": "M06",
+        "status": "PASS",
+        "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+      },
+      {
+        "module": "M07",
+        "status": "PASS",
+        "detail": "Arithmetic validated; empirical precision remains unvalidated"
+      },
+      {
+        "module": "M08",
+        "status": "PROVISIONAL",
+        "detail": "Calculated data ready for agent draft; no document or external sending performed"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": "SPEKTR-STAGE-0.2.1",
+  "agent_id": "SPEKTR_MORPHO",
+  "case_id": "SPEKTR-DEMO-SOFTWARE",
+  "revision": 1,
+  "domain": "software",
+  "stage_status": "requires_review",
+  "input_refs": [
+    "STRATOS:SPEKTR-DEMO-SOFTWARE:1",
+    "AXON:SPEKTR-DEMO-SOFTWARE:1"
+  ],
+  "model_provenance": {
+    "provider": "human",
+    "model": "synthetic-fixture",
+    "prompt_version": "SPEKTR-AGENT-PROMPTS-0.2.1"
+  },
+  "payload": {
+    "relations": [
+      {
+        "from": "API",
+        "to": "ENDPOINT",
+        "grade": "depends_on",
+        "reason": "La función depende de la interfaz",
+        "evidence_ids": [
+          "E-DEMO"
+        ],
+        "status": "estimated"
+      }
+    ],
+    "alternatives": [
+      {
+        "id": "ALT1",
+        "description": "Servicio HTTP bajo revisión",
+        "component_ids": [
+          "API",
+          "ENDPOINT"
+        ],
+        "requirement_ids": [
+          "R1"
+        ],
+        "tradeoffs": [
+          "Definir mecanismo de autenticación y retención"
+        ],
+        "status": "estimated"
+      }
+    ],
+    "evaluations": [
+      {
+        "alternative_id": "ALT1",
+        "criterion_id": "R1",
+        "status": "pending",
+        "explanation": "No hay prueba de integración",
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      }
+    ],
+    "visualization_brief": {
+      "purpose": "Diagrama de arquitectura conceptual",
+      "source_component_ids": [
+        "API",
+        "ENDPOINT"
+      ],
+      "is_engineering_proof": false
+    },
+    "unresolved_constraints": [
+      {
+        "constraint_id": "C1",
+        "reason": "Falta validación de privacidad",
+        "component_ids": [
+          "API"
+        ]
+      }
+    ]
+  }
+}

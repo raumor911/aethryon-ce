@@ -1,0 +1,145 @@
+{
+  "version": "2.3.0",
+  "modules": [
+    {
+      "id": "M00",
+      "name": "Orquestación",
+      "execution_mode": "agent",
+      "input": "request",
+      "output": "execution_plan",
+      "depends_on": [
+        "manifest",
+        "scope"
+      ],
+      "status": "defined",
+      "contract": "Manual v2; mathematical kernel engine.py; semantic interpretation remains agent task"
+    },
+    {
+      "id": "M01",
+      "name": "Evidencia y alcance",
+      "execution_mode": "agent",
+      "input": "execution_plan",
+      "output": "evidence_ledger",
+      "depends_on": [
+        "M00"
+      ],
+      "status": "defined",
+      "contract": "Manual v2; mathematical kernel engine.py; semantic interpretation remains agent task"
+    },
+    {
+      "id": "M02",
+      "name": "Interpretación y diseño",
+      "execution_mode": "agent",
+      "input": "evidence_ledger",
+      "output": "design",
+      "depends_on": [
+        "M01"
+      ],
+      "status": "defined",
+      "contract": "Manual v2; mathematical kernel engine.py; semantic interpretation remains agent task"
+    },
+    {
+      "id": "M02C",
+      "name": "Cumplimiento normativo y selección de materiales",
+      "execution_mode": "agent_plus_python",
+      "input": "use_case+jurisdiction+processes+hazards+product_evidence",
+      "output": "applicability_matrix+material_eligibility+review_gates",
+      "depends_on": [
+        "M01",
+        "M02"
+      ],
+      "status": "screening_implemented",
+      "contract": "compliance.py checks declared evidence, links material to cost recipe and gates E5; agent reviews applicability, product evidence and local authority"
+    },
+    {
+      "id": "M03",
+      "name": "Cantidades",
+      "execution_mode": "python",
+      "input": "design",
+      "output": "quantity_ledger",
+      "depends_on": [
+        "M02",
+        "M02C"
+      ],
+      "status": "defined",
+      "contract": "Manual v2; mathematical kernel engine.py; semantic interpretation remains agent task"
+    },
+    {
+      "id": "M04",
+      "name": "Insumos y normalización",
+      "execution_mode": "agent_plus_python",
+      "input": "quantity_ledger",
+      "output": "selected_prices",
+      "depends_on": [
+        "M01",
+        "M03",
+        "M02C"
+      ],
+      "status": "defined",
+      "contract": "Manual v2; mathematical kernel engine.py; semantic interpretation remains agent task"
+    },
+    {
+      "id": "M05",
+      "name": "Recetas y costo directo",
+      "execution_mode": "python",
+      "input": "quantity_ledger+selected_prices",
+      "output": "direct_cost",
+      "depends_on": [
+        "M03",
+        "M04"
+      ],
+      "status": "defined",
+      "contract": "Manual v2; mathematical kernel engine.py; semantic interpretation remains agent task"
+    },
+    {
+      "id": "M06",
+      "name": "Comercial y caja",
+      "execution_mode": "python_plus_agent",
+      "input": "direct_cost+policy",
+      "output": "selling_price",
+      "depends_on": [
+        "M05"
+      ],
+      "status": "defined",
+      "contract": "Manual v2; mathematical kernel engine.py; semantic interpretation remains agent task"
+    },
+    {
+      "id": "M07",
+      "name": "Revisión y escenarios",
+      "execution_mode": "python_plus_agent",
+      "input": "selling_price",
+      "output": "validation+budget_analysis+recalculated_scope_alternatives",
+      "depends_on": [
+        "M06"
+      ],
+      "status": "defined",
+      "contract": "Manual v2; mathematical kernel engine.py; semantic interpretation remains agent task"
+    },
+    {
+      "id": "M08",
+      "name": "Entrega",
+      "execution_mode": "agent",
+      "input": "validation",
+      "output": "internal+commercial",
+      "depends_on": [
+        "M07",
+        "M02C"
+      ],
+      "status": "defined",
+      "contract": "Manual v2; mathematical kernel engine.py; semantic interpretation remains agent task"
+    },
+    {
+      "id": "M09",
+      "name": "Aprendizaje",
+      "execution_mode": "agent",
+      "input": "actuals",
+      "output": "calibration_candidate",
+      "depends_on": [
+        "M08"
+      ],
+      "status": "defined",
+      "contract": "Manual v2; mathematical kernel engine.py; semantic interpretation remains agent task"
+    }
+  ],
+  "commercial_policy": "company_policy.json"
+}

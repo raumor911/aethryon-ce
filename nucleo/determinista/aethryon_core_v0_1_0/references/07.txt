@@ -1,0 +1,209 @@
+RAUVIA INTELLIGENCE SYSTEMS
+AETHRYON by RAUVIA
+Playbook Operativo Integrado con VYRA, ORYON, NOX, VAELKOR, SAS y OBSIDIUM
+v2.0 | Manual operativo editable
+Principio RAUVIA: no basta ver senales; hay que medir profundidad, niebla, momentum y transmision antes de decidir.
+1. Proposito del sistema actualizado
+AETHRYON es un sistema de inteligencia estrategica para detectar cambios tempranos en la distribucion de poder economico, geopolitico, tecnologico e industrial, validarlos con evidencia y traducirlos en oportunidades accionables.
+La version v2.0 incorpora ORYON, NOX y SAS para medir profundidad de senal, niebla de guerra y valor anticipatorio estrategico.
+2. Arquitectura AETHRYON v2.0
+Senal origen -> VYRA -> ORYON -> NOX -> VAELKOR -> Momentum Confiable -> Mapa de Transmision -> SAS -> Oportunidad -> Visualizacion -> OBSIDIUM
+3. Unidad de analisis: movimiento de capacidad
+AETHRYON no analiza tendencias como destino final; analiza movimientos de capacidad. Una senal debe interpretarse como acumulacion, perdida, bloqueo, compra, financiamiento o control de una capacidad estrategica.
+Capital, deuda, reservas o liquidez.
+Recursos criticos, energia, agua, chips o materiales.
+Infraestructura fisica o digital.
+Contratos, licitaciones, CAPEX o compras publicas.
+Regulacion, sanciones, aranceles o permisos.
+Talento, patentes, alianzas o adquisiciones.
+4. VYRA - Validacion de evidencia
+VYRA evita alucinaciones al exigir fuente, fecha, tipo de fuente, separacion dato-inferencia-hipotesis, Signal Quality Score, explicaciones alternativas y senales de refutacion.
+5. ORYON - Profundidad de Senal
+6. NOX - Niebla de Guerra
+NOX cuantifica la opacidad. Sirve para no sobrecalificar senales opacas, pero tambien para no descartarlas cuando tienen alto valor estrategico.
+NOX = (Disponibilidad + Frecuencia + Auditabilidad + Transparencia contractual + Riesgo narrativo) / 10
+7. VAELKOR - Poder Actual y Momentum
+M = D x (I + P + C + R)
+Momentum Confiable = Momentum Real x (1 - NOX x 0.5)
+8. SAS - Puntaje de Anticipacion Estrategica
+SAS = (SQS / 10) x AVI x (1 + |Momentum Confiable| / 2) x T
+9. Mapa de Transmision
+El Mapa de Transmision conecta la redistribucion de poder con impacto industrial:
+Canal -> Variable industrial -> Dolor operativo -> Horizonte -> Respuesta -> Oportunidad
+10. OBSIDIUM Brief actualizado
+Validacion VYRA: fuentes, SQS, confianza, limites.
+Profundidad ORYON y AVI.
+NOX y Momentum Confiable.
+VAELKOR Matrix: poder actual, momentum, actor ganador y vulnerable.
+Mapa de Transmision y SAS.
+Oportunidades, explicaciones alternativas, senales de refutacion y decision recomendada.
+11. Plantilla integrada
+12. Regla final AETHRYON v2.0
+Si no hay fuente, no hay senal. Si no hay profundidad, no hay lectura de anticipacion. Si no hay transmision, no hay oportunidad. Si no hay validacion, no hay decision.
+Capa
+Funcion
+Pregunta central
+VYRA
+Validacion y razonamiento analitico
+La senal esta sustentada?
+ORYON
+Profundidad de senal
+En que fase de materializacion esta?
+NOX
+Niebla de guerra
+Que tan opaco es el sector o senal?
+VAELKOR
+Poder actual y momentum
+Quien gana o pierde poder?
+Momentum Confiable
+Ajuste por opacidad
+Cuanto momentum podemos sostener?
+Mapa de Transmision
+Impacto industrial
+Por que canal baja al mundo operativo?
+SAS
+Valor anticipatorio
+Que tan prioritaria es la senal?
+Matriz de Oportunidad
+Accion estrategica
+Que se puede construir, vender o cubrir?
+Complemento Visual
+Lectura ejecutiva
+Como se ve la redistribucion de poder?
+OBSIDIUM Brief
+Salida ejecutiva
+Que decision se recomienda?
+Criterio SQS
+Puntos
+Fuente primaria o altamente confiable
+0-2
+Dato cuantitativo claro
+0-2
+Fecha reciente o vigencia clara
+0-1
+Evidencia contractual/regulatoria/institucional
+0-2
+Convergencia con otras senales
+0-2
+Canal de transmision claro
+0-1
+Nivel
+Nombre
+Que observas
+Que significa
+Anticipacion
+AVI
+1
+Narrativa
+Foros, discursos, reportes de tendencias
+El tema entra en la agenda
+2-5 anos
+2
+2
+Exploracion
+Patentes, investigacion, pilotos y fondos publicos
+Se busca como resolverlo
+18-48 meses
+4
+3
+Construccion de capacidad
+Vacantes, alianzas, adquisiciones y nuevos departamentos
+Las organizaciones se preparan
+6-24 meses
+5
+4
+Asignacion de presupuesto
+Licitaciones, fondos, contratos y CAPEX
+El dinero ya fue autorizado
+3-18 meses
+5
+5
+Ejecucion fisica
+Importaciones, permisos, construccion y compra de equipos
+La demanda ya se materializa
+0-12 meses
+3
+NOX
+Lectura
+Descripcion
+0.00-0.20
+Transparencia alta
+Datos publicos, frecuentes y auditables
+0.21-0.40
+Opacidad baja
+Datos suficientes con algo de rezago
+0.41-0.60
+Opacidad media
+Informacion parcial, fragmentada o con retraso
+0.61-0.80
+Opacidad alta
+Poca visibilidad y datos incompletos
+0.81-1.00
+Niebla critica
+Informacion limitada, manipulable o confidencial
+Fuerza VAELKOR
+Pregunta central
+Financiero
+Quien controla liquidez, deuda, reservas o financiamiento?
+Recursos
+Quien controla insumos que otros necesitaran?
+Energia
+Quien tiene energia suficiente, barata y estable?
+Tecnologia
+Quien controla capacidades dificiles de replicar?
+Logistica
+Quien controla rutas, nodos, suelo o capacidad fisica?
+Regulacion
+Quien puede imponer o bloquear reglas?
+Demanda
+Quien ya aseguro compradores, contratos o demanda futura?
+SAS
+Lectura
+Accion
+0-3
+Senal debil
+Observar
+3.1-6
+Senal a monitorear
+Monitorear / buscar confirmacion
+6.1-9
+Senal relevante
+Investigar / preparar hipotesis
+9.1-13
+Senal prioritaria
+Priorizar / prototipar / preparar oferta
+13+
+Senal critica
+Accion estrategica inmediata o cobertura de riesgo
+Canal
+Variable afectada
+Ejemplo
+Precio
+Costo, margen, precio final
+Acero, cobre, petroleo, dolar
+Disponibilidad
+Inventario, lead time, capacidad
+Chips, energia, refacciones
+Financiamiento
+CAPEX, credito, liquidez
+Tasas, deuda, credito
+Regulacion
+Cumplimiento, permisos, certificaciones
+Aranceles, normas, sanciones
+Infraestructura
+Ubicacion, energia, conectividad
+Red electrica, puertos, data centers
+Confianza
+Evidencia, trazabilidad, garantias
+Auditorias, certificaciones, licitaciones
+Senal
+Fuente
+SQS
+Nivel ORYON
+AVI
+NOX
+Momentum Real
+Momentum Confiable
+T
+SAS
+Accion

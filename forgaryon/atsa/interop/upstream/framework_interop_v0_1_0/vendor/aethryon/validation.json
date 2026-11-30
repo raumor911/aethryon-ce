@@ -1,0 +1,16 @@
+{
+  "errors": 0,
+  "expected_output_sha256": "379b81c99bab0e4e3e2fcd689bd6aa32d035fa50fa6e5ef1db803a8a149cb419",
+  "failures": 0,
+  "implementation": "CPython",
+  "passed": true,
+  "python": "3.9.6",
+  "repeats_same_input": 5,
+  "result_sha256": "a71d68886a785f37ef7c27a194f85ce9a48fb9c821a9550f891eb9caedabdb99",
+  "separate_process_hash_seeds": [
+    "1",
+    "99"
+  ],
+  "sources": 23,
+  "tests_run": 53
+}

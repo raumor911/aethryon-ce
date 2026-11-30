@@ -1,0 +1,187 @@
+[
+  {
+    "id": "1jVealEDFpk2zjG4TlPeLIxoqoof-W-nla3xabvUFSFA",
+    "title": "00_LEER PRIMERO — Índice de carga y manifiesto DRAFT v2",
+    "url": "https://docs.google.com/document/d/1jVealEDFpk2zjG4TlPeLIxoqoof-W-nla3xabvUFSFA/edit",
+    "modified_time": "2026-10-18T20:37:17.932Z",
+    "snapshot": "references/00.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1lSgAhrl20PcN3UKYt1CUqCQLTS2vIhXTOvmNW-PEB6s",
+    "title": "01_AETHRYON — Constitución y arquitectura integrada v2.0.0",
+    "url": "https://docs.google.com/document/d/1lSgAhrl20PcN3UKYt1CUqCQLTS2vIhXTOvmNW-PEB6s/edit",
+    "modified_time": "2026-10-18T20:33:49.389Z",
+    "snapshot": "references/01.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1ciiHCNwVGItieRqbujdjVRusbfGHN3BiNkaPVlOOY1w",
+    "title": "02_AETHRYON — Reglas operativas, métricas y compuertas v2.0.0",
+    "url": "https://docs.google.com/document/d/1ciiHCNwVGItieRqbujdjVRusbfGHN3BiNkaPVlOOY1w/edit",
+    "modified_time": "2026-10-18T20:35:44.476Z",
+    "snapshot": "references/02.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "12qxbPtMH8wGo3tW0QFMOw84dyBvM_0p3sicoFXCh9_8",
+    "title": "03_AETHRYON — Modelo ejecutor y protocolo de reproducibilidad v2.0.0",
+    "url": "https://docs.google.com/document/d/12qxbPtMH8wGo3tW0QFMOw84dyBvM_0p3sicoFXCh9_8/edit",
+    "modified_time": "2026-10-18T20:35:51.284Z",
+    "snapshot": "references/03.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "11rfgisvv_NAoRhqYGIlXxwrqEpHQmI2DvwETxI57fKQ",
+    "title": "04_AETHRYON — Registro de evidencia, resultados y aprendizaje v2.0.0",
+    "url": "https://docs.google.com/document/d/11rfgisvv_NAoRhqYGIlXxwrqEpHQmI2DvwETxI57fKQ/edit",
+    "modified_time": "2026-10-18T20:36:04.391Z",
+    "snapshot": "references/04.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1ixIPr5aZZCXLtwThAv9NOycYyeJH7FRml24JDoA1p8w",
+    "title": "05_AETHRYON — Runtime integrado y contrato de ejecución v2.0.0",
+    "url": "https://docs.google.com/document/d/1ixIPr5aZZCXLtwThAv9NOycYyeJH7FRml24JDoA1p8w/edit",
+    "modified_time": "2026-10-18T20:36:12.209Z",
+    "snapshot": "references/05.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1DjLmw_Ak4oY3RfDXSzbSEcRSTN53rC3tPHzDEAj1a_A",
+    "title": "06_AETHRYON — Decisiones de integración, migración y aceptación v2.0.0",
+    "url": "https://docs.google.com/document/d/1DjLmw_Ak4oY3RfDXSzbSEcRSTN53rC3tPHzDEAj1a_A/edit",
+    "modified_time": "2026-10-18T20:36:20.615Z",
+    "snapshot": "references/06.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1fXXMVehCLGLsCwNnIzUGLPHl2jCEhYiA",
+    "title": "AETHRYON_by_RAUVIA_Playbook_Operativo_v2_ORYON.docx",
+    "url": "https://docs.google.com/document/d/1fXXMVehCLGLsCwNnIzUGLPHl2jCEhYiA/edit",
+    "modified_time": "2026-10-18T20:35:04.251Z",
+    "snapshot": "references/07.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1BfW6qW8-lcf9e92lV9x4z8c9jcmzRU-I",
+    "title": "ORYON_by_RAUVIA_Playbook_Profundidad_NOX_SAS.docx",
+    "url": "https://docs.google.com/document/d/1BfW6qW8-lcf9e92lV9x4z8c9jcmzRU-I/edit",
+    "modified_time": "2026-10-18T20:32:33.510Z",
+    "snapshot": "references/08.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1nBj9h4PolkNMcLePcv5OQx4NGRRWqG91",
+    "title": "VAELKOR_by_RAUVIA_Playbook_Operativo_v2_integrado_ORYON.docx",
+    "url": "https://docs.google.com/document/d/1nBj9h4PolkNMcLePcv5OQx4NGRRWqG91/edit",
+    "modified_time": "2026-10-18T20:32:27.270Z",
+    "snapshot": "references/09.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "10vmdvUsOaED_b8QAMUrXLirCHvzFzlqS",
+    "title": "ELYTHERION_Playbook_Matematico_v1.0.docx",
+    "url": "https://docs.google.com/document/d/10vmdvUsOaED_b8QAMUrXLirCHvzFzlqS/edit",
+    "modified_time": "2026-10-18T20:34:19.115Z",
+    "snapshot": "references/10.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1qnNnZ4Cbgh-Xki0NbD9bU27tycSZw2qc",
+    "title": "TESSARYON_Framework_AETHRYON_V1.docx",
+    "url": "https://docs.google.com/document/d/1qnNnZ4Cbgh-Xki0NbD9bU27tycSZw2qc/edit",
+    "modified_time": "2026-10-18T20:32:30.983Z",
+    "snapshot": "references/11.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1Yu3HhMeRr8zM7ecvqY4d7AOCEbdSj86n",
+    "title": "NEXARYON_Framework_AETHRYON_TESSARYON_V1.docx",
+    "url": "https://docs.google.com/document/d/1Yu3HhMeRr8zM7ecvqY4d7AOCEbdSj86n/edit",
+    "modified_time": "2026-10-18T20:34:10.580Z",
+    "snapshot": "references/12.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1EB_7bnlLc84fhreMIIFgRj4Ver0WHiqV",
+    "title": "KERYTHION_by_RAUVIA_Playbook_Tecnico_General_v1.1.docx",
+    "url": "https://docs.google.com/document/d/1EB_7bnlLc84fhreMIIFgRj4Ver0WHiqV/edit",
+    "modified_time": "2026-10-18T20:26:29.103Z",
+    "snapshot": "references/13.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1lp3GlC6o7zbb2cVyYJDFpO15HdKVRL1Lnl2JLckR9TQ",
+    "title": "AETHRYON DRAFT v2 — KERYTHION K8 Tactical Rotation — Anexo matemático experimental v0.1.0",
+    "url": "https://docs.google.com/document/d/1lp3GlC6o7zbb2cVyYJDFpO15HdKVRL1Lnl2JLckR9TQ/edit",
+    "modified_time": "2026-10-22T19:03:40.091Z",
+    "snapshot": "references/14.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1LE2Suq9UailDaF3UGLFh8m3rv1QIv0cxNGjSMPdXfso",
+    "title": "Elytherion transicion de fase de capacidades",
+    "url": "https://docs.google.com/document/d/1LE2Suq9UailDaF3UGLFh8m3rv1QIv0cxNGjSMPdXfso/edit",
+    "modified_time": "2026-10-18T20:34:14.552Z",
+    "snapshot": "references/15.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1tmR6CWcVojPELP32xdVtGsjP_-jqEPTd",
+    "title": "ELYTHERION_by_RAUVIA_Playbook_Founder_v1.0.0.docx",
+    "url": "https://docs.google.com/document/d/1tmR6CWcVojPELP32xdVtGsjP_-jqEPTd/edit",
+    "modified_time": "2026-10-18T20:34:22.289Z",
+    "snapshot": "references/16.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1YX98IjxuxYu68duAfvFdMntcsJLIaNv_8kxzcx04fiY",
+    "title": "ISC — Índice de Sincronía Comunicacional",
+    "url": "https://docs.google.com/document/d/1YX98IjxuxYu68duAfvFdMntcsJLIaNv_8kxzcx04fiY/edit",
+    "modified_time": "2026-10-18T20:32:39.557Z",
+    "snapshot": "references/17.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1QqFmKYBCEVAvUFWdtDicaBRh-l2TsNWcnO68r3eWoQU",
+    "title": "FIC — Factor de Interés Cognitivo",
+    "url": "https://docs.google.com/document/d/1QqFmKYBCEVAvUFWdtDicaBRh-l2TsNWcnO68r3eWoQU/edit",
+    "modified_time": "2026-10-18T20:32:43.325Z",
+    "snapshot": "references/18.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1UcqMdOr8-SMOTmSiEm9pB7-tgc-_nDNPCwWK9Uygeh8",
+    "title": "NEXARYON-CI™  Content Intelligence Framework",
+    "url": "https://docs.google.com/document/d/1UcqMdOr8-SMOTmSiEm9pB7-tgc-_nDNPCwWK9Uygeh8/edit",
+    "modified_time": "2026-10-18T20:34:04.274Z",
+    "snapshot": "references/19.txt",
+    "capture_scope": "partial readable text; tables and IAS formula not available in text extraction"
+  },
+  {
+    "id": "1Pqhqy9MdZBpEi-2bXONDyijySojGXVrP7SjyU6h02zE",
+    "title": "ANANKE",
+    "url": "https://docs.google.com/document/d/1Pqhqy9MdZBpEi-2bXONDyijySojGXVrP7SjyU6h02zE/edit",
+    "modified_time": "2026-10-18T20:32:46.542Z",
+    "snapshot": "references/20.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1RlEOmcmjD0NZWgrGTE3mBTMM1tN7ved5PHoBqT4lWjo",
+    "title": "HEPHAESTUS",
+    "url": "https://docs.google.com/document/d/1RlEOmcmjD0NZWgrGTE3mBTMM1tN7ved5PHoBqT4lWjo/edit",
+    "modified_time": "2026-10-18T20:32:50.901Z",
+    "snapshot": "references/21.txt",
+    "capture_scope": "connector-readable text snapshot; not original binary"
+  },
+  {
+    "id": "1UcqMdOr8-SMOTmSiEm9pB7-tgc-_nDNPCwWK9Uygeh8",
+    "title": "NEXARYON-CI™  Content Intelligence Framework — native text extraction",
+    "url": "https://docs.google.com/document/d/1UcqMdOr8-SMOTmSiEm9pB7-tgc-_nDNPCwWK9Uygeh8/edit",
+    "modified_time": "2026-10-18T20:34:04.274Z",
+    "snapshot": "references/22_native_ci.txt",
+    "revision_id": "AHj4eMSWwk7fJY8npnZukbTvamom1eNIb6QEmUiESkWNoUNXzPM48Kj5dttyXB5pDnc9ZvPYf0dTq8CLeu9LbZoKsFp0A_Y45qBRLltgZgM",
+    "capture_scope": "partial; inline tables/equations not present in native text"
+  }
+]

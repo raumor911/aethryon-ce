@@ -1,0 +1,63 @@
+{
+  "schema_version": "SPEKTR-STAGE-0.2.1",
+  "agent_id": "SPEKTR_MORPHO",
+  "case_id": "SPEKTR-DEMO-ARCHITECTURE_MODULAR",
+  "revision": 1,
+  "domain": "architecture_modular",
+  "stage_status": "requires_review",
+  "input_refs": [
+    "STRATOS:SPEKTR-DEMO-ARCHITECTURE_MODULAR:1",
+    "AXON:SPEKTR-DEMO-ARCHITECTURE_MODULAR:1"
+  ],
+  "model_provenance": {
+    "provider": "human",
+    "model": "synthetic-fixture",
+    "prompt_version": "SPEKTR-AGENT-PROMPTS-0.2.1"
+  },
+  "payload": {
+    "relations": [],
+    "alternatives": [
+      {
+        "id": "ALT1",
+        "description": "Hipótesis conceptual: zona de atención, sin optimización ni certificación",
+        "component_ids": [
+          "LOC"
+        ],
+        "requirement_ids": [
+          "R1"
+        ],
+        "tradeoffs": [
+          "Verificar accesos, instalaciones, capacidad y colisiones"
+        ],
+        "status": "estimated"
+      }
+    ],
+    "evaluations": [
+      {
+        "alternative_id": "ALT1",
+        "criterion_id": "R1",
+        "status": "pending",
+        "explanation": "No existe programa validado ni verificación física",
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      }
+    ],
+    "visualization_brief": {
+      "purpose": "Diagrama conceptual ilustrativo; no plano aprobado",
+      "source_component_ids": [
+        "LOC"
+      ],
+      "is_engineering_proof": false
+    },
+    "unresolved_constraints": [
+      {
+        "constraint_id": "C-DEMO",
+        "reason": "Datos y cantidades no verificados",
+        "component_ids": [
+          "LOC"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "schema_version": "FORGARYON-HISTORICAL-1.0.0",
+  "domain": "modular",
+  "scope_id": "OMAR-10FT-DOUBLE-WINDOW-ROOFTOP",
+  "currency": "MXN",
+  "evidence_cutoff": "2026-10-29T06:40:00Z",
+  "calibration_context": {
+    "schema_version": "1.0.0",
+    "domain": "modular",
+    "mode": "historical_reproduction",
+    "scope_id": "OMAR-10FT-DOUBLE-WINDOW-ROOFTOP",
+    "profile_sha256": "29e00d61f810e4cdd9817f97bf07586aeea346cfaa506487012897ae8728d335",
+    "profile": {
+      "schema_version": "1.0.0",
+      "profile_id": "CAL-OMAR-10FT-DOUBLE-WINDOW-ROOFTOP",
+      "version": "1.1.0",
+      "supersedes": "FORGARYON-OS-2.1-COMMERCIAL-REPLAY",
+      "domain": "modular",
+      "validation_level": "quote_replay",
+      "created_at": "2026-10-29T06:30:00Z",
+      "valid_from": "2026-10-29T06:30:00Z",
+      "valid_until": "2027-10-29T06:30:00Z",
+      "scope": {
+        "scope_id": "OMAR-10FT-DOUBLE-WINDOW-ROOFTOP",
+        "region": "MX-CDMX",
+        "currency": "MXN",
+        "module_system": "OMAR-10FT-DOUBLE-WINDOW-ROOFTOP",
+        "resource_rules": [
+          {
+            "kind": "consumable",
+            "modality": "physical",
+            "subtype": "physical_consumable",
+            "unit": "MXN"
+          }
+        ]
+      },
+      "history": [
+        {
+          "id": "OMAR-QUOTE-20260716-P1",
+          "source_reference": "https://drive.google.com/file/d/1rv3atkXjHOgBBcGv9alGZjNTX-zi8LLg/view",
+          "content_sha256": "57693b3adf98c6a452eda586ecbaafb277320009d2ec6ebd081c5036b6bcc2c0",
+          "hash_basis": "original_bytes",
+          "locator": "Page 1, DESGLOSE DE COSTOS, Spanish line breakdown",
+          "event_at": "2026-07-16T00:00:00Z",
+          "available_at": "2026-07-17T18:47:49Z",
+          "record_kind": "historical_quote",
+          "independent_project_id": "OMAR-COFFEE-B-20260716"
+        }
+      ],
+      "fit": {
+        "method": "H01 indirect/direct exact ratio; other rows are within-project checks",
+        "training_project_ids": [
+          "OMAR-COFFEE-B-20260716"
+        ],
+        "validation_project_ids": [],
+        "independent_project_count": 1
+      },
+      "parameters": [
+        {
+          "id": "I",
+          "operation": "commercial_rate",
+          "input_unit": "1",
+          "output_unit": "1",
+          "historical_reference_ids": [
+            "OMAR-QUOTE-20260716-P1"
+          ],
+          "rationale": "H01 printed indirect/direct ratio",
+          "numerator": "130.20",
+          "denominator": "2641.47"
+        },
+        {
+          "id": "F",
+          "operation": "commercial_rate",
+          "input_unit": "1",
+          "output_unit": "1",
+          "historical_reference_ids": [
+            "OMAR-QUOTE-20260716-P1"
+          ],
+          "rationale": "Historical quote printed rate; not a current tax or commercial policy assertion",
+          "numerator": "1.5",
+          "denominator": "100"
+        },
+        {
+          "id": "U",
+          "operation": "commercial_rate",
+          "input_unit": "1",
+          "output_unit": "1",
+          "historical_reference_ids": [
+            "OMAR-QUOTE-20260716-P1"
+          ],
+          "rationale": "Historical quote printed rate; not a current tax or commercial policy assertion",
+          "numerator": "20",
+          "denominator": "100"
+        },
+        {
+          "id": "C",
+          "operation": "commercial_rate",
+          "input_unit": "1",
+          "output_unit": "1",
+          "historical_reference_ids": [
+            "OMAR-QUOTE-20260716-P1"
+          ],
+          "rationale": "Historical quote printed rate; not a current tax or commercial policy assertion",
+          "numerator": "4",
+          "denominator": "100"
+        },
+        {
+          "id": "T",
+          "operation": "commercial_rate",
+          "input_unit": "1",
+          "output_unit": "1",
+          "historical_reference_ids": [
+            "OMAR-QUOTE-20260716-P1"
+          ],
+          "rationale": "Historical quote printed rate; not a current tax or commercial policy assertion",
+          "numerator": "16",
+          "denominator": "100"
+        }
+      ],
+      "commercial_line_rules": [
+        {
+          "line_id": "CONT",
+          "indirect_eligible": false,
+          "finance_eligible": false,
+          "profit_eligible": false,
+          "profit_rate_parameter_id": "U"
+        },
+        {
+          "line_id": "H01",
+          "indirect_eligible": true,
+          "finance_eligible": true,
+          "profit_eligible": true,
+          "profit_rate_parameter_id": "U"
+        },
+        {
+          "line_id": "H02",
+          "indirect_eligible": true,
+          "finance_eligible": true,
+          "profit_eligible": true,
+          "profit_rate_parameter_id": "U"
+        },
+        {
+          "line_id": "H04b",
+          "indirect_eligible": true,
+          "finance_eligible": true,
+          "profit_eligible": true,
+          "profit_rate_parameter_id": "U"
+        },
+        {
+          "line_id": "H06",
+          "indirect_eligible": true,
+          "finance_eligible": true,
+          "profit_eligible": true,
+          "profit_rate_parameter_id": "U"
+        },
+        {
+          "line_id": "H07",
+          "indirect_eligible": true,
+          "finance_eligible": true,
+          "profit_eligible": true,
+          "profit_rate_parameter_id": "U"
+        },
+        {
+          "line_id": "H08",
+          "indirect_eligible": true,
+          "finance_eligible": true,
+          "profit_eligible": true,
+          "profit_rate_parameter_id": "U"
+        },
+        {
+          "line_id": "AC01",
+          "indirect_eligible": true,
+          "finance_eligible": true,
+          "profit_eligible": true,
+          "profit_rate_parameter_id": "U"
+        },
+        {
+          "line_id": "LOAD",
+          "indirect_eligible": false,
+          "finance_eligible": false,
+          "profit_eligible": false,
+          "profit_rate_parameter_id": "U"
+        },
+        {
+          "line_id": "TRUCK",
+          "indirect_eligible": false,
+          "finance_eligible": false,
+          "profit_eligible": false,
+          "profit_rate_parameter_id": "U"
+        }
+      ],
+      "limitations": [
+        "No independent predictive validation; no universal 5% guarantee.",
+        "Commercial replay only; direct costs are copied from the same quote, without resource recipes or actual costs.",
+        "n=1 project; Spanish and English pages are not independent projects.",
+        "Date-only quote date normalized to 00:00Z, not an observed signing time.",
+        "Container, loading and transport exclusions apply only to this historical scope.",
+        "Current CE policy of 40% markup on full production cost is preserved outside replay; no historical 20% transfer.",
+        "The historical validity window permits replay, not reuse of July prices as current prices."
+      ]
+    },
+    "bindings": [
+      {
+        "parameter_id": "I",
+        "target_kind": "commercial_field",
+        "target_id": "indirect_rate",
+        "resource_ids": []
+      },
+      {
+        "parameter_id": "F",
+        "target_kind": "commercial_field",
+        "target_id": "finance_rate",
+        "resource_ids": []
+      },
+      {
+        "parameter_id": "U",
+        "target_kind": "commercial_field",
+        "target_id": "profit_rate",
+        "resource_ids": []
+      },
+      {
+        "parameter_id": "C",
+        "target_kind": "commercial_field",
+        "target_id": "commission_rate",
+        "resource_ids": []
+      },
+      {
+        "parameter_id": "T",
+        "target_kind": "commercial_field",
+        "target_id": "vat",
+        "resource_ids": []
+      }
+    ]
+  },
+  "direct_lines": [
+    {
+      "id": "CONT",
+      "direct": "44500.00",
+      "reference_sale_net": "44500.00"
+    },
+    {
+      "id": "H01",
+      "direct": "2641.47",
+      "reference_sale_net": "3339.59"
+    },
+    {
+      "id": "H02",
+      "direct": "16106.22",
+      "reference_sale_net": "20362.94"
+    },
+    {
+      "id": "H04b",
+      "direct": "9043.14",
+      "reference_sale_net": "11433.16"
+    },
+    {
+      "id": "H06",
+      "direct": "12209.28",
+      "reference_sale_net": "15436.08"
+    },
+    {
+      "id": "H07",
+      "direct": "10385.70",
+      "reference_sale_net": "13130.55"
+    },
+    {
+      "id": "H08",
+      "direct": "15803.91",
+      "reference_sale_net": "19980.73"
+    },
+    {
+      "id": "AC01",
+      "direct": "2360.70",
+      "reference_sale_net": "2984.61"
+    },
+    {
+      "id": "LOAD",
+      "direct": "1600.00",
+      "reference_sale_net": "1600.00"
+    },
+    {
+      "id": "TRUCK",
+      "direct": "7500.00",
+      "reference_sale_net": "7500.00"
+    }
+  ]
+}

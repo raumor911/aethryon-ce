@@ -1,0 +1,207 @@
+{
+  "schema_version": "2.0.0",
+  "project_id": "DEMO-HER-002",
+  "scope_version": "1",
+  "date": "2026-10-28",
+  "currency": "MXN",
+  "budget": null,
+  "design": {
+    "basis": "Reproducción aritmética del APU histórico; no es proyecto de ingeniería",
+    "status": "provisional",
+    "required_coverage": [
+      "REF-6M"
+    ],
+    "issues": [
+      {
+        "id": "H1",
+        "status": "pending",
+        "detail": "Confirmar costo horario y rendimiento antes de usar."
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "F4",
+      "source": "COT-020-07042025_-_OFICINA_CATALOGO.xlsx",
+      "locator": "Precios unitarios HER-REF-002",
+      "status": "historical",
+      "note": "Cost hourly and productivity require review; arithmetic example, not a current quote."
+    },
+    {
+      "id": "D1",
+      "source": "Demonstration input",
+      "locator": "Assumed length 6 m",
+      "status": "assumed"
+    }
+  ],
+  "prices": [
+    {
+      "id": "PTR",
+      "amount": "644.37069",
+      "purchase_unit": "piece",
+      "content": "1",
+      "content_unit": "piece",
+      "source": "F4",
+      "date": "2026-10-28",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0.16",
+      "spec_expected": "PTR 3x2 cal14 6m",
+      "spec_observed": "PTR 3x2 cal14 6m",
+      "match": "exact",
+      "stock": "unverified",
+      "freight_status": "assumed_zero_for_example",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "F4",
+      "date_basis": "reference extraction date, not price validity; source internal year 2023, exact price day unknown"
+    },
+    {
+      "id": "SOLD",
+      "amount": "127.6",
+      "purchase_unit": "kg",
+      "content": "1",
+      "content_unit": "kg",
+      "source": "F4",
+      "date": "2026-10-28",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0.16",
+      "spec_expected": "Electrodo histórico",
+      "spec_observed": "Electrodo histórico",
+      "match": "exact",
+      "stock": "unverified",
+      "freight_status": "assumed_zero_for_example",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "F4",
+      "date_basis": "reference extraction date, not price validity; source internal year 2023, exact price day unknown"
+    },
+    {
+      "id": "MO",
+      "amount": "1759.16",
+      "purchase_unit": "jornal",
+      "content": "1",
+      "content_unit": "jornal",
+      "source": "F4",
+      "date": "2026-10-28",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0.16",
+      "spec_expected": "Cuadrilla histórica",
+      "spec_observed": "Cuadrilla histórica",
+      "match": "exact",
+      "stock": "unverified",
+      "freight_status": "assumed_zero_for_example",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "F4",
+      "date_basis": "reference extraction date, not price validity; source internal year 2023, exact price day unknown"
+    },
+    {
+      "id": "EQ",
+      "amount": "1500",
+      "purchase_unit": "period",
+      "content": "1",
+      "content_unit": "period",
+      "source": "F4",
+      "date": "2026-10-28",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0.16",
+      "spec_expected": "Equipo histórico unidad por aclarar",
+      "spec_observed": "Equipo histórico unidad por aclarar",
+      "match": "exact",
+      "stock": "unverified",
+      "freight_status": "assumed_zero_for_example",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "F4",
+      "date_basis": "reference extraction date, not price validity; source internal year 2023, exact price day unknown"
+    }
+  ],
+  "lines": [
+    {
+      "id": "L1",
+      "description": "Refuerzo histórico de 6 metros para demostración",
+      "scope": "included",
+      "unit": "m",
+      "generator": {
+        "kind": "manual",
+        "value": "6",
+        "unit": "m"
+      },
+      "evidence_id": "D1",
+      "cost_basis": "direct",
+      "coverage": [
+        "REF-6M"
+      ],
+      "resources": [
+        {
+          "id": "R1",
+          "category": "material",
+          "price_id": "PTR",
+          "unit": "piece",
+          "mode": "consumption",
+          "consumption": "0.175",
+          "waste": "0"
+        },
+        {
+          "id": "R2",
+          "category": "material",
+          "price_id": "SOLD",
+          "unit": "kg",
+          "mode": "consumption",
+          "consumption": "0.10344828",
+          "waste": "0"
+        },
+        {
+          "id": "R3",
+          "category": "labor",
+          "price_id": "MO",
+          "unit": "jornal",
+          "mode": "productivity",
+          "output_per_period": "50"
+        },
+        {
+          "id": "R4",
+          "category": "equipment",
+          "price_id": "EQ",
+          "unit": "period",
+          "mode": "consumption",
+          "consumption": "0.08333333333333333",
+          "waste": "0"
+        }
+      ],
+      "allowances": [
+        {
+          "id": "TOOL",
+          "base": "labor",
+          "rate": "0.03"
+        },
+        {
+          "id": "EPP",
+          "base": "labor",
+          "rate": "0.03"
+        },
+        {
+          "id": "SCAFF",
+          "base": "labor",
+          "rate": "0.05"
+        }
+      ]
+    }
+  ],
+  "commercial": {
+    "indirect_rate": "0.05",
+    "indirect_fixed": "0",
+    "finance_fixed": "0",
+    "risk_fixed": "0",
+    "profit_mode": "markup",
+    "profit_rate": "0.35",
+    "commission_rate": "0",
+    "vat": "0.16"
+  },
+  "responsible_approval": false,
+  "price_review_approved": false
+}

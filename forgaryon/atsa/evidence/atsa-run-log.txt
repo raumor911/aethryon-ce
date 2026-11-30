@@ -1,0 +1,31 @@
+{
+  "case": "ATSA-OFFICE-ARCHIVE-40FT-20261016",
+  "reference_total": "266986.11",
+  "replay_total": "266986.10",
+  "difference_mxn": "-0.01",
+  "before_transfer_total": "270727.21",
+  "before_transfer_difference": "3741.10",
+  "printed_detail_net_sum": "230160.46",
+  "printed_summary_net": "230160.44",
+  "printed_summary_direct": "202826.51",
+  "detail_direct": "202826.51",
+  "max_line_residual": "0.01",
+  "interop_state": "REVIEW",
+  "company40_scenario_total": "342084.32",
+  "release_eligible": false,
+  "checks": {
+    "nox_does_not_change_price": "passed",
+    "cutoff_mismatch": "rejected",
+    "unknown_chronology": "WAITING_DATA",
+    "failed_scope_gate": "BLOCKED",
+    "historical_profit_leak": "rejected",
+    "wrong_calibration_domain": "rejected",
+    "profile_tampering": "rejected"
+  },
+  "independent_projects_available": 2,
+  "held_out_validation_projects": 0,
+  "technical_productivity_validated": false,
+  "sas_scores": "test assumptions, not empirically calibrated",
+  "risk_reserve": "0; no evidence-based amount supplied",
+  "profile_sha256": "dad15baafd9a2736e987c4f05bd0424fe001ddf18c57ded3202c0f7515dbeb53"
+}

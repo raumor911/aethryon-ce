@@ -1,0 +1,90 @@
+{
+  "universal-deployment": {
+    "tests": 37,
+    "status": "PASS"
+  },
+  "financial-regression": {
+    "tests": 41,
+    "status": "PASS"
+  },
+  "python": "3.9.6",
+  "total_tests": 78,
+  "preserved_financial_files": {
+    "core_engine.py": "7f369ed4c38190603c423990bb7b8b013549b160069c8e2ce32e5ee8c9396d94",
+    "execution-plan.schema.json": "5e3e1075338badf47a2da588965988b9c55f0cdbc9b08b7cb7a06eec3ac2d368"
+  },
+  "schema_conformance": {
+    "reference": "jsonschema 4.25.1",
+    "meta_schema": "Draft 2020-12 PASS",
+    "corpus_cases": 1911,
+    "structurally_valid": 6,
+    "structurally_invalid": 1905,
+    "agreements": 1911,
+    "disagreements": 0,
+    "scope": "Schema structure only. Graph closure, cycles, chronology, units and arithmetic have separate core tests."
+  },
+  "cases": {
+    "examples/modular_project": {
+      "costs": {
+        "optimistic": "119800.00",
+        "base": "138100.00",
+        "stress": "229550.00"
+      },
+      "sequence": [
+        "PREFAB",
+        "TRANSPORT",
+        "ASSEMBLE",
+        "COMMISSION"
+      ],
+      "result_sha256": "c8dba39f0449b97f367f93ef71d33bce4977d47313777ddef320580b1a47e508"
+    },
+    "examples/saas_business": {
+      "costs": {
+        "optimistic": "55900.00",
+        "base": "75950.00",
+        "stress": "103250.00"
+      },
+      "sequence": [
+        "VALIDATE",
+        "SETUP",
+        "BUILD",
+        "DEPLOY",
+        "VERIFY",
+        "LAUNCH",
+        "OPERATE"
+      ],
+      "result_sha256": "4e281a9939aff9c2bfdc72d942b59c58767e3f0acefb5e9582629c33fe8a0f23"
+    },
+    "deployment_example": {
+      "costs": {
+        "optimistic": "51900.00",
+        "base": "67950.00",
+        "stress": "91250.00"
+      },
+      "sequence": [
+        "BUILD",
+        "DEPLOY",
+        "VERIFY"
+      ],
+      "result_sha256": "f05dbafe7796226c26c9b0bd0b1a83c00a5fcfd7d0b88a2643d278980c4ba64a"
+    },
+    "examples/civil_works": {
+      "costs": {
+        "optimistic": "65800.00",
+        "base": "88100.00",
+        "stress": "121550.00"
+      },
+      "sequence": [
+        "DESIGN",
+        "PROCURE",
+        "PREPARE",
+        "CONSTRUCT",
+        "INSPECT",
+        "HANDOVER"
+      ],
+      "result_sha256": "61b78a3efc9f95728ecf9e0bc1cec2aa97d60fb0bd86c4df8be354fe379b5d89"
+    }
+  },
+  "actual_external_execution": false,
+  "empirical_risk_calibration": false
+}

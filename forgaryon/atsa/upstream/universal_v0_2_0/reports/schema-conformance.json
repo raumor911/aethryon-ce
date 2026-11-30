@@ -1,0 +1,10 @@
+{
+  "reference": "jsonschema 4.25.1",
+  "meta_schema": "Draft 2020-12 PASS",
+  "corpus_cases": 1911,
+  "structurally_valid": 6,
+  "structurally_invalid": 1905,
+  "agreements": 1911,
+  "disagreements": 0,
+  "scope": "Schema structure only. Graph closure, cycles, chronology, units and arithmetic have separate core tests."
+}

@@ -1,0 +1,20 @@
+{
+  "recalibrated_total": "162710.49",
+  "difference_mxn": "0.00",
+  "max_abs_line_difference_mxn": "0.01",
+  "single_rate_cent_reconciliation": {
+    "method": "Exact interval intersection assuming HALF_UP on each net line, unrounded additive charges and printed direct totals.",
+    "feasible": false,
+    "strongest_lower_line": "H07",
+    "strongest_upper_line": "H08",
+    "lower_bound": {
+      "numerator": "1023839",
+      "denominator": "20771400"
+    },
+    "upper_bound": {
+      "numerator": "5193229",
+      "denominator": "105359400"
+    },
+    "interpretation": "Printed cent-level rows cannot all be explained by one indirect rate under this model if the intersection is empty. Preserve residuals; do not fit per-line correction factors."
+  }
+}

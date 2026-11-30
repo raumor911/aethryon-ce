@@ -1,0 +1,35 @@
+[
+  {
+    "name": "forgaryon_execute",
+    "description": "Ejecuta los cálculos deterministas de FORGARYON. calculate requiere payload.project con esquema 2.3.0; replay solo reproduce proyectos declarados históricos; compare requiere base y candidate completos; compliance revisa matriz declarada; quantity recibe generator; electrical equipment; cashflow periods; backtest rows. init crea plantilla incompleta, doctor comprueba integridad local. E3/REVIEW es provisional, BLOCKED no admite cotización. No consulta web ni Drive y no emite dictámenes o envía cotizaciones.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "operation": {
+          "type": "string",
+          "enum": [
+            "calculate",
+            "replay",
+            "compare",
+            "compliance",
+            "quantity",
+            "electrical",
+            "cashflow",
+            "backtest",
+            "init",
+            "doctor"
+          ]
+        },
+        "payload": {
+          "type": "object",
+          "description": "Datos según la operación, ver claude_examples y contrato del proyecto."
+        }
+      },
+      "required": [
+        "operation",
+        "payload"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

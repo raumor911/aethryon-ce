@@ -1,0 +1,115 @@
+{
+  "schema_version": "SPEKTR-STAGE-0.2.1",
+  "agent_id": "SPEKTR_AXON",
+  "case_id": "SPEKTR-DEMO-SOFTWARE",
+  "revision": 1,
+  "domain": "software",
+  "stage_status": "requires_review",
+  "input_refs": [
+    "STRATOS:SPEKTR-DEMO-SOFTWARE:1"
+  ],
+  "model_provenance": {
+    "provider": "human",
+    "model": "synthetic-fixture",
+    "prompt_version": "SPEKTR-AGENT-PROMPTS-0.2.1"
+  },
+  "payload": {
+    "requirements": [
+      {
+        "id": "R1",
+        "need_ids": [
+          "N1"
+        ],
+        "description": "Persistir solicitudes de forma segura",
+        "verification": "Prueba de integración del flujo autenticado",
+        "critical": true,
+        "status": "estimated",
+        "evidence_ids": [
+          "E-DEMO"
+        ],
+        "requirement_class": "functional"
+      }
+    ],
+    "system_nodes": [
+      {
+        "id": "SYS",
+        "name": "Plataforma",
+        "parent_id": null,
+        "level": 0,
+        "kind": "system",
+        "requirement_ids": [
+          "R1"
+        ],
+        "status": "estimated",
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      },
+      {
+        "id": "SUB",
+        "name": "Capa de atención",
+        "parent_id": "SYS",
+        "level": 1,
+        "kind": "subsystem",
+        "requirement_ids": [
+          "R1"
+        ],
+        "status": "estimated",
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      },
+      {
+        "id": "API",
+        "name": "API de solicitudes",
+        "parent_id": "SUB",
+        "level": 2,
+        "kind": "component",
+        "requirement_ids": [
+          "R1"
+        ],
+        "status": "estimated",
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      },
+      {
+        "id": "ENDPOINT",
+        "name": "Registro de solicitudes",
+        "parent_id": "API",
+        "level": 3,
+        "kind": "unit",
+        "requirement_ids": [
+          "R1"
+        ],
+        "status": "estimated",
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      }
+    ],
+    "interfaces": [
+      {
+        "id": "I1",
+        "from": "API",
+        "to": "ENDPOINT",
+        "flow": "petición de registro",
+        "requirement_ids": [
+          "R1"
+        ],
+        "status": "estimated"
+      }
+    ],
+    "dimension_rules": [],
+    "gaps": [
+      {
+        "id": "G1",
+        "description": "Volumen esperado y protección de datos sin especificar",
+        "related_ids": [
+          "R1"
+        ],
+        "status": "unknown"
+      }
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "adapter": "2.3.1",
+  "core_runtime": "2.3.0",
+  "operation": "calculate",
+  "input_sha256": "fb0d51fd233efe19a519f940d3abe9ec0e4d127c65484c26ead2a08a2e29fa5f",
+  "ok": true,
+  "result": {
+    "runtime": "2.3.0",
+    "project_id": "CE-RECIPE-PILOT-SYNTHETIC-APU-002",
+    "scope_version": "RECIPE-ENG-0.2.0-4ML-QA",
+    "input_sha256": "662793a35ab3defc1f7bf87839bfd0788b16ac635e7bb7e9fd06b982b1dd0340",
+    "state": "E3",
+    "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+    "lines": [
+      {
+        "id": "APU-002",
+        "description": "Refuerzo para Contenedor 1 a base de PTR 3\"X2\" cal.14. Incluye: materiales, acarreos, cortes, trazo, habilitado, soldadura, montaje, mano de obra, equipo y herramienta.",
+        "quantity": "4",
+        "unit": "ML",
+        "direct_unrounded": "1160.072890758620677184000000",
+        "direct": "1160.07",
+        "resources": [
+          {
+            "id": "APU-002-R001",
+            "amount_unrounded": "451.0594827586206800"
+          },
+          {
+            "id": "APU-002-R002",
+            "amount_unrounded": "52.799999999999997184"
+          },
+          {
+            "id": "APU-002-R003",
+            "amount_unrounded": "140.7328"
+          },
+          {
+            "id": "APU-002-R004",
+            "amount_unrounded": "500.0000000000000000000000000"
+          },
+          {
+            "id": "APU-002-R005",
+            "amount_unrounded": "4.221984"
+          },
+          {
+            "id": "APU-002-R006",
+            "amount_unrounded": "4.221984"
+          },
+          {
+            "id": "APU-002-R007",
+            "amount_unrounded": "7.036640"
+          }
+        ]
+      }
+    ],
+    "budget_analysis": {
+      "status": "NOT_ASSESSED",
+      "stage": "preliminary",
+      "band": "0.15",
+      "reason": "client budget not provided",
+      "final_fit": false,
+      "direct_cost_drivers": [
+        {
+          "id": "APU-002",
+          "description": "Refuerzo para Contenedor 1 a base de PTR 3\"X2\" cal.14. Incluye: materiales, acarreos, cortes, trazo, habilitado, soldadura, montaje, mano de obra, equipo y herramienta.",
+          "direct": "1160.07"
+        }
+      ]
+    },
+    "compliance_analysis": {
+      "status": "REVIEW",
+      "issues": [
+        "Municipality, state and MX country required for local applicability",
+        "Use case and complete process/hazard inventory required",
+        "LOCAL-CONSTRUCTION-PC: applicability review missing",
+        "Material zone inventory not defined"
+      ],
+      "rules": [
+        {
+          "rule_id": "LOCAL-CONSTRUCTION-PC",
+          "status": "REVIEW",
+          "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+          "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+        }
+      ],
+      "materials": [],
+      "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+    },
+    "totals": {
+      "commercial_model": "standard_company",
+      "direct": "1160.07",
+      "indirect": "0.00",
+      "finance": "0.00",
+      "risk": "0.00",
+      "cost": "1160.07",
+      "production_cost": "1160.07",
+      "sale_net": "1624.10",
+      "vat": "259.86",
+      "sale_total": "1883.96",
+      "gross_profit": "464.03",
+      "commission": "0.00",
+      "profit_after_commission": "464.03",
+      "markup_on_production_cost": "0.4000017240338945063659951555",
+      "margin_on_sale_net": "0.2857151653223323686965088357",
+      "retained_markup_on_cost": "0.4000017240338945063659951555",
+      "rounding": "round direct lines then sale net then tax; HALF_UP",
+      "indirect_base": "1160.07",
+      "profit_basis": "full production cost"
+    },
+    "issues": [],
+    "audit": [
+      {
+        "module": "M00",
+        "status": "PASS",
+        "detail": "Version and identifiers checked"
+      },
+      {
+        "module": "M01",
+        "status": "PASS",
+        "detail": "Intake and evidence registered"
+      },
+      {
+        "module": "M02",
+        "status": "PROVISIONAL",
+        "detail": "Design recorded; runtime does not infer structure from imagery"
+      },
+      {
+        "module": "M02C",
+        "status": "REVIEW",
+        "detail": "Regulatory and material screening; no certification issued"
+      },
+      {
+        "module": "M03",
+        "status": "PASS",
+        "detail": "Quantity generators and units checked"
+      },
+      {
+        "module": "M04",
+        "status": "PASS",
+        "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+      },
+      {
+        "module": "M05",
+        "status": "PASS",
+        "detail": "Resources, purchasing and recipe totals calculated"
+      },
+      {
+        "module": "M06",
+        "status": "PASS",
+        "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+      },
+      {
+        "module": "M07",
+        "status": "PASS",
+        "detail": "Arithmetic validated; empirical precision remains unvalidated"
+      },
+      {
+        "module": "M08",
+        "status": "PROVISIONAL",
+        "detail": "Calculated data ready for agent draft; no document or external sending performed"
+      }
+    ]
+  },
+  "errors": [],
+  "provisional": true
+}

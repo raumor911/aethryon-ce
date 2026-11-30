@@ -1,0 +1,258 @@
+{
+  "algorithm": "historical-profile-adapter-1.0.0",
+  "status": "HISTORICAL_REPRODUCTION_ONLY",
+  "input_sha256": "c9909773e53dcc00dce8d341abb87b9de20c7196294600236882f562c0811b40",
+  "profile_sha256": "dad15baafd9a2736e987c4f05bd0424fe001ddf18c57ded3202c0f7515dbeb53",
+  "profile_version": "1.0.0",
+  "commercial_parameters": {
+    "indirect_rate": "0.052601697073133804513140961674775822557446544949039632782553042137789125243446724",
+    "finance_rate": "0.015",
+    "profit_rate": "0.2",
+    "commission_rate": "0.04",
+    "vat": "0.16"
+  },
+  "line_profit_rates": {
+    "CONT": "0.2",
+    "H01": "0.2",
+    "H02": "0.2",
+    "H03": "0.2",
+    "H04": "0.2",
+    "H05": "0.2",
+    "MP01": "0.2",
+    "MP03": "0.2",
+    "IE01": "0.2",
+    "IE02": "0.2",
+    "IE03": "0.2",
+    "IE05": "0.2",
+    "IE06": "0.2",
+    "AA01": "0.08",
+    "AC02": "0.2",
+    "AC03": "0.2",
+    "AC04": "0.2",
+    "AC05": "0.2",
+    "AC06": "0.2",
+    "CAN01": "0.08",
+    "CAN02": "0.08",
+    "LOAD": "0.2",
+    "TRUCK": "0.2"
+  },
+  "aggregate_profit_rate": "0.1687967231736043922799364955",
+  "totals": {
+    "commercial_model": "historical_additive",
+    "direct": "202826.51",
+    "indirect": "6082.15",
+    "finance": "1734.40",
+    "risk": "0.00",
+    "cost": "210643.06",
+    "production_cost": "210643.06",
+    "sale_net": "230160.43",
+    "vat": "36825.67",
+    "sale_total": "266986.10",
+    "gross_profit": "19517.37",
+    "commission": "780.70",
+    "profit_after_commission": "18736.68",
+    "markup_on_production_cost": "0.09265613523952225377702513588",
+    "margin_on_sale_net": "0.08479898867653455209969524953",
+    "retained_markup_on_cost": "0.08894988901289214087928096330",
+    "rounding": "round direct lines then sale net then tax; HALF_UP",
+    "indirect_base": "115626.51",
+    "profit_basis": "eligible direct"
+  },
+  "line_comparison": [
+    {
+      "id": "AA01",
+      "direct": "11458.05",
+      "source_sale_net": "13149.28",
+      "model_sale_net": "13149.28",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "AC02",
+      "direct": "20262.42",
+      "source_sale_net": "25684.67",
+      "model_sale_net": "25684.68",
+      "difference": "0.01",
+      "error_pct": "0.00003893372973061363062091122837"
+    },
+    {
+      "id": "AC03",
+      "direct": "446.58",
+      "source_sale_net": "566.09",
+      "model_sale_net": "566.09",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "AC04",
+      "direct": "3751.38",
+      "source_sale_net": "4755.26",
+      "model_sale_net": "4755.26",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "AC05",
+      "direct": "0",
+      "source_sale_net": "0",
+      "model_sale_net": "0.00",
+      "difference": "0.00",
+      "error_pct": null
+    },
+    {
+      "id": "AC06",
+      "direct": "7407.75",
+      "source_sale_net": "9390.07",
+      "model_sale_net": "9390.08",
+      "difference": "0.01",
+      "error_pct": "0.0001064954787344503289112860713"
+    },
+    {
+      "id": "CAN01",
+      "direct": "5168",
+      "source_sale_net": "5930.81",
+      "model_sale_net": "5930.81",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "CAN02",
+      "direct": "13440",
+      "source_sale_net": "15423.77",
+      "model_sale_net": "15423.77",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "CONT",
+      "direct": "56100",
+      "source_sale_net": "56100",
+      "model_sale_net": "56100.00",
+      "difference": "0.00",
+      "error_pct": "0.00"
+    },
+    {
+      "id": "H01",
+      "direct": "2906.18",
+      "source_sale_net": "3683.88",
+      "model_sale_net": "3683.88",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "H02",
+      "direct": "4738.30",
+      "source_sale_net": "6006.28",
+      "model_sale_net": "6006.28",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "H03",
+      "direct": "3186.31",
+      "source_sale_net": "4038.98",
+      "model_sale_net": "4038.97",
+      "difference": "-0.01",
+      "error_pct": "-0.0002475872621305379080857048067"
+    },
+    {
+      "id": "H04",
+      "direct": "4242.55",
+      "source_sale_net": "5377.87",
+      "model_sale_net": "5377.86",
+      "difference": "-0.01",
+      "error_pct": "-0.0001859472244587541164066814557"
+    },
+    {
+      "id": "H05",
+      "direct": "2632.80",
+      "source_sale_net": "3337.34",
+      "model_sale_net": "3337.34",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "IE01",
+      "direct": "3877.60",
+      "source_sale_net": "4915.26",
+      "model_sale_net": "4915.25",
+      "difference": "-0.01",
+      "error_pct": "-0.0002034480373367838120465651868"
+    },
+    {
+      "id": "IE02",
+      "direct": "545.61",
+      "source_sale_net": "691.61",
+      "model_sale_net": "691.62",
+      "difference": "0.01",
+      "error_pct": "0.001445901591937652723355648415"
+    },
+    {
+      "id": "IE03",
+      "direct": "4189.50",
+      "source_sale_net": "5310.62",
+      "model_sale_net": "5310.62",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "IE05",
+      "direct": "798.92",
+      "source_sale_net": "1012.71",
+      "model_sale_net": "1012.71",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "IE06",
+      "direct": "3337.61",
+      "source_sale_net": "4230.76",
+      "model_sale_net": "4230.76",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "LOAD",
+      "direct": "1600",
+      "source_sale_net": "1600",
+      "model_sale_net": "1600.00",
+      "difference": "0.00",
+      "error_pct": "0.00"
+    },
+    {
+      "id": "MP01",
+      "direct": "20161.10",
+      "source_sale_net": "25556.25",
+      "model_sale_net": "25556.24",
+      "difference": "-0.01",
+      "error_pct": "-0.00003912937148447053069210075813"
+    },
+    {
+      "id": "MP03",
+      "direct": "3075.85",
+      "source_sale_net": "3898.95",
+      "model_sale_net": "3898.95",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "TRUCK",
+      "direct": "29500",
+      "source_sale_net": "29500",
+      "model_sale_net": "29500.00",
+      "difference": "0.00",
+      "error_pct": "0.00"
+    }
+  ],
+  "emit_allowed": false,
+  "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+  "limitations": [
+    "Quote replay only: no executed costs, consumption or productivity evidence.",
+    "ATSA is independent from Coffee B, but is used for fitting this profile, not held-out validation.",
+    "Detailed printed direct totals take precedence over rounded unit price times quantity; discrepancies remain open.",
+    "Historical 8/20 percent profit and 5.26 percent indirect are not transferred to current CE policy.",
+    "Summary and detail disagree; no final quote may be issued until reconciled.",
+    "Historical availability is not current stock or current price validity."
+  ],
+  "result_sha256": "9f3a0da7224810f5a5199993175a0e17bad5ae85f644bc63c9134aa7ab431d1e"
+}

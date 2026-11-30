@@ -1,0 +1,151 @@
+{
+  "runtime": "2.3.0",
+  "project_id": "CE-APU-QA-APU-017",
+  "scope_version": "RESOURCE-REPLAY-0.1.0",
+  "input_sha256": "dfe777aa9c5dc950737fcc0b23b8334849d10f86f95edaa901db3e868c7c74a4",
+  "state": "E3",
+  "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+  "lines": [
+    {
+      "id": "APU-017",
+      "description": "suministro e instalacion de regadera, incluye juego de llaves, brazo de regadera, y cabezal de regadera.",
+      "quantity": "1",
+      "unit": "PZA",
+      "direct_unrounded": "1972.6482287356321966666666666666666667",
+      "direct": "1972.65",
+      "resources": [
+        {
+          "id": "APU-017-R001",
+          "amount_unrounded": "507.75862068965523"
+        },
+        {
+          "id": "APU-017-R002",
+          "amount_unrounded": "400"
+        },
+        {
+          "id": "APU-017-R003",
+          "amount_unrounded": "740.5172413793103"
+        },
+        {
+          "id": "APU-017-R004",
+          "amount_unrounded": "306.01166666666666666666666666666666667"
+        },
+        {
+          "id": "APU-017-R005",
+          "amount_unrounded": "9.1803500000000000000000000000000000001"
+        },
+        {
+          "id": "APU-017-R006",
+          "amount_unrounded": "9.1803500000000000000000000000000000001"
+        }
+      ]
+    }
+  ],
+  "budget_analysis": {
+    "status": "NOT_ASSESSED",
+    "stage": "preliminary",
+    "band": "0.15",
+    "reason": "client budget not provided",
+    "final_fit": false,
+    "direct_cost_drivers": [
+      {
+        "id": "APU-017",
+        "description": "suministro e instalacion de regadera, incluye juego de llaves, brazo de regadera, y cabezal de regadera.",
+        "direct": "1972.65"
+      }
+    ]
+  },
+  "compliance_analysis": {
+    "status": "REVIEW",
+    "issues": [
+      "Municipality, state and MX country required for local applicability",
+      "Use case and complete process/hazard inventory required",
+      "LOCAL-CONSTRUCTION-PC: applicability review missing",
+      "Material zone inventory not defined"
+    ],
+    "rules": [
+      {
+        "rule_id": "LOCAL-CONSTRUCTION-PC",
+        "status": "REVIEW",
+        "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+        "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+      }
+    ],
+    "materials": [],
+    "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+  },
+  "totals": {
+    "commercial_model": "standard_company",
+    "direct": "1972.65",
+    "indirect": "0.00",
+    "finance": "0.00",
+    "risk": "0.00",
+    "cost": "1972.65",
+    "production_cost": "1972.65",
+    "sale_net": "2761.71",
+    "vat": "441.87",
+    "sale_total": "3203.58",
+    "gross_profit": "789.06",
+    "commission": "0.00",
+    "profit_after_commission": "789.06",
+    "markup_on_production_cost": "0.4",
+    "margin_on_sale_net": "0.28571428571428571428571428571428571429",
+    "retained_markup_on_cost": "0.40",
+    "rounding": "round direct lines then sale net then tax; HALF_UP",
+    "indirect_base": "1972.65",
+    "profit_basis": "full production cost"
+  },
+  "issues": [],
+  "audit": [
+    {
+      "module": "M00",
+      "status": "PASS",
+      "detail": "Version and identifiers checked"
+    },
+    {
+      "module": "M01",
+      "status": "PASS",
+      "detail": "Intake and evidence registered"
+    },
+    {
+      "module": "M02",
+      "status": "PROVISIONAL",
+      "detail": "Design recorded; runtime does not infer structure from imagery"
+    },
+    {
+      "module": "M02C",
+      "status": "REVIEW",
+      "detail": "Regulatory and material screening; no certification issued"
+    },
+    {
+      "module": "M03",
+      "status": "PASS",
+      "detail": "Quantity generators and units checked"
+    },
+    {
+      "module": "M04",
+      "status": "PASS",
+      "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+    },
+    {
+      "module": "M05",
+      "status": "PASS",
+      "detail": "Resources, purchasing and recipe totals calculated"
+    },
+    {
+      "module": "M06",
+      "status": "PASS",
+      "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+    },
+    {
+      "module": "M07",
+      "status": "PASS",
+      "detail": "Arithmetic validated; empirical precision remains unvalidated"
+    },
+    {
+      "module": "M08",
+      "status": "PROVISIONAL",
+      "detail": "Calculated data ready for agent draft; no document or external sending performed"
+    }
+  ]
+}

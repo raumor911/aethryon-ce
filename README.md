@@ -1,0 +1,27 @@
+# aethryon-ce
+
+AETHRYON OS para **Creativos Espacios**: método, motor de cotización (FORGARYON + SPEKTR/ARKHÉ), recetarios y skills para que los arquitectos de CE preparen preliminares y propuestas más rápido.
+
+Desarrollado por RAUVIA. Versión 0.1.0 (borrador) · 2026-11-30.
+
+## Cómo usarlo
+```bash
+git clone https://github.com/raumor911/aethryon-ce.git
+cd aethryon-ce
+```
+Abre la carpeta con Claude Code (o tu agente) y lee [`CLAUDE.md`](CLAUDE.md). Requiere Python 3.10+; el motor no necesita internet ni librerías externas.
+
+Primera prueba:
+```bash
+cd forgaryon/motor/FORGARYON_Claude_v2_3_1
+python3 -I -m unittest discover -p "test_*.py"
+python3 -I forgaryon_claude.py doctor
+```
+
+## Qué incluye y qué no
+- Incluye: motor de cotización, catálogo paramétrico y recetarios históricos de CE, núcleo AETHRYON v2, SPEKTR, skills y notas de método de arquitectura.
+- **No incluye** (por ser público): cotizaciones de clientes, datos de contacto, evidencia original de calibración ni documentos de proyectos reales. Se retiraron nombres y correos de terceros de los ejemplos.
+- Los precios del catálogo son **históricos** y deben validarse antes de usarse con un cliente.
+
+## Estado
+Experimental. Un preliminar del motor no es cotización final, dictamen estructural ni cumplimiento normativo; lo revisa un arquitecto de CE. Detalle en [`CLAUDE.md`](CLAUDE.md).

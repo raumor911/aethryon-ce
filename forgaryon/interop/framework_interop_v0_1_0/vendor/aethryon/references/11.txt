@@ -1,0 +1,594 @@
+TESSARYON
+Framework de Transiciones Evidenciadas
+para la Materialización Industrial
+Módulo complementario de AETHRYON
+Una idea no madura por el paso del tiempo.
+Madura cuando supera transiciones demostrables.
+Founder Edition · Documento metodológico · Versión 1.0
+Control de cambios
+Este registro documenta las versiones oficiales del framework, los cambios incorporados y el estado de aprobación de cada edición.
+Convención de versiones
+Cambio mayor (V2.0, V3.0): modificación de arquitectura, lógica de evaluación o alcance metodológico.
+Cambio menor (V1.1, V1.2): incorporación de campos, reglas, indicadores o mejoras funcionales sin alterar la estructura principal.
+Corrección (V1.0.1): ajuste editorial, corrección de fórmula, dato, formato o inconsistencia sin cambio metodológico.
+Regla de actualización
+Toda modificación futura deberá registrar: versión, fecha, tipo de cambio, elementos agregados, modificados o eliminados, motivo del cambio, responsable y estado de aprobación.
+1. Definición y propósito
+TESSARYON es el framework complementario de AETHRYON que evalúa, mediante transiciones evidenciadas y compuertas cuantitativas, el proceso por el cual una idea se convierte en investigación, capacidad, adquisición, infraestructura y mercado.
+También identifica y diseña los eslabones ausentes cuando la industrialización todavía no existe o cuando la industria aún no reconoce plenamente la oportunidad.
+TESSARYON no califica ideas por su atractivo. Califica si existen pruebas suficientes para afirmar que están convirtiéndose en realidad.
+1.1 Relación con AETHRYON
+1.2 Funciones principales
+Ubicar la madurez real de una idea.
+Determinar qué transiciones han sido demostradas.
+Identificar el primer eslabón no superado.
+Construir una ruta para materializar la idea cuando la industria todavía no lo ha hecho.
+2. Arquitectura de estados y transiciones
+La unidad central de análisis es la transición evidenciada: el paso verificable entre un estado de origen y un estado de destino, condicionado por evidencia suficiente.
+2.1 Estados
+2.2 Transiciones y preguntas críticas
+3. Principios metodológicos
+La transición es la unidad de evaluación. Cada transición recibe evidencias, puntuación, compuertas, respuesta textual, estado y brecha.
+Las etapas no se superan por antigüedad. Una idea madura sólo cuando existen pruebas de que ha superado una transición.
+La evidencia indirecta no sustituye a la material. Un foro puede probar interés, pero no demuestra por sí solo financiamiento, compra o mercado.
+No existe compensación irrestricta. Muchos artículos no compensan la ausencia de contratos o implementación.
+La narrativa y la puntuación usan la misma evidencia. La respuesta textual no puede ser más optimista que el cálculo.
+La primera transición no superada define el estado operativo. El promedio sirve para comparar, no para ubicar la posición real de la cadena.
+La evidencia contraria es obligatoria. Cancelaciones, retrasos, fallas o ausencia de proveedores deben afectar la conclusión.
+4. Construcción del artefacto
+El artefacto debe estructurarse como un libro de trabajo auditable. Cada pestaña cumple una función distinta.
+4.1 Ficha de la idea
+Regla de formulación: aplicación o solución + problema atendido + comprador o entorno + alcance.
+4.2 Registro de evidencias
+4.3 Tipos cerrados de evidencia
+5. Sistema de evaluación cuantitativa
+Cada transición obtiene una puntuación de 0 a 100. La puntuación se deriva de seis dimensiones y después se somete a una compuerta de evidencia directa.
+B = 0.25D + 0.15Q + 0.15I + 0.10R + 0.20S + 0.15O
+PT = B × G
+5.1 Evidencia directa (D)
+D = mínimo entre 100 y la suma de valores de evidencias válidas, vigentes y no duplicadas.
+5.2 Calidad de fuente (Q)
+5.3 Independencia (I)
+5.4 Recencia (R)
+Rj = 100 × 0.5^(Aj / H)
+Aj es la antigüedad de la evidencia en meses y H es la vida media sectorial.
+5.5 Escala y repetición (S)
+La escala debe adaptarse al tipo de transición. En etapas tempranas se cuentan instituciones investigadoras, reguladores o financiadores; en etapas avanzadas se cuentan compradores, proveedores, implementaciones y regiones.
+5.6 Resultado observable (O)
+5.7 Compuerta de evidencia (G)
+6. Compuertas obligatorias por transición
+6.1 Condición estricta de superación
+Una transición sólo se considera superada cuando cumple simultáneamente todos los criterios:
+Puntuación final PT ≥ 75.
+Calidad Q ≥ 70.
+Independencia I ≥ 50.
+Resultado observable O ≥ 70.
+Evidencia obligatoria presente.
+Al menos dos fuentes primarias independientes.
+Ninguna contradicción crítica sin resolver.
+Evidencia vigente y alcance declarado.
+7. Respuesta textual sustentada
+Cada transición debe responder literalmente su pregunta crítica. La redacción debe construirse exclusivamente con las evidencias aceptadas para el cálculo.
+7.1 Plantilla narrativa obligatoria
+[Respuesta cerrada], con certeza [nivel]. La evidencia validada muestra que [hecho principal]. Esta conclusión se sustenta en [número] evidencias directas, procedentes de [número] fuentes primarias independientes, con alcance [geográfico/sectorial]. La evidencia contraria indica que [limitación]. La transición obtiene [puntuación]/100 y se clasifica como [superada/no superada]. Para avanzar deberá observarse [próxima evidencia requerida].
+7.2 Reglas narrativas
+Sólo utilizar datos registrados y validados.
+Citar los identificadores de evidencia.
+Incluir evidencia contraria.
+No extender conclusiones a otra transición.
+Diferenciar ausencia de actividad de ausencia de información.
+No modificar el estado calculado.
+8. Certeza e indicadores agregados
+C = (Q + I + R) / 3
+8.1 Indicadores
+9. Proceso de aplicación
+10. Modos de operación
+10.1 Acciones del modo generativo
+11. Validación preliminar de originalidad
+TESSARYON se apoya en fundamentos conocidos de madurez tecnológica, manufactura, adopción, cadena de suministro y gobierno por etapas. Su originalidad no reside en cada componente aislado, sino en la arquitectura integrada.
+11.1 Elementos diferenciadores
+La transición, no el nivel, es la unidad central de análisis.
+Cada transición formula una pregunta falsable.
+La puntuación integra evidencia directa, calidad, independencia, recencia, escala y resultado observable.
+Cada transición tiene compuertas y límites propios.
+La respuesta textual está obligada por la misma evidencia cuantificada.
+Se incorpora evidencia favorable y contraria.
+Se mide la continuidad completa desde la idea hasta el mercado.
+Permite comparar territorios y sectores.
+Opera de forma generativa para construir eslabones ausentes.
+Integra investigación, regulación, capital, talento, procurement, implementación e industrialización.
+11.2 Escala preliminar de originalidad
+Dictamen: originalidad conceptual alta, pero no absoluta. La calificación 7.9/10 es una estimación metodológica preliminar y no constituye certificación legal de novedad, patentabilidad o disponibilidad de marca.
+12. Definición institucional
+TESSARYON es el framework complementario de AETHRYON que evalúa, mediante transiciones evidenciadas y compuertas cuantitativas, el proceso por el cual una idea se convierte en investigación, capacidad, adquisición, infraestructura y mercado; además identifica y diseña los eslabones ausentes cuando la industrialización todavía no existe.
+Versión
+Fecha
+Tipo de cambio
+Descripción
+Responsable
+Estado
+V1.0
+13 julio 2026
+Creación inicial
+Primera versión formal de TESSARYON. Incluye definición, relación con AETHRYON, arquitectura de estados y transiciones, principios metodológicos, estructura del artefacto, sistema de evaluación cuantitativa, compuertas obligatorias, respuestas textuales sustentadas, indicadores agregados, modos de operación y validación preliminar de originalidad.
+RAUVIA / AETHRYON
+Vigente
+AETHRYON
+TESSARYON
+Detecta señales
+Valida transiciones
+Interpreta fuerzas
+Exige evidencia
+Formula oportunidades
+Ubica madurez
+Proyecta escenarios
+Identifica cuellos de botella
+Evalúa relevancia
+Evalúa posibilidad industrial
+Decide qué explorar
+Define qué debe construirse
+Código
+Estado
+E1
+Idea
+E2
+Investigación
+E3
+Regulación o habilitación institucional
+E4
+Financiamiento
+E5
+Talento y capacidades
+E6
+Especificación o licitación
+E7
+Compra
+E8
+Infraestructura y operación
+E9
+Mercado visible
+Código
+Transición
+Pregunta crítica
+T1
+Idea → investigación
+¿Alguien está dispuesto a estudiarlo sistemáticamente?
+T2
+Investigación → regulación
+¿El entorno institucional permite y reconoce su utilización?
+T3
+Investigación → financiamiento
+¿La evidencia justifica la asignación de recursos?
+T4
+Financiamiento → talento
+¿Los recursos se convierten en capacidad humana y organizacional?
+T5
+Talento → especificación
+¿La necesidad puede describirse como una solución comprable?
+T6
+Especificación → compra
+¿Existe una oferta viable que ya está siendo contratada?
+T7
+Compra → infraestructura
+¿La solución adquirida puede implementarse y operar?
+T8
+Infraestructura → mercado
+¿La implementación se repite entre actores independientes?
+Pestaña
+Función
+1. Ficha de la idea
+Delimita el objeto, alcance, sector, periodo, fecha de corte y vida media de la evidencia.
+2. Registro de evidencias
+Concentra una evidencia por fila, con clasificación, fuente, independencia, recencia y dirección favorable o contraria.
+3. Matriz de transiciones
+Calcula D, Q, I, R, S, O, G, puntuación final, estado, certeza y respuesta textual.
+4. Diagnóstico agregado
+Muestra etapa real, cuello de botella, continuidad, fragilidad y saltos aparentes.
+5. Ruta de intervención
+Convierte cada transición no superada en una acción concreta de construcción de mercado.
+Campo
+Descripción
+ID de evaluación
+Código único
+Nombre de la idea
+Denominación concreta
+Formulación
+Problema + solución potencial + usuario
+Alcance geográfico
+Global, regional, nacional o local
+Alcance sectorial
+Industria evaluada
+Unidad de análisis
+Tecnología, modelo, producto, infraestructura o servicio
+Periodo de observación
+Ventana temporal
+Sector de velocidad
+Software, manufactura, energía, salud, etc.
+Vida media de evidencia
+Meses utilizados para depreciación
+Fecha de corte
+Momento exacto de la evaluación
+Analista
+Responsable
+Versión
+Control de cambios
+Núm.
+Campo
+Función
+1
+ID de evidencia
+Registro obligatorio para trazabilidad y cálculo.
+2
+Transición asociada
+Registro obligatorio para trazabilidad y cálculo.
+3
+Título
+Registro obligatorio para trazabilidad y cálculo.
+4
+Descripción factual
+Registro obligatorio para trazabilidad y cálculo.
+5
+Tipo de evidencia
+Registro obligatorio para trazabilidad y cálculo.
+6
+Valor unitario
+Registro obligatorio para trazabilidad y cálculo.
+7
+Fuente
+Registro obligatorio para trazabilidad y cálculo.
+8
+Clase de fuente
+Registro obligatorio para trazabilidad y cálculo.
+9
+Calidad
+Registro obligatorio para trazabilidad y cálculo.
+10
+Fuente primaria
+Registro obligatorio para trazabilidad y cálculo.
+11
+Grupo de dependencia
+Registro obligatorio para trazabilidad y cálculo.
+12
+Independiente
+Registro obligatorio para trazabilidad y cálculo.
+13
+Fecha
+Registro obligatorio para trazabilidad y cálculo.
+14
+Antigüedad en meses
+Registro obligatorio para trazabilidad y cálculo.
+15
+Recencia
+Registro obligatorio para trazabilidad y cálculo.
+16
+País
+Registro obligatorio para trazabilidad y cálculo.
+17
+Región
+Registro obligatorio para trazabilidad y cálculo.
+18
+Sector
+Registro obligatorio para trazabilidad y cálculo.
+19
+Actor
+Registro obligatorio para trazabilidad y cálculo.
+20
+Comprador identificado
+Registro obligatorio para trazabilidad y cálculo.
+21
+Proveedor identificado
+Registro obligatorio para trazabilidad y cálculo.
+22
+Resultado observable
+Registro obligatorio para trazabilidad y cálculo.
+23
+Favorable/contraria
+Registro obligatorio para trazabilidad y cálculo.
+24
+Vigente
+Registro obligatorio para trazabilidad y cálculo.
+25
+URL o referencia
+Registro obligatorio para trazabilidad y cálculo.
+26
+Notas de validación
+Registro obligatorio para trazabilidad y cálculo.
+Código
+Tipo
+Valor
+EV00
+Opinión o discurso
+0
+EV01
+Reporte de tendencia
+5
+EV02
+Estudio técnico o académico
+10
+EV03
+Documento oficial preliminar
+15
+EV04
+Patente, prototipo o piloto
+20
+EV05
+Presupuesto, fondo o vacante formal
+25
+EV06
+RFI, RFP, licitación o especificación
+30
+EV07
+Contrato, adjudicación u orden de compra
+40
+EV08
+Implementación operativa
+50
+EV09
+Repetición entre compradores
+60
+Variable
+Significado
+Peso
+D
+Evidencia directa
+25%
+Q
+Calidad de las fuentes
+15%
+I
+Independencia
+15%
+R
+Recencia y vigencia
+10%
+S
+Escala y repetición
+20%
+O
+Resultado observable
+15%
+Clase
+Fuente
+Valor
+Q0
+No verificable
+0
+Q1
+Fuente secundaria débil
+30
+Q2
+Medio reconocido o consultora metodológica
+50
+Q3
+Empresa directamente involucrada
+70
+Q4
+Gobierno, regulador, universidad, bolsa o multilateral
+85
+Q5
+Documento contractual, técnico, regulatorio o financiero primario
+100
+Fuentes primarias independientes
+I
+0
+0
+1
+25
+2
+50
+3
+70
+4
+85
+5 o más
+100
+Sector
+Vida media H
+IA, software y fintech
+12 meses
+Manufactura y logística
+24 meses
+Energía e infraestructura
+36 meses
+Salud y biotecnología
+48 meses
+Regulación estructural
+60 meses
+Transición
+Unidad equivalente
+T1
+Instituciones investigadoras
+T2
+Jurisdicciones o reguladores
+T3
+Financiadores independientes
+T4
+Organizaciones contratantes
+T5
+Compradores que especifican
+T6
+Compradores y proveedores
+T7
+Implementaciones
+T8
+Compradores, proveedores y regiones
+Resultado máximo demostrado
+O
+Narrativa
+0
+Investigación iniciada
+15
+Prototipo
+30
+Piloto
+45
+Presupuesto aprobado
+55
+Equipo operativo
+65
+Licitación publicada
+70
+Contrato adjudicado
+80
+Implementación operativa
+90
+Resultado repetible y medido
+100
+Evidencias directas independientes
+G
+Ninguna
+0.40
+Una
+0.65
+Dos
+0.85
+Tres o más
+1.00
+Transición
+Evidencia indispensable
+Máximo sin ella
+T1
+Estudio formal, patente, programa o prototipo
+25
+T2
+Documento institucional, estándar o consulta
+30
+T3
+Fondo, presupuesto, inversión o crédito
+25
+T4
+Equipo, vacantes o formación verificable
+35
+T5
+RFI, RFP, arquitectura o especificación
+30
+T6
+Contrato, adjudicación u orden
+25
+T7
+Instalación u operación verificable
+35
+T8
+Repetición entre compradores y proveedores
+30
+Condición
+Respuesta cerrada
+PT ≥ 90 y superada
+Sí, demostrado
+PT 75–89 y superada
+Sí, pero con alcance limitado
+PT 60–74
+Parcialmente
+PT 40–59
+No demostrado
+PT 20–39
+No
+PT < 20
+No determinable
+Transición innecesaria justificada
+No aplica
+Resultado
+Certeza
+0–39
+Insuficiente
+40–59
+Baja
+60–74
+Media
+75–89
+Alta
+90–100
+Muy alta
+Indicador
+Función
+Índice descriptivo de madurez (IDM)
+Promedio de las puntuaciones de transición; sirve para comparar, no para ubicar la etapa real.
+Índice de continuidad de cadena (ICC)
+Porcentaje de transiciones consecutivas superadas desde T1.
+Nivel operativo real
+Etapa anterior a la primera transición no superada.
+Índice de fragilidad (IF)
+100 menos el promedio de Q, I y R.
+Cuello de botella
+Primera transición no superada con todas las anteriores superadas.
+Salto aparente
+Alerta cuando una transición avanzada presenta una transición previa no superada.
+Fase
+Actividad
+Fase 1. Delimitación
+Formular la idea, definir geografía, sector, fecha de corte, vida media y transiciones no aplicables.
+Fase 2. Recolección
+Buscar evidencia por transición, no información general.
+Fase 3. Validación
+Confirmar fuente, fecha, independencia, tipo, dirección y alcance.
+Fase 4. Cálculo
+Calcular D, Q, I, R, S, O, B, G y límites.
+Fase 5. Respuesta
+Generar respuesta cerrada, narrativa, brecha y próxima señal.
+Fase 6. Diagnóstico
+Determinar etapa real, cuello de botella, continuidad, fragilidad y ruta de intervención.
+Modo
+Objetivo
+TESSARYON-D: Diagnóstico
+Ubica madurez, evidencia, cuello de botella y riesgo de entrada temprana o tardía.
+TESSARYON-G: Generativo
+Convierte transiciones no superadas en una agenda de construcción de mercado.
+TESSARYON-C: Comparativo
+Compara la misma idea entre países, regiones, sectores, periodos u organizaciones.
+Transición fallida
+Intervención
+T1
+Crear estudio, laboratorio o piloto
+T2
+Promover estándar, consulta o sandbox
+T3
+Diseñar caso de negocio y vehículo financiero
+T4
+Crear equipo y programa de capacidades
+T5
+Diseñar arquitectura y especificaciones
+T6
+Construir oferta, consorcio o proveedor
+T7
+Desarrollar infraestructura e integración
+T8
+Replicar casos y normalizar la categoría
+Referente
+Foco
+Technology Readiness Levels (TRL)
+Madurez tecnológica.
+Manufacturing Readiness Levels (MRL)
+Madurez y riesgo de manufactura.
+Adoption Readiness Levels (ARL)
+Riesgos de adopción y comercialización.
+Supply Chain Readiness Levels (SCRL)
+Capacidad y riesgo de cadena de suministro.
+Stage-Gate
+Gobierno por etapas y compuertas de decisión.
+Dimensión
+Calificación
+Justificación
+Componentes aislados
+3.0/10
+Muchos tienen antecedentes claros.
+Secuencia completa
+7.0/10
+Integra dominios normalmente separados.
+Sistema de puntuación
+7.5/10
+La combinación de compuertas y evidencia independiente es distintiva.
+Narrativa trazable
+8.5/10
+La redacción queda obligada por evidencia cuantificada.
+Análisis de transiciones
+8.5/10
+La transición es la unidad central.
+Modo generativo
+8.0/10
+Además de evaluar, diseña eslabones para formar mercado.
+Aplicación comparativa global
+8.0/10
+Separa madurez global, regional e industrial.
+Originalidad integral estimada
+7.9/10
+Síntesis diferenciada sobre fundamentos conocidos.

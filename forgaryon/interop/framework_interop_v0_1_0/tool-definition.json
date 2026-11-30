@@ -1,0 +1,20 @@
+{
+  "type": "function",
+  "name": "framework_interop_execute",
+  "description": "Validate and execute frozen AETHRYON–FORGARYON request locally. JSON string must conform to interop-request.schema.json. No external actions.",
+  "strict": true,
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "request_json": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 2097152
+      }
+    },
+    "required": [
+      "request_json"
+    ],
+    "additionalProperties": false
+  }
+}

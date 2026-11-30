@@ -1,0 +1,29 @@
+{
+  "run_id": "CE-TECH-20261121-001",
+  "captured_date": "2026-11-21",
+  "status": "technical_audit_in_progress",
+  "scope": "13-site CE reference panel; current public technical/technology audit. A separate public-readiness ranking selects 10 of 11 reachable sites for detailed comparison; not an SEO-performance or business rank.",
+  "scoped_sites": 13,
+  "reachable_and_scored": 11,
+  "top10_ids": [
+    "COMMOSA",
+    "ALZA",
+    "CONTEMEX",
+    "CE",
+    "MAS",
+    "DRACONTAINERS",
+    "OSCON",
+    "FLEXPACE",
+    "TPS",
+    "SMARTCONTAINER"
+  ],
+  "unscoreable_ids": [
+    "ARQCONTEN",
+    "KBOX"
+  ],
+  "artifacts": {
+    "audit": "ce_tech_20261121_sitemap_seo/audit_results.json",
+    "scoring": "ce_tech_20261121_scoring.json",
+    "technology_profiles": "ce_tech_20261121_technology_profiles.json"
+  }
+}

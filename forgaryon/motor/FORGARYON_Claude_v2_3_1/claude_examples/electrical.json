@@ -1,0 +1,12 @@
+{
+  "equipment": [
+    {
+      "id": "EJEMPLO_NO_ES_EQUIPO_SELECCIONADO",
+      "kw": "2",
+      "count": 1,
+      "hours_per_day": 8,
+      "duty_cycle": ".5",
+      "simultaneity": 1
+    }
+  ]
+}

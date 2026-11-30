@@ -1,0 +1,143 @@
+{
+  "runtime": "2.3.0",
+  "project_id": "CE-APU-QA-APU-036",
+  "scope_version": "RESOURCE-REPLAY-0.1.0",
+  "input_sha256": "2cbee7441c182b46442c8ffa3fff510f27e2fc80ab79255953fd73fab4b326e7",
+  "state": "E3",
+  "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+  "lines": [
+    {
+      "id": "APU-036",
+      "description": "Interruptor termomágnetico de 1x15 A, QO115 de la marca Square'D, incluye suministro, instalación, mano de obra, equipo y herramienta.",
+      "quantity": "1",
+      "unit": "SAL",
+      "direct_unrounded": "11357.2944",
+      "direct": "11357.29",
+      "resources": [
+        {
+          "id": "APU-036-R001",
+          "amount_unrounded": "7399"
+        },
+        {
+          "id": "APU-036-R002",
+          "amount_unrounded": "3734.24"
+        },
+        {
+          "id": "APU-036-R003",
+          "amount_unrounded": "112.0272"
+        },
+        {
+          "id": "APU-036-R004",
+          "amount_unrounded": "112.0272"
+        }
+      ]
+    }
+  ],
+  "budget_analysis": {
+    "status": "NOT_ASSESSED",
+    "stage": "preliminary",
+    "band": "0.15",
+    "reason": "client budget not provided",
+    "final_fit": false,
+    "direct_cost_drivers": [
+      {
+        "id": "APU-036",
+        "description": "Interruptor termomágnetico de 1x15 A, QO115 de la marca Square'D, incluye suministro, instalación, mano de obra, equipo y herramienta.",
+        "direct": "11357.29"
+      }
+    ]
+  },
+  "compliance_analysis": {
+    "status": "REVIEW",
+    "issues": [
+      "Municipality, state and MX country required for local applicability",
+      "Use case and complete process/hazard inventory required",
+      "LOCAL-CONSTRUCTION-PC: applicability review missing",
+      "Material zone inventory not defined"
+    ],
+    "rules": [
+      {
+        "rule_id": "LOCAL-CONSTRUCTION-PC",
+        "status": "REVIEW",
+        "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+        "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+      }
+    ],
+    "materials": [],
+    "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+  },
+  "totals": {
+    "commercial_model": "standard_company",
+    "direct": "11357.29",
+    "indirect": "0.00",
+    "finance": "0.00",
+    "risk": "0.00",
+    "cost": "11357.29",
+    "production_cost": "11357.29",
+    "sale_net": "15900.21",
+    "vat": "2544.03",
+    "sale_total": "18444.24",
+    "gross_profit": "4542.92",
+    "commission": "0.00",
+    "profit_after_commission": "4542.92",
+    "markup_on_production_cost": "0.40000035219669481011755445181024698674",
+    "margin_on_sale_net": "0.28571446540643173895187547837418499504",
+    "retained_markup_on_cost": "0.40000035219669481011755445181024698674",
+    "rounding": "round direct lines then sale net then tax; HALF_UP",
+    "indirect_base": "11357.29",
+    "profit_basis": "full production cost"
+  },
+  "issues": [],
+  "audit": [
+    {
+      "module": "M00",
+      "status": "PASS",
+      "detail": "Version and identifiers checked"
+    },
+    {
+      "module": "M01",
+      "status": "PASS",
+      "detail": "Intake and evidence registered"
+    },
+    {
+      "module": "M02",
+      "status": "PROVISIONAL",
+      "detail": "Design recorded; runtime does not infer structure from imagery"
+    },
+    {
+      "module": "M02C",
+      "status": "REVIEW",
+      "detail": "Regulatory and material screening; no certification issued"
+    },
+    {
+      "module": "M03",
+      "status": "PASS",
+      "detail": "Quantity generators and units checked"
+    },
+    {
+      "module": "M04",
+      "status": "PASS",
+      "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+    },
+    {
+      "module": "M05",
+      "status": "PASS",
+      "detail": "Resources, purchasing and recipe totals calculated"
+    },
+    {
+      "module": "M06",
+      "status": "PASS",
+      "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+    },
+    {
+      "module": "M07",
+      "status": "PASS",
+      "detail": "Arithmetic validated; empirical precision remains unvalidated"
+    },
+    {
+      "module": "M08",
+      "status": "PROVISIONAL",
+      "detail": "Calculated data ready for agent draft; no document or external sending performed"
+    }
+  ]
+}

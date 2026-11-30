@@ -1,0 +1,343 @@
+{
+  "schema_version": "2.3.0",
+  "purpose": "recipe_import_qa_not_for_quote",
+  "project_id": "CE-APU-QA-APU-029",
+  "scope_version": "RESOURCE-REPLAY-0.1.0",
+  "date": "2026-11-02",
+  "currency": "MXN",
+  "budget": null,
+  "design": {
+    "basis": "Reproducción aritmética del APU histórico, no proyecto físico ni aprobación de diseño",
+    "status": "provisional",
+    "required_coverage": [
+      "APU-029"
+    ],
+    "issues": [
+      {
+        "id": "DRAFT-RECIPE",
+        "status": "pending",
+        "detail": "Rendimientos, normas, diseño, precios y proveedor sin validación"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "CE-CAT-V01",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "locator": "Hojas APU/Recetas; datos históricos; NO evidencia de mercado actual",
+      "status": "observed"
+    }
+  ],
+  "prices": [
+    {
+      "id": "PRICE-APU-029-R001",
+      "amount": "41.77",
+      "purchase_unit": "LT",
+      "content": "1",
+      "content_unit": "LT",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "date": "2023-02-21",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0",
+      "spec_expected": "DESENGRASANTE MULTIUSOS 20LTS",
+      "spec_observed": "DESENGRASANTE MULTIUSOS 20LTS",
+      "match": "exact",
+      "stock": "HISTORICAL_NOT_CURRENT",
+      "freight_status": "historical_source_not_verified",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "CE-CAT-V01",
+      "cost_level": "historical_resource_rate_unverified",
+      "note": "Fecha de referencia interna de hoja, no verificación actual. Base neta de QA: no confirmar fiscalidad ni stock"
+    },
+    {
+      "id": "PRICE-APU-029-R002",
+      "amount": "191.74",
+      "purchase_unit": "LT",
+      "content": "1",
+      "content_unit": "LT",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "date": "2023-02-21",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0",
+      "spec_expected": "ESMALTE ANTICORROSIVO BASE AGUA ACQUA 100 COMEX",
+      "spec_observed": "ESMALTE ANTICORROSIVO BASE AGUA ACQUA 100 COMEX",
+      "match": "exact",
+      "stock": "HISTORICAL_NOT_CURRENT",
+      "freight_status": "historical_source_not_verified",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "CE-CAT-V01",
+      "cost_level": "historical_resource_rate_unverified",
+      "note": "Fecha de referencia interna de hoja, no verificación actual. Base neta de QA: no confirmar fiscalidad ni stock"
+    },
+    {
+      "id": "PRICE-APU-029-R003",
+      "amount": "166.53",
+      "purchase_unit": "LT",
+      "content": "1",
+      "content_unit": "LT",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "date": "2023-02-21",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0",
+      "spec_expected": "PRIMARIO BASE AGUA ACQUA100 COMEX 19 LTS",
+      "spec_observed": "PRIMARIO BASE AGUA ACQUA100 COMEX 19 LTS",
+      "match": "exact",
+      "stock": "HISTORICAL_NOT_CURRENT",
+      "freight_status": "historical_source_not_verified",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "CE-CAT-V01",
+      "cost_level": "historical_resource_rate_unverified",
+      "note": "Fecha de referencia interna de hoja, no verificación actual. Base neta de QA: no confirmar fiscalidad ni stock"
+    },
+    {
+      "id": "PRICE-APU-029-R004",
+      "amount": "69",
+      "purchase_unit": "PZA",
+      "content": "1",
+      "content_unit": "PZA",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "date": "2023-02-21",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0",
+      "spec_expected": "CINTA MASKING 3M SCOTCHBLUE, AZUL, 18 MM X 55 M",
+      "spec_observed": "CINTA MASKING 3M SCOTCHBLUE, AZUL, 18 MM X 55 M",
+      "match": "exact",
+      "stock": "HISTORICAL_NOT_CURRENT",
+      "freight_status": "historical_source_not_verified",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "CE-CAT-V01",
+      "cost_level": "historical_resource_rate_unverified",
+      "note": "Fecha de referencia interna de hoja, no verificación actual. Base neta de QA: no confirmar fiscalidad ni stock"
+    },
+    {
+      "id": "PRICE-APU-029-R005",
+      "amount": "795",
+      "purchase_unit": "ROLLO",
+      "content": "1",
+      "content_unit": "ROLLO",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "date": "2023-02-21",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0",
+      "spec_expected": "ROLLO DE PAPEL CRAFT 90GRX90CM(285 ML)",
+      "spec_observed": "ROLLO DE PAPEL CRAFT 90GRX90CM(285 ML)",
+      "match": "exact",
+      "stock": "HISTORICAL_NOT_CURRENT",
+      "freight_status": "historical_source_not_verified",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "CE-CAT-V01",
+      "cost_level": "historical_resource_rate_unverified",
+      "note": "Fecha de referencia interna de hoja, no verificación actual. Base neta de QA: no confirmar fiscalidad ni stock"
+    },
+    {
+      "id": "PRICE-APU-029-R006",
+      "amount": "81",
+      "purchase_unit": "KG",
+      "content": "1",
+      "content_unit": "KG",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "date": "2023-02-21",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0",
+      "spec_expected": "ESTOPA DE ALGODÓN 1 KG",
+      "spec_observed": "ESTOPA DE ALGODÓN 1 KG",
+      "match": "exact",
+      "stock": "HISTORICAL_NOT_CURRENT",
+      "freight_status": "historical_source_not_verified",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "CE-CAT-V01",
+      "cost_level": "historical_resource_rate_unverified",
+      "note": "Fecha de referencia interna de hoja, no verificación actual. Base neta de QA: no confirmar fiscalidad ni stock"
+    },
+    {
+      "id": "PRICE-APU-029-R007",
+      "amount": "204",
+      "purchase_unit": "PZA",
+      "content": "1",
+      "content_unit": "PZA",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "date": "2023-02-21",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0",
+      "spec_expected": "CARDA DE 5\" PARA PULIDOR",
+      "spec_observed": "CARDA DE 5\" PARA PULIDOR",
+      "match": "exact",
+      "stock": "HISTORICAL_NOT_CURRENT",
+      "freight_status": "historical_source_not_verified",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "CE-CAT-V01",
+      "cost_level": "historical_resource_rate_unverified",
+      "note": "Fecha de referencia interna de hoja, no verificación actual. Base neta de QA: no confirmar fiscalidad ni stock"
+    },
+    {
+      "id": "PRICE-APU-029-R008",
+      "amount": "1614.74",
+      "purchase_unit": "JOR",
+      "content": "1",
+      "content_unit": "JOR",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "date": "2023-02-21",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0",
+      "spec_expected": "CUADRILLA N.- 5 (1 PINTOR + 1 AYUDANTE PINTOR",
+      "spec_observed": "CUADRILLA N.- 5 (1 PINTOR + 1 AYUDANTE PINTOR",
+      "match": "exact",
+      "stock": "HISTORICAL_NOT_CURRENT",
+      "freight_status": "historical_source_not_verified",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "CE-CAT-V01",
+      "cost_level": "historical_resource_rate_unverified",
+      "note": "Fecha de referencia interna de hoja, no verificación actual. Base neta de QA: no confirmar fiscalidad ni stock"
+    }
+  ],
+  "lines": [
+    {
+      "id": "APU-029",
+      "description": "Aplicacion de pintura de esmalte el precio incluye: cardeado, empapelado, pintura a dos manos, aplicación de primario, herramienta, equipo y mano de obra.",
+      "scope": "included",
+      "unit": "M2",
+      "generator": {
+        "kind": "manual",
+        "value": "1",
+        "unit": "M2"
+      },
+      "evidence_id": "CE-CAT-V01",
+      "cost_basis": "direct",
+      "coverage": [
+        "APU-029"
+      ],
+      "resources": [
+        {
+          "id": "APU-029-R001",
+          "category": "material",
+          "price_id": "PRICE-APU-029-R001",
+          "unit": "LT",
+          "mode": "consumption",
+          "consumption": "0.085",
+          "waste": "0",
+          "note": "Importación histórica *; sin validación de mercado. Origin Precios unitarios!G996"
+        },
+        {
+          "id": "APU-029-R002",
+          "category": "material",
+          "price_id": "PRICE-APU-029-R002",
+          "unit": "LT",
+          "mode": "consumption",
+          "consumption": "0.125",
+          "waste": "0",
+          "note": "Importación histórica *; sin validación de mercado. Origin Precios unitarios!G997"
+        },
+        {
+          "id": "APU-029-R003",
+          "category": "material",
+          "price_id": "PRICE-APU-029-R003",
+          "unit": "LT",
+          "mode": "consumption",
+          "consumption": "0.125",
+          "waste": "0",
+          "note": "Importación histórica *; sin validación de mercado. Origin Precios unitarios!G998"
+        },
+        {
+          "id": "APU-029-R004",
+          "category": "material",
+          "price_id": "PRICE-APU-029-R004",
+          "unit": "PZA",
+          "mode": "consumption",
+          "consumption": "0.036364",
+          "waste": "0",
+          "note": "Importación histórica *; sin validación de mercado. Origin Precios unitarios!G999"
+        },
+        {
+          "id": "APU-029-R005",
+          "category": "material",
+          "price_id": "PRICE-APU-029-R005",
+          "unit": "ROLLO",
+          "mode": "consumption",
+          "consumption": "0.003509",
+          "waste": "0",
+          "note": "Importación histórica *; sin validación de mercado. Origin Precios unitarios!G1000"
+        },
+        {
+          "id": "APU-029-R006",
+          "category": "material",
+          "price_id": "PRICE-APU-029-R006",
+          "unit": "KG",
+          "mode": "consumption",
+          "consumption": "0.02",
+          "waste": "0",
+          "note": "Importación histórica *; sin validación de mercado. Origin Precios unitarios!G1001"
+        },
+        {
+          "id": "APU-029-R007",
+          "category": "material",
+          "price_id": "PRICE-APU-029-R007",
+          "unit": "PZA",
+          "mode": "consumption",
+          "consumption": "0.1",
+          "waste": "0",
+          "note": "Importación histórica *; sin validación de mercado. Origin Precios unitarios!G1002"
+        },
+        {
+          "id": "APU-029-R008",
+          "category": "labor",
+          "price_id": "PRICE-APU-029-R008",
+          "unit": "JOR",
+          "mode": "productivity",
+          "output_per_period": "10",
+          "note": "Importación histórica /; sin validación de mercado. Origin Precios unitarios!G1006"
+        }
+      ],
+      "allowances": [
+        {
+          "id": "APU-029-R009",
+          "base": "labor",
+          "rate": "0.03"
+        },
+        {
+          "id": "APU-029-R010",
+          "base": "labor",
+          "rate": "0.03"
+        }
+      ],
+      "indirect_eligible": true,
+      "finance_eligible": true,
+      "profit_eligible": true
+    }
+  ],
+  "commercial": {
+    "commercial_model": "standard_company",
+    "indirect_rate": "0",
+    "indirect_fixed": "0",
+    "finance_rate": "0",
+    "finance_fixed": "0",
+    "risk_fixed": "0",
+    "profit_mode": "markup",
+    "profit_rate": "0.40",
+    "commission_rate": "0",
+    "commission_basis": "profit_internal",
+    "vat": "0.16",
+    "protect_company_markup_after_commission": false
+  },
+  "regulatory_scope": {},
+  "responsible_approval": false,
+  "price_review_approved": false,
+  "estimate_stage": "preliminary",
+  "budget_basis": "gross",
+  "note": "QA-only: historical prices and consumptions, M02C deliberately pending, not an emission or production order."
+}

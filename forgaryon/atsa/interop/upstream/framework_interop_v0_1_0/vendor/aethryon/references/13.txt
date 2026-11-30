@@ -1,0 +1,606 @@
+RAUVIA · AETHRYON OS
+KERYTHION
+Strategic Capital Intelligence & Allocation Engine
+PLAYBOOK TÉCNICO OPERATIVO GENERAL
+OWN  ·  CAPACITY BEFORE PRICE
+BUILD  /  OWN  /  WAIT  /  HEDGE  /  REJECT
+Versión 1.1  ·  3 septiembre 2026
+Cómo usar este playbook
+Este documento es una especificación operativa: define contratos entre motores, fórmulas, dominios, controles y criterios de madurez.
+Las métricas 0–100 sirven para explicación y priorización. Las probabilidades provienen únicamente de modelos calibrados.
+Toda implementación debe conservar el evidence ledger, el versionado ex ante y la autorización final de OBSIDIUM.
+CONTROL DE USO
+Arquitectura de decisión y control; no constituye recomendación personalizada de inversión.
+0. Control doctrinal
+0.1 Definición
+KERYTHION es el motor de AETHRYON OS que identifica capacidades económicas que reciben capital, estima quién puede apropiarse de su valor, compara vehículos de exposición y decide dónde crea mayor utilidad ajustada por riesgo, liquidez e incertidumbre la siguiente unidad de capital.
+La pregunta canónica es:
+¿Dónde crea mayor valor estratégico la siguiente unidad de capital, dadas las capacidades emergentes, la exposición existente, la liquidez disponible y la incertidumbre?
+OWN incluye equity, deuda, infraestructura, private credit, reinversión interna, adquisición de capacidades y caja como optionalidad. KERYTHION no presupone que la respuesta sea comprar un valor cotizado.
+0.2 Principios no negociables
+CAPACITY BEFORE PRICE. Primero se demuestra capacidad, escasez, demanda y captura; después se analiza precio.
+Probabilidad antes que certeza. Todo pronóstico material se expresa como distribución, intervalo o escenario ponderado.
+Calidad no equivale a encaje. KQS mide calidad intrínseca; PFS mide contribución al portafolio.
+Score no equivale a probabilidad. CFS, CCI, VCE, TCI, KQS y PFS son índices explicativos.
+La decisión es marginal. Se evalúa la siguiente unidad de capital, no una etiqueta absoluta de “bueno/malo”.
+La espera es una posición. WAIT requiere valor económico de información u optionalidad, no ausencia de análisis.
+La liquidez es una restricción de supervivencia. Ninguna optimización puede consumir el colchón operativo.
+Toda tesis nace refutable. Sin condición observable de refutación, no existe una SCT aprobable.
+No doble conteo. Evidencia derivada de una misma fuente o causa se agrupa.
+Decisión humana responsable. OBSIDIUM autoriza; KERYTHION recomienda y documenta.
+0.3 Aplicabilidad general
+El marco está diseñado para organizaciones, inversionistas institucionales o individuales, fondos, family offices, unidades de negocio, proyectos y emprendimientos. “Capital” puede representar dinero, crédito, tiempo directivo, capacidad instalada, talento o derechos contractuales, siempre que la unidad y la función de utilidad se definan antes del análisis. Los parámetros de riesgo, liquidez, gobierno y moneda pertenecen al usuario implementador; ningún umbral ilustrativo es universal.
+0.4 Límite de precisión
+“90% preciso” sólo puede significar desempeño empírico definido antes de observar resultados. No significa confianza subjetiva ni porcentaje de documentos correctos. KERYTHION reportará calibración, discriminación, error, estabilidad y utilidad decisional por separado.
+1. Posición dentro de AETHRYON OS
+1.1 Contrato entre motores
+1.2 Frontera de responsabilidad
+KERYTHION consume, pero no reescribe silenciosamente, los estados de TESSARYON o ELYTHERION. Si detecta incoherencias devuelve una solicitud de revisión con evidencia contradictoria. NEXARYON calcula el valor de construir. KERYTHION compara ese valor con alternativas externas. OBSIDIUM decide y registra el rationale.
+1.3 Flujo canónico
+Evidencia → clustering causal → posterior estratégico → estado industrial → convergencia de capacidades → transmisión a cash flow → vehículo → posterior de retornos → riesgo/liquidez → MCV/EVSI → decisión OBSIDIUM → monitoreo/refutación.
+2. Unidad de análisis: Strategic Capital Thesis
+2.1 Esquema obligatorio
+Cada Strategic Capital Thesis (SCT) debe contener:
+2.2 Ejemplo abreviado
+Transformación: nearshoring manufacturero en México. Capacidad: suelo industrial electrificado y conectado. Bottleneck: interconexión eléctrica. Captura: ocupación → renta por m² → NOI → FCF. Vehículos: operador de parques, deuda de proyecto, desarrollo propio o caja. Refutación: durante dos trimestres, absorción neta < 50% del caso base y cancelaciones de CAPEX > 20%, sin evidencia compensatoria. Horizonte: 36 meses.
+3. Inputs, outputs y gobierno de datos
+3.1 Paquete de entrada
+StrategicState: hipótesis, causalidad, geografía, actores y horizonte.
+EvidenceState: fuente primaria/secundaria, fecha, extracto, dirección, dependencia y calidad.
+IndustrialState: p(S_t=i), duración en estado, matriz de transición y hazards de salida.
+CapabilityState: DAG, readiness, POC_H, tiempos, bottleneck probabilities.
+MarketState: precios, capitalización, yields, curva, spreads, volatilidad, correlaciones y liquidez.
+EntityState: estados financieros, segmentos, deuda, vencimientos, cobertura, CAPEX y gobierno.
+PortfolioState: posiciones, costos, impuestos, restricciones, pasivos, flujos y colchones.
+DecisionPolicy: aversión al riesgo, horizonte, límites, moneda base y autorizaciones.
+3.2 Salidas
+SCT versionada y evidence ledger.
+CFS, CCI, VCE, TCI, KQS y PFS con componentes y sensibilidad.
+Posteriores de hipótesis, estado, convergencia, cash flow y retorno.
+POC, hazards de competing risks y distribución de tiempo.
+Ranking de vehículos y restricciones de ejecutabilidad.
+VaR/Expected Shortfall, drawdown y stress tests.
+EVSI, valor de esperar, MCV y ruta de capital.
+Decisión, tamaño, staging, hedge, triggers y refutación.
+3.3 Calidad de datos
+Para cada variable x se almacena (valor, unidad, fecha_efectiva, fecha_observación, fuente, método, calidad, versión). No se imputan datos sin bandera. Las monedas se convierten con curva/FX fechado; magnitudes nominales y reales nunca se mezclan; los periodos se alinean antes de calcular tasas.
+4. Arquitectura K1–K7
+K1 — Capital Migration
+4.1 Objetivo
+Determinar si existe reasignación estructural y financiada, no sólo atención narrativa.
+4.2 CFS — Capital Flow Strength
+Sea z=(CAPEX, FIN, CON, BUD, MA, FDI, PER), cada componente en [0,1]:
+CFS = 100 × (0.20 CAPEX + 0.15 FIN + 0.20 CON + 0.15 BUD + 0.10 MA + 0.10 FDI + 0.10 PER)
+Donde FIN es financiamiento cerrado, CON contratos/backlog, BUD presupuesto comprometido, MA fusiones/adquisiciones, FDI inversión extranjera y PER persistencia.
+Normalización
+Para flujos positivos con cola larga se usa percentil robusto por cohorte:
+n(x)=clip[(log(1+x)-Q10)/(Q90-Q10),0,1].
+Para crecimiento se usa n(g)=sigmoid((g-m)/s), con mediana m y escala robusta s=1.4826×MAD. Persistencia:
+PER = 0.5·min(meses_activos/24,1) + 0.3·share_periodos_positivos + 0.2·diversidad_fuentes.
+No se agregan componentes con cobertura < 4/7; se reporta CFS=NA. Con 4–6 componentes, los pesos se renormalizan y la cobertura aparece junto al índice.
+4.3 Ejemplo CFS
+Entradas: CAPEX .80, FIN .65, CON .90, BUD .70, MA .30, FDI .75, PER .60.
+CFS=100×(.16+.0975+.18+.105+.03+.075+.06)=70.75.
+Lectura: evidencia fuerte de migración, pero no probabilidad de éxito de 70.75%.
+K2 — Capability Ownership
+4.4 CCI — Capability Capture Index
+CCI = 100 × (0.25 CTRL + 0.20 CRIT + 0.20 BAR + 0.15 POS + 0.10 SCAR + 0.10 NONREP)
+Todos los componentes están en [0,1]. CTRL mide derechos/control efectivo; CRIT, contribución causal al sistema; BAR, barreras; POS, posición contractual/geográfica; SCAR, escasez; NONREP, dificultad de replicación. Si se dispone de replicabilidad R, NONREP=1-R.
+Control se descompone como CTRL=.35 propiedad+.25 contratos+.20 permisos+.20 acceso, evitando confundir participación sectorial con dominio de capacidad.
+4.5 Ejemplo CCI
+(.85,.90,.75,.80,.70,.60) produce CCI=79.75. Un actor con narrativa alta y CTRL=.20 no puede superar 80 aun si las demás dimensiones fueran 1; la debilidad queda visible.
+K3 — Economic Capture
+4.6 Transmisión a cash flow
+Para actor i, capacidad k, escenario s y periodo t:
+ΔRev_i,s,t = Σ_k Exposure_i,k × Demand_k,s,t × Share_i,k,s,t × Price_i,k,s,t
+ΔEBITDA = ΔRev×ContributionMargin − ΔOPEX_fixed − ΔOPEX_variable
+ΔFCF = ΔEBITDA(1−Tax) − ΔWorkingCapital − ΔMaintenanceCAPEX − ΔGrowthCAPEX + ΔSubsidies
+En forma reducida, ΔCF_i,s,t = Σ_k β_i,k η_i,k ΔD_k,s,t − ΔCost_i,t − ΔCAPEX_i,t, donde β es exposición económica y η eficiencia de conversión. β y η se estiman por segmentos, contratos y datos históricos; no por lenguaje promocional.
+El valor fundamental por escenario es:
+EV_i,s = Σ_t FCF_i,s,t/(1+WACC_i,s,t)^t + TV_i,s/(1+WACC_i,s,T)^T.
+Para deuda se reemplaza por flujos contractuales ajustados por default, recuperación, prepago y costos.
+4.7 VCE — Value Capture Efficiency
+VCE=100×(.20 ROIC+.20 FCF+.15 MARGIN+.15 PRICING+.15 BALANCE+.15 REINVEST).
+Normalizaciones recomendadas:
+ROIC_n=sigmoid((ROIC−WACC)/0.05).
+FCF_n=percentil_robusto(FCF/EV) por industria.
+MARGIN_n=0.5 percentil(margen)+0.5 percentil(estabilidad_margen).
+PRICING_n combina pass-through, churn y elasticidad con evidencia.
+BALANCE_n combina deuda neta/EBITDA, cobertura y calendario.
+REINVEST_n=sigmoid((ROIIC−WACC)/0.05)×runway.
+4.8 Ejemplo de cash flow y VCE
+Demanda incremental 100 unidades, exposición .70, share .20 y precio 10 producen ΔRev=140. Con margen de contribución 40%, OPEX fijo 10, impuesto 25%, ΔWC 3 y CAPEX 12: ΔFCF=(56−10)×.75−3−12=19.5. Si los componentes VCE son (.75,.70,.65,.80,.60,.70), VCE=70.25.
+K4 — Vehicle Engine
+4.9 Universo y filtros
+Vehículos: equity directo, ETF/fondo, deuda pública, deuda privada, crédito estructurado, REIT/FIBRA, infraestructura, private equity, adquisición/BUILD y caja. Todo vehículo pasa por filtros de acceso, ticket, custodia, liquidez, impuestos, transparencia, divisa, duración, seniority y gobernanza.
+4.10 Economía comparativa
+Para vehículo v:
+NetPayoff_v,s = GrossPayoff_v,s − Fees_v − Taxes_v − Slippage_v − IlliquidityCost_v − FXCost_v.
+VehicleUtility_v = E[NetPayoff_v] − λ·ES_α(v) − γ·Illiquidity_v − κ·Complexity_v.
+Los parámetros λ, γ y κ pertenecen a la política del decisor; no se calibran para hacer ganar al vehículo preferido. El engine conserva las unidades monetarias o de retorno; no suma puntos heterogéneos.
+4.11 Regla de selección
+Se descarta cualquier vehículo que viole hard constraints. Entre los factibles se conserva una frontera de utilidad, liquidez y optionalidad. No se fuerza un ganador si las diferencias están dentro del error de modelo.
+K5 — Timing & Optionality
+4.12 TCI — Timing & Convexity Index
+TCI=100×(.25 WINDOW+.20 CATALYST+.20 ASYM+.15 LIQOPT+.10 STAGE+.10 REVERS).
+WINDOW puede modelarse como exp(−(x−μ)²/(2σ²)), donde x es tiempo estimado a materialización, μ el punto de entrada deseado y σ la tolerancia. CATALYST mide hitos fechados; ASYM convexidad; LIQOPT capacidad de ajustar; STAGE posibilidad de escalonar; REVERS reversibilidad.
+4.13 Real options
+Valor expandido:
+ExpandedNPV = StaticNPV + Option_delay + Option_expand + Option_abandon + Option_switch − InteractionAdjustment.
+Para una opción de demora binomial de un periodo:
+q=((1+r)−d)/(u−d) y Option_delay=[q·max(Vu−I,0)+(1−q)·max(Vd−I,0)]/(1+r).
+No se suman opciones independientes cuando compiten por el mismo activo; se modela el árbol conjunto o se descuenta interacción.
+4.14 EVSI
+Para acciones a∈A, estado θ y señal futura Y:
+EU_now=max_a E_θ[U(a,θ)].
+EU_after=E_Y[max_a E_θ[U(a,θ)|Y]].
+EVSI=EU_after−EU_now−Cost(Y)−DelayCost.
+WAIT es elegible si EVSI>0, la opción sobrevive hasta la fecha de señal y esperar no viola una ventana irreversible. EVSI no se compara con “valor de actuar” como magnitudes incompatibles: se compara la política óptima con y sin información.
+4.15 Ejemplo EVSI
+Acciones OWN o WAIT; estados éxito/fracaso con prior .55/.45. OWN paga +30/−25; no actuar paga 0. EU_now=max(.55×30−.45×25,0)=5.25. Una prueba de costo 1 acierta 80%. Integrando sus dos resultados, la política condicional vale 9.10; delay cost .50. EVSI=9.10−5.25−1−.50=2.35: esperar la señal tiene valor.
+K6 — Portfolio Fit
+4.16 PFS — Portfolio Fit Score
+PFS=100×(.25 DIV+.20 GAP+.15 LIQ+.15 CONC+.10 GEO+.10 FACTOR+.05 TAX).
+DIV usa reducción marginal de riesgo; GAP cubre una capacidad ausente; LIQ mejora liquidez; CONC premia reducción de concentración; GEO y FACTOR reducen exposiciones comunes; TAX captura eficiencia neta. Cada componente se mide contra el portafolio actual, no en aislamiento.
+Ejemplo: KQS=88 y PFS=24 implica oportunidad buena pero redundante; la salida puede ser WAIT/REJECT para capital nuevo sin negar la tesis.
+4.17 Riesgo marginal
+Con covarianza Σ y pesos w, la contribución marginal a volatilidad es:
+MRC_i=(Σw)_i / sqrt(w'Σw); CRC_i=w_i·MRC_i.
+Se usa como diagnóstico, no como sustituto de Expected Shortfall o escenarios estructurales.
+K7 — Capital Allocation
+4.18 KQS — Kerythion Quality Score
+Sea s=(CFS,CCI,VCE,TCI)/100 y pesos (0.20,0.30,0.30,0.20):
+KQS=100×Π_j max(s_j,ε)^{w_j}, con ε=.01 sólo para estabilidad numérica y bandera crítica si cualquier s_j<.25.
+Con CFS=70.75, CCI=79.75, VCE=70.25 y TCI=65:
+KQS≈71.9.
+KQS ordena calidad; jamás se interpreta como P(éxito)=.719. Los pesos iniciales son hipótesis sujetas a validación y monotonicidad.
+4.19 Expected Shortfall / CVaR
+Sea L(w,ξ)=−w'R(ξ) la pérdida. Para α∈{.95,.975,.99}:
+ES_α(w)=min_ζ [ζ + 1/(1−α)·E(max(L−ζ,0))].
+Con N escenarios equiprobables:
+min_ζ ζ + [1/((1−α)N)] Σ_n u_n, sujeto a u_n≥L_n−ζ, u_n≥0.
+Reportar ES en porcentaje y moneda, horizonte y método. No mezclar ES diario con cash flows anuales.
+4.20 Black–Litterman como interfaz
+El prior de equilibrio es π=δΣw_mkt. Las vistas estratégicas se expresan como Pμ=Q+ε, ε~N(0,Ω).
+Posterior:
+μ_BL=[(τΣ)^{-1}+P'Ω^{-1}P]^{-1}[(τΣ)^{-1}π+P'Ω^{-1}Q].
+NOX aumenta incertidumbre, no resta retorno dos veces:
+Ω_j=Ω_base,j × (1+κ_NOX·NOX_j) / max(EvidenceIndependence_j,ε).
+Las vistas deben mapear cash flow a retorno esperado neto, indicar horizonte y ser comparables con π. BL es interfaz con el mercado, no prueba de que AETHRYON “sabe más”.
+4.21 Optimización robusta
+Problema base:
+max_w μ' w − λ ES_α(w) − c'|w−w0| − γ Conc(w) − ψ Gap(w)
+sujeto a 1'w=1, límites por activo/tema/geografía/vehículo, liquidez, turnover, moneda, deuda y LSR.
+Versión robusta:
+max_w min_{θ∈U} U(w,θ).
+Un conjunto elipsoidal de medias U_μ={μ̂+A u: ||u||₂≤ρ} produce el término conservador μ̂'w−ρ||A'w||₂. Para escenarios discretos se maximiza la utilidad mínima o una combinación η·E[U]+(1−η)·min U.
+4.22 MCV — Marginal Capital Value
+Para incremento δ_i:
+MCV_i=[U(w+δe_i)−U(w)]/δ.
+La versión completa incorpora fondeo: si la asignación se toma de caja o de j, usar w+δe_i−δe_j. MCV se reporta en utilidad por unidad marginal y se descompone:
+MCV = Δretorno − λΔES − costos − Δconcentración − Δbrecha + Δopcionalidad.
+Ejemplo por 1,000 unidades monetarias: retorno esperado +120, penalización ES −55, costos −8, concentración −20, cierre de brecha +25, optionalidad +5. MCV monetario=67; MCV unitario=.067. Si la alternativa B genera .081 bajo las mismas convenciones, B recibe la siguiente unidad marginal.
+5. Motor probabilístico
+5.1 Actualización bayesiana de hipótesis
+Para hipótesis H y clusters de evidencia c:
+logit P(H|E)=logit P(H)+Σ_c ρ_c·log BF_c.
+BF_c=P(E_c|H)/P(E_c|¬H). El temperamento ρ_c∈[0,1] evita sobreconfianza:
+ρ_c=SQS_c×Independence_c×Freshness_c×Directness_c×(1−NOX_c).
+SQS aquí significa calidad de fuente del evidence ledger, no KQS. Los Bayes factors se acotan inicialmente a [1/10,10] salvo fuentes pre-registradas y auditadas.
+5.2 Evidence clustering
+Dos registros pertenecen al mismo cluster si comparten evento causal, documento originador, cita o dependencia informativa. Se construye un grafo de provenance; componentes conectados se agrupan. Dentro de cluster, una regla conservadora es:
+log BF_cluster = sign(m)·max_i |ρ_i log BF_i| + λ_corr·Σ_rest ρ_i log BF_i, con λ_corr∈[0,.25].
+Si no puede demostrarse independencia, λ_corr=0. La dirección m se obtiene por mediana ponderada. Se conservan contradicciones; no se promedian hasta desaparecer.
+5.3 Pseudocódigo bayesiano
+posterior_log_odds = logit(prior)
+clusters = causal_cluster(evidence, provenance_graph)
+for cluster in clusters:
+    validate_dates_units_sources(cluster)
+    rho = source_quality * independence * freshness * directness * (1-NOX)
+    cluster_llr = conservative_cluster_likelihood_ratio(cluster, rho)
+    posterior_log_odds += cluster_llr
+posterior = logistic(posterior_log_odds)
+return posterior, sensitivity_by_cluster, contradictions
+6. TESSARYON: Hidden Semi-Markov Multi-State Model
+6.1 Estados
+Estados ilustrativos E1–E9: señal, validación, compromiso, financiamiento, construcción, despliegue, operación, escala y madurez. Deben definirse con criterios observables por dominio. Se añaden estados terminales ABANDONO y, si aplica, SUSTITUCIÓN.
+6.2 Especificación
+S_t es estado latente; Y_t observaciones; D duración. Parámetros:
+prior inicial π_i=P(S_1=i);
+transición a_ij(x)=P(S_next=j|S_current=i,X=x), incluyendo avance, regresión y salto;
+duración g_i(d|x), por ejemplo Weibull discreta o lognormal;
+emisión b_i(y)=P(Y_t=y|S_t=i) para contratos, CAPEX, permisos, producción y empleo.
+Probabilidad de un segmento del estado i entre t−d+1 y t:
+α_t(i)=Σ_{j≠i}Σ_d α_{t−d}(j)·a_ji·g_i(d)·Π_{r=t−d+1}^t b_i(y_r).
+Se normaliza en log-space con log-sum-exp. El modelo entrega filtrado P(S_t|Y_1:t), suavizado P(S_t|Y_1:T) y forecast P(S_{t+h}|Y_1:t).
+6.3 Competing risks
+Para causas k∈{regulatoria, financiera, técnica, demanda, geopolítica, ejecución}:
+h_k(t|x)=h_0k(t) exp(x'β_k).
+S(t)=exp[−∫_0^t Σ_k h_k(u)du].
+Incidencia acumulada de causa k:
+CIF_k(t)=∫_0^t S(u−)h_k(u)du.
+No interpretar 1−S(t) como probabilidad de una causa particular. La suma de CIF coincide con la probabilidad acumulada de cualquier salida bajo supuestos consistentes.
+6.4 Entrenamiento y fallback
+Con suficientes secuencias se estima por máxima verosimilitud/Bayes jerárquico y regularización. Con muestra escasa se usan priors de expertos pre-registrados y pooling parcial por clase; el output se etiqueta experimental. Un HMM simple sirve de benchmark. El HSMM sólo se conserva si mejora log loss fuera de muestra, calibración y utilidad operacional.
+7. ELYTHERION: Bayesian Capability Network
+7.1 Grafo
+El sistema es un DAG con capacidades C_j, dependencias, facilitadores y bloqueos. Cada nodo puede ser binario, ordinal o continuo. La factorización es:
+P(C_1,…,C_n|E)=Π_j P(C_j|Parents(C_j),E).
+No se permite una arista sin mecanismo causal documentado. Los ciclos operativos se rompen por tiempo (C_j,t → C_k,t+1) o se modelan dinámicamente.
+7.2 POC — Probability of Convergence
+Defina convergencia como cumplimiento de un conjunto mínimo M antes de H:
+POC_H=P(∀j∈M: T_j≤H y restricciones sistémicas satisfechas | E).
+Se estima analíticamente en redes pequeñas o por Monte Carlo:
+POC_H≈(1/N)Σ_n I(converge_n by H).
+La incertidumbre Monte Carlo se reporta: SE=sqrt(POC(1−POC)/N); elegir N para que el intervalo 95% tenga semiancho ≤1 punto porcentual, salvo costo prohibitivo.
+7.3 Bottleneck Probability
+BP_j=P(T_j=max_{k∈M}T_k | convergencia factible).
+Si existe no-convergencia, reportarla como categoría separada; no renormalizarla fuera sin avisar. Sensibilidad: variar distribuciones de nodos y dependencias, no sólo medias.
+7.4 Ejemplo POC
+En 100,000 simulaciones: 74,100 convergen antes de 36 meses, 15,900 fallan y 10,000 exceden el horizonte. POC_36=.741, SE≈.00139, IC Monte Carlo ≈[.738,.744]. Entre convergentes, energía es último nodo 38%, transformadores 27%, agua 14%, talento 9%, suelo 7% y otros 5%.
+8. Influence diagram y motor decisional
+8.1 Nodos
+Chance: hipótesis, estado industrial, capacidades, mercado, default, liquidez.
+Decision: BUILD, OWN, WAIT, HEDGE, REJECT; vehículo, tamaño, fecha y hedge.
+Utility: riqueza neta, supervivencia, drawdown, liquidez, control y opciones futuras.
+Una decisión no puede influir causalmente en información observada antes de ella. El diagrama impide leakage y aclara qué información estará disponible en cada fecha.
+8.2 Utilidad
+Una forma operativa:
+U(W,L,D,O)=E[ΔW]−λ ES_α−γ IlliquidityPenalty−χ DrawdownPenalty+ω StrategicOptionValue.
+Los coeficientes se fijan mediante decisiones de referencia: pares de resultados donde el decisor declara indiferencia. Se revisan anualmente, no por tesis.
+8.3 Regla BUILD / OWN / WAIT / HEDGE / REJECT
+BUILD: utilidad robusta de construir supera a todos los vehículos por margen > error de modelo; capacidad interna financiable y LSR postdecisión cumple.
+OWN: un vehículo factible tiene MCV positivo, superior a alternativas y no viola límites.
+WAIT: EVSI>0 o valor de demora>acción inmediata, con triggers y fecha de expiración.
+HEDGE: exposición estratégica se conserva, pero un riesgo identificable tiene hedge con costo < reducción de pérdida esperada/cola.
+REJECT: utilidad robusta no positiva, hard constraint violado, tesis no falsable, evidencia insuficiente persistente o vehículo no ejecutable.
+Empates dentro del error de modelo se resuelven a favor de mayor liquidez y reversibilidad.
+9. Crédito, deuda privada y plataformas de inversión
+9.1 Variables mínimas
+EAD exposición al default; PD probabilidad de default por horizonte; LGD pérdida dado default; RR recuperación; DSCR cobertura del servicio; LTV préstamo/valor; LTC préstamo/costo; duración; seniority; garantías; concentración de desarrollador/proyecto; iliquidez; atraso; waterfall y covenants.
+EL=PD×LGD×EAD.
+Retorno neto esperado simplificado:
+E[R_debt]=(1−PD)·Yield_net − PD·LGD − Fees − LiquidityPremiumRequired.
+En escenarios de default se modelan tiempos de recuperación y costos legales, no sólo haircut instantáneo.
+9.2 Reglas de admisión
+Valores iniciales prudenciales, sujetos a datos y política:
+LTV objetivo ≤65%; 65–75% requiere mitigantes; >75% REJECT salvo garantía excepcional documentada.
+DSCR estabilizado ≥1.30x; 1.15–1.30x sólo con reserva/covenant; <1.15x REJECT.
+Exposición por desarrollador ≤10% del capital invertible; por proyecto ≤5%; excepciones OBSIDIUM.
+Sin claridad de seniority, garantía, waterfall o uso de recursos: REJECT.
+PD/LGD deben incluir ciclo adverso, retraso y recuperación ilíquida.
+No usar tasa prometida como retorno esperado.
+9.3 Política parametrizable de distribución de flujos
+Para cualquier fuente de deuda o inversión ilíquida, defina r∈[0,1] como proporción del flujo neto realizado destinada a alternativas externas y 1−r como proporción retenida o reinvertida:
+Transferencia_t = r_t × FlujoNetoRealizado_t.
+r_t se determina mediante optimización marginal y gobierno, no mediante un porcentaje universal. Debe considerar MCV de reinversión y alternativas, LSR posterior, concentración, impuestos, costos de traslado, capacidad de originación y riesgo de crédito. Una política institucional puede fijar bandas —por ejemplo, retención mínima y transferencia máxima— y permitir excepciones autorizadas.
+El principal recuperado se evalúa separadamente de intereses o distribuciones. Ningún traslado se calcula sobre rendimientos devengados no cobrados. Si el importe es menor que el costo mínimo eficiente de ejecución, se acumula hasta alcanzar el umbral definido por la organización.
+9.4 Ejemplo crédito
+EAD=10,000; PD anual 6%; RR=55%, por lo tanto LGD=45%. EL=.06×.45×10,000=270. Yield neto contractual 13% (=1,300): retorno esperado antes de prima de iliquidez ≈.94×1,300−270=952, 9.52%. Si prima mínima por iliquidez/costo operativo es 3%, retorno económico ajustado≈6.52%. Debe compararse con alternativas de duración/riesgo semejante.
+10. Capital routing y Liquidity Survival Ratio
+10.1 Definición LSR
+LSR_H = LiquidResources_H / StressedNetOutflows_H.
+LiquidResources sólo incluye efectivo y activos realizables dentro de H después de haircuts y costos. StressedNetOutflows incluye operación, deuda, impuestos, compromisos irrevocables y obligaciones del decisor definidas por política.
+Haircuts ilustrativos: caja 0%; instrumentos soberanos de corto plazo 1%; fondo líquido 10–20%; equity individual 25–40%; deuda privada 70–100% según mercado de salida. No contar líneas no comprometidas.
+10.2 Umbrales iniciales
+LSR_12m ≥1.25: verde.
+1.00–1.25: ámbar; sólo inversiones reversibles y pequeñas.
+<1.00: rojo; prohibido BUILD/OWN ilíquido, prioridad caja/HEDGE/REJECT.
+Para una organización temprana se recomienda además una reserva operativa de 6–12 meses separada del capital asignable. Para otros usuarios, el horizonte se calibra con ciclo de cobro, obligaciones, acceso comprometido a liquidez y stress histórico.
+10.3 Waterfall de capital
+Cubrir obligaciones vencidas, impuestos y reservas.
+Restaurar LSR mínimo bajo stress.
+Financiar compromisos existentes con MCV positivo.
+Comparar BUILD, OWN, deuda y caja con la misma función de utilidad.
+Asignar en tramos; recalcular MCV tras cada tramo.
+Mantener reserva de optionalidad.
+10.4 Algoritmo de routing
+validate portfolio, liabilities, liquidity and evidence
+if LSR_post(any candidate) < policy_floor:
+    route capital to liquidity / liability reduction
+else:
+    for candidate in BUILD, OWN vehicles, debt, cash:
+        simulate joint scenarios
+        compute net payoff, ES, liquidity, options, PFS and MCV
+        stress parameters over uncertainty set
+        reject infeasible candidates
+    choose highest robust positive MCV
+    size only until next constraint or MCV crossover
+    if information policy dominates: WAIT
+    if retained exposure plus protection dominates: HEDGE
+record decision, alternatives, model version and refutation triggers
+11. Ejemplo integrado
+11.1 Datos
+SCT: capacidad industrial electrificada para nearshoring, H=36 meses. Posterior estratégico .72. TESSARYON: E4 .18, E5 .63, E6 .19. ELYTHERION: POC_36=.74; no convergencia .16; >36m .10. CFS=70.75, CCI=79.75, VCE=70.25, TCI=65, KQS≈71.9. Portafolio ya tiene alta exposición a México cíclico; PFS del equity directo=42, deuda senior=67, BUILD interno=58.
+Escenarios del equity: bear −35% (.20), base +8% (.45), bull +27% (.25), breakthrough +55% (.10). E[R]=−7+3.6+6.75+5.5=8.85%. A 95%, con distribución discreta, la cola está dominada por −35%; ES_95≈35% (sujeto a granularidad).
+11.2 Vehículos
+Equity: retorno 8.85%, alta liquidez, ES 35%, PFS 42. Deuda senior: retorno ajustado 7.2%, baja liquidez, pérdida stress 18%, PFS 67. BUILD: NPV escenario-ponderado 140,000 unidades monetarias, opción de abandono 25,000, capital requerido 500,000 y alto consumo de LSR.
+Con LSR predecisión 1.34, BUILD reduce LSR a .92 y falla hard constraint. Equity aporta MCV .031 por unidad por concentración. Deuda aporta .044 pero es ilíquida. Esperar un permiso de interconexión en 90 días tiene EVSI .012 por unidad y delay cost incluido. Resultado: WAIT con una reserva de capital, o OWN deuda en tramo pequeño si LSR postdecisión ≥1.25. BUILD queda no factible, no “malo”.
+11.3 Registro OBSIDIUM
+Decisión: WAIT 90 días. Trigger positivo: permiso y contrato vinculante. Trigger negativo: cancelación de CAPEX o LSR<1.20. Presupuesto de información: ≤2,000 unidades monetarias. Posición provisional: efectivo o instrumento soberano de corto plazo. Fecha de expiración: 90 días; después recalcular, no renovar automáticamente.
+12. Anti-alucinación y refutación
+12.1 Evidence firewall
+Toda afirmación material se clasifica:
+OBSERVED: fuente verificable y fechada.
+DERIVED: cálculo reproducible desde observed.
+ESTIMATED: modelo o imputación con intervalo.
+ASSUMED: supuesto de escenario.
+UNKNOWN: dato no disponible.
+Está prohibido presentar DERIVED/ESTIMATED/ASSUMED como OBSERVED. Una cita no valida la inferencia; sólo el dato que soporta.
+12.2 Reglas anti-alucinación
+Fuente primaria preferida; secundaria sólo con provenance.
+Nunca inventar precio, contrato, permiso, fecha, tasa o estado financiero.
+Toda cifra lleva unidad, fecha y denominador.
+Conflictos se preservan y elevan NOX.
+Ausencia de evidencia no equivale a evidencia de ausencia.
+No extrapolar una empresa desde crecimiento sectorial sin β y η.
+No usar un score como probabilidad.
+No usar lenguaje causal si sólo existe correlación.
+No ejecutar si variables críticas están UNKNOWN y pueden cambiar la decisión.
+El modelo debe poder responder “insuficiente información”.
+12.3 Condiciones de refutación
+Cada SCT define al menos:
+mecanismo roto: vínculo causal clave deja de operar;
+umbral: métrica y nivel;
+persistencia: número de periodos;
+fuente: cómo se observará;
+acción: reducir, cubrir, salir o revisar;
+contraprueba: dato que impediría falsa refutación.
+Ejemplo: “Refutar captura si margen incremental <5% durante dos trimestres y backlog convertido <60% del caso base, salvo disrupción temporal documentada con recuperación contratada dentro de seis meses.”
+13. Calibration Lab
+13.1 Registro ex ante
+Antes del resultado se congela: timestamp, universo, información disponible, modelo, features, prior, posterior, escenario, decisión, tamaño, benchmark, horizonte y evento verificable. No se permite editar; las correcciones crean versión nueva.
+13.2 Métricas probabilísticas
+Para evento binario y_t∈{0,1} y probabilidad p_t:
+Brier=(1/N)Σ(p_t−y_t)².
+LogLoss=−(1/N)Σ[y_t log p_t+(1−y_t)log(1−p_t)], con p truncada sólo numéricamente a [10⁻⁶,1−10⁻⁶]. Menor es mejor.
+Para múltiples estados: Brier_multi=(1/N)Σ_tΣ_k(p_tk−1[y_t=k])²; log loss usa −log p_t,y.
+No existe umbral universal de “bueno”. Se compara con base rate, mercado, modelo simple y versión anterior.
+13.3 Calibración y discriminación
+Reliability diagram con bins adaptativos y número de casos.
+Calibration intercept ideal 0 y slope ideal 1.
+ECE sólo como complemento; reportar incertidumbre.
+ROC-AUC/PR-AUC para discriminación, nunca como calibración.
+Interval coverage: proporción observada dentro de intervalos 50/80/95%.
+PIT/rank histograms para distribuciones continuas.
+13.4 Validación fuera de muestra
+Usar splits temporales walk-forward: entrenar hasta t, validar t+1…t+h; expandir o rodar ventana. Embargo/purge entre entrenamiento y prueba cuando etiquetas se solapan. Features y normalizaciones se ajustan únicamente con datos del training fold. Se mantiene un holdout final no tocado.
+Benchmarks mínimos:
+Base rate por cohorte.
+Random walk/no-change para estado.
+HMM sin duración contra HSMM.
+Mercado/prior sin vistas contra BL.
+Portafolio actual/no-trade contra optimizador.
+13.5 Backtest decisional
+Incluye costos, impuestos, slippage, disponibilidad histórica real, survivorship bias, delistings, límites de liquidez y delays. Se mide utilidad neta, ES realizado, drawdown, turnover, hit rate de refutación y regret contra la mejor acción disponible ex post; no sólo retorno.
+13.6 Detección de drift
+Monitorear PSI/KL o Wasserstein en features, cambio de base rates, error por cohorte y residuals. Un drift material dispara recalibración o degradación a WAIT. No actualizar pesos en respuesta a una sola pérdida.
+14. Criterios de madurez
+“Aceptable” debe fijarse ex ante por familia. Gate inicial sugerido para avanzar M3→M4: Brier Skill Score >0 contra base rate con intervalo bootstrap que no sea claramente negativo; slope 0.8–1.2 e intercept −0.2–0.2; cobertura 80% entre 75–85%; ninguna violación LSR; utilidad neta no inferior al benchmark después de costos. Estos rangos son provisionales y requieren tamaño muestral.
+14.1 Kill switches
+Violación o cálculo no confiable de LSR.
+Datos críticos obsoletos o provenance roto.
+Drift severo y error fuera de tolerancia.
+Tres decisiones consecutivas con pérdida por el mismo supuesto no revisado.
+Diferencia entre ejecución y modelo superior al límite de slippage.
+Falla de reconciliación de posiciones, deuda o efectivo.
+15. Operación recurrente
+15.1 Cadencias
+Diaria/semanal: evidencia, precios, liquidez, breaches y refutaciones.
+Mensual: capital routing, deuda privada, PFS, límites y MCV.
+Trimestral: cash-flow bridge, estados TESSARYON, POC y escenarios.
+Semestral: calibración, drift, benchmarks y pesos de índices.
+Anual: utilidad, restricciones, apetito de riesgo y madurez.
+15.2 Checklist de aprobación
+[ ] SCT falsable y versionada
+[ ] evidencia agrupada causalmente y fechada
+[ ] posterior con prior y sensibilidad
+[ ] TESSARYON entrega distribución, no etiqueta única
+[ ] ELYTHERION entrega POC, tiempos y bottlenecks
+[ ] transmisión a FCF/deuda reproducible
+[ ] vehículo ejecutable y neto de costos/impuestos
+[ ] KQS separado de probabilidad y PFS
+[ ] ES, stress, robustez y LSR calculados
+[ ] EVSI/real options evaluados
+[ ] MCV comparado con BUILD, OWN, deuda y caja
+[ ] refutación, triggers, tamaño y fecha definidos
+[ ] OBSIDIUM aprueba o registra excepción
+15.3 Pseudocódigo end-to-end
+function KERYTHION(SCT, portfolio, policy):
+    assert falsifiable(SCT) and versioned(SCT)
+    E = validate_and_cluster(SCT.evidence)
+    pH = bayesian_update(SCT.prior, E, NOX)
+    state = TESSARYON_HSMM(E, covariates)
+    capability = ELYTHERION_BCN(state, E)
+    cashflows = economic_transmission(pH, state, capability, entities)
+    vehicles = screen_and_value(cashflows, market, access, taxes)
+    scores = compute_CFS_CCI_VCE_TCI_KQS()
+    for v in vehicles + [BUILD, CASH]:
+        joint = simulate_joint_scenarios(v, portfolio)
+        risk = expected_shortfall_and_stress(joint)
+        fit = compute_PFS(v, portfolio)
+        robust_utility = worst_case_utility(joint, policy.uncertainty_set)
+        lsr = liquidity_survival_ratio(portfolio + v)
+        mcv = marginal_capital_value(v, funding_source)
+        if hard_constraint_failed(v, lsr): reject(v)
+    evsi = expected_value_of_sample_information(pending_signals)
+    action = influence_diagram_policy(vehicles, BUILD, WAIT, HEDGE, REJECT)
+    return decision_packet(action, size, triggers, refutation, audit_trail)
+16. Diccionario de símbolos
+17. Supuestos y límites
+Los modelos dependen de estabilidad parcial entre cohortes; cambios de régimen reducen transferibilidad.
+Las dependencias entre capacidades, mercado y crédito requieren simulación conjunta; sumar probabilidades marginales es inválido.
+Los índices 0–100 son instrumentos de gobernanza y explicación, no estimadores naturales.
+El BL normal presupone aproximaciones gaussianas; colas y asimetrías se conservan en escenarios/ES.
+Expected Shortfall depende de calidad y número de escenarios; stress tests no probabilísticos siguen siendo obligatorios.
+Real options exige derechos y capacidad real de esperar, expandir o abandonar.
+La iliquidez de private credit impide inferir valor diario preciso.
+Este playbook es una arquitectura general de decisión y control; no constituye recomendación de inversión ni sustituye revisión legal, fiscal, financiera o crediticia aplicable al usuario.
+18. Referencias metodológicas
+Black, F. y Litterman, R. (1992). Global Portfolio Optimization. Financial Analysts Journal, 48(5), 28–43. DOI: 10.2469/faj.v48.n5.28.
+Rockafellar, R. T. y Uryasev, S. (2000). Optimization of Conditional Value-at-Risk. Journal of Risk, 2(3), 21–41.
+Yu, S.-Z. (2010). Hidden Semi-Markov Models. Artificial Intelligence, 174(2), 215–243. DOI: 10.1016/j.artint.2009.11.011.
+Brier, G. W. (1950). Verification of Forecasts Expressed in Terms of Probability. Monthly Weather Review, 78(1), 1–3.
+Sanders, F. (1967). The Verification of Probability Forecasts. Journal of Applied Meteorology, 6(5), 756–761.
+19. Dictamen de diseño
+KERYTHION puede llevar a AETHRYON al siguiente nivel si opera como capa probabilística y de decisión con validación empírica. No debe presentarse todavía como un sistema “90% preciso”. Su avance depende de evidencia prospectiva, calibración fuera de muestra, límites de liquidez y comparación consistente entre BUILD, OWN, WAIT, HEDGE y REJECT.
+La arquitectura final preserva la intuición original —poseer capacidades antes de que su valor sea plenamente reconocido— y elimina sus fallas más peligrosas: score-as-probability, doble conteo de evidencia, optimización frágil, confusión entre calidad y encaje, y asignación sin supervivencia de liquidez.
+Motor
+Pregunta
+Entrega a KERYTHION / límite
+AETHRYON
+¿Qué está cambiando?
+Hipótesis estratégica, actores, transmisión y horizonte; no asigna capital.
+VAELKOR
+¿Quién gana o pierde poder?
+Dependencias, control, coerción, sustitución y riesgo geopolítico.
+ORYON
+¿Qué tan profunda y madura es la señal?
+Profundidad, persistencia y fase narrativa/estructural.
+VYRA
+¿Qué evidencia verificable existe?
+Registros, fuentes, fechas, provenance y calidad.
+NOX
+¿Qué ignoramos o puede engañarnos?
+Incertidumbre, contradicciones, fragilidad y riesgo de modelo; modifica confianza.
+TESSARYON
+¿Qué estado de materialización existe?
+Distribución de estados y transiciones HSMM; no elige activos.
+ELYTHERION
+¿Qué capacidades deben converger?
+Red bayesiana, POC, tiempos, dependencias y bottlenecks.
+NEXARYON
+¿Qué debemos construir?
+Economía de BUILD y opciones estratégicas internas.
+KERYTHION
+¿Qué debemos poseer, financiar, esperar o cubrir?
+Distribuciones económicas, vehículos, asignación y MCV.
+OBSIDIUM
+¿Qué decisión ejecutiva tomamos?
+Aprueba BUILD / OWN / WAIT / HEDGE / REJECT y excepciones.
+Campo
+Tipo / dominio
+Regla
+sct_id
+cadena única
+Inmutable y versionada.
+Transformación
+proposición falsable
+Actor, mecanismo, geografía y horizonte.
+Capacidad
+nodo ELYTHERION
+Debe ser observable o medible indirectamente.
+Bottleneck
+distribución categórica
+Probabilidades suman 1.
+Mecanismo de captura
+grafo causal
+Demanda → volumen/precio → margen → FCF.
+Actor / vehículo
+entidad y clase
+Separar operador económico de instrumento.
+Horizonte H
+meses
+3–120; justificar fuera de rango.
+Priors
+probabilidades/distribuciones
+Fechados y con cohorte de referencia.
+Evidencia
+clusters
+Provenance, independencia, vigencia y dirección.
+Escenarios
+conjunto exhaustivo
+Probabilidades suman 1 ± 10⁻⁶.
+Refutación
+regla observable
+Umbral, ventana, fuente y acción.
+Liquidez
+días/meses
+Incluye obligaciones operativas, financieras y del decisor.
+Decisión
+categoría
+BUILD / OWN / WAIT / HEDGE / REJECT.
+Nivel
+Estado
+Requisitos de salida
+M0
+Conceptual
+Ontología, decisiones, fórmulas y data contracts definidos; no se usa capital.
+M1
+Instrumentado
+Evidence ledger, versionado, cálculos reproducibles y revisión humana; sólo shadow mode.
+M2
+Retrospectivo
+≥50 tesis/eventos por familia o justificación jerárquica; backtest sin leakage; benchmarks.
+M3
+Prospectivo
+≥2 ciclos de decisión y ≥30 outcomes maduros; Brier/log loss no peores que benchmark, calibración aceptable.
+M4
+Capital limitado
+Límites pequeños, staging, LSR y kill switches; auditoría mensual de decisiones.
+M5
+Operacional
+Mejora neta fuera de muestra, estabilidad por régimen, incident response, validación independiente.
+Símbolo
+Definición
+Unidad/dominio
+H
+hipótesis estratégica / horizonte según contexto
+booleana; meses
+E
+evidencia
+conjunto versionado
+S_t
+estado industrial latente
+E1…E9/terminal
+D,T_j
+duración / tiempo de capacidad
+meses
+POC_H
+probabilidad de convergencia antes de H
+[0,1]
+BP_j
+probabilidad de bottleneck j
+[0,1]
+β_i,k
+exposición económica
+[0,1] o sensibilidad
+η_i,k
+eficiencia de captura
+[0,1] o coeficiente
+μ,Σ
+retornos esperados/covarianza
+por horizonte consistente
+π
+retorno implícito de mercado
+retorno
+P,Q,Ω
+matriz de vistas, vistas e incertidumbre
+compatibles con μ
+w,w0
+pesos propuestos/actuales
+suman 1
+L
+pérdida
+porcentaje o moneda
+ES_α
+pérdida esperada en cola
+misma unidad que L
+U
+utilidad
+unidad definida por política
+MCV
+cambio marginal de utilidad
+utilidad/peso
+EVSI
+valor neto de información muestral
+moneda o utilidad
+PD,LGD,EAD
+default, severidad, exposición
+[0,1],[0,1],moneda
+LSR_H
+recursos líquidos/salidas stress
+razón ≥0
+NOX
+incertidumbre/fragilidad
+[0,1]

@@ -1,0 +1,199 @@
+{
+  "runtime": "2.3.0",
+  "project_id": "CE-APU-QA-APU-006",
+  "scope_version": "RESOURCE-REPLAY-0.1.0",
+  "input_sha256": "7558c4fa595b2e1d0567ffa2ee63aad4467ce8c8283d92ef5805000fd3ad9bd7",
+  "state": "E3",
+  "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+  "lines": [
+    {
+      "id": "APU-006",
+      "description": "Ventana de dos fijos de 1.20 por 0.60 m. de altura armado con perfiles tubulares cal. 18, Marca Prolamsa, Número 121, 127 y 154, con aplicación de primer anticorrosivo y acabado con pintura de esmalte, Incluye: materiales, acarreos, cortes, desperdicios, aplicación de soldadura, esmerilado, tornillos, fijación, mano de obra, equipo y herramienta",
+      "quantity": "1",
+      "unit": "PZA",
+      "direct_unrounded": "2862.1920155500",
+      "direct": "2862.19",
+      "resources": [
+        {
+          "id": "APU-006-R001",
+          "amount_unrounded": "216.920"
+        },
+        {
+          "id": "APU-006-R002",
+          "amount_unrounded": "59.160"
+        },
+        {
+          "id": "APU-006-R003",
+          "amount_unrounded": "47.328"
+        },
+        {
+          "id": "APU-006-R004",
+          "amount_unrounded": "148.016"
+        },
+        {
+          "id": "APU-006-R005",
+          "amount_unrounded": "51.04"
+        },
+        {
+          "id": "APU-006-R006",
+          "amount_unrounded": "54.885"
+        },
+        {
+          "id": "APU-006-R007",
+          "amount_unrounded": "83.368"
+        },
+        {
+          "id": "APU-006-R008",
+          "amount_unrounded": "16.704"
+        },
+        {
+          "id": "APU-006-R009",
+          "amount_unrounded": "6.08"
+        },
+        {
+          "id": "APU-006-R010",
+          "amount_unrounded": "27.8400"
+        },
+        {
+          "id": "APU-006-R011",
+          "amount_unrounded": "74.590"
+        },
+        {
+          "id": "APU-006-R012",
+          "amount_unrounded": "240.92"
+        },
+        {
+          "id": "APU-006-R013",
+          "amount_unrounded": "1165.32933518"
+        },
+        {
+          "id": "APU-006-R014",
+          "amount_unrounded": "226.46464704"
+        },
+        {
+          "id": "APU-006-R015",
+          "amount_unrounded": "169.84848528"
+        },
+        {
+          "id": "APU-006-R017",
+          "amount_unrounded": "180.00"
+        },
+        {
+          "id": "APU-006-R016",
+          "amount_unrounded": "46.8492740250"
+        },
+        {
+          "id": "APU-006-R018",
+          "amount_unrounded": "46.8492740250"
+        }
+      ]
+    }
+  ],
+  "budget_analysis": {
+    "status": "NOT_ASSESSED",
+    "stage": "preliminary",
+    "band": "0.15",
+    "reason": "client budget not provided",
+    "final_fit": false,
+    "direct_cost_drivers": [
+      {
+        "id": "APU-006",
+        "description": "Ventana de dos fijos de 1.20 por 0.60 m. de altura armado con perfiles tubulares cal. 18, Marca Prolamsa, Número 121, 127 y 154, con aplicación de primer anticorrosivo y acabado con pintura de esmalte, Incluye: materiales, acarreos, cortes, desperdicios, aplicación de soldadura, esmerilado, tornillos, fijación, mano de obra, equipo y herramienta",
+        "direct": "2862.19"
+      }
+    ]
+  },
+  "compliance_analysis": {
+    "status": "REVIEW",
+    "issues": [
+      "Municipality, state and MX country required for local applicability",
+      "Use case and complete process/hazard inventory required",
+      "LOCAL-CONSTRUCTION-PC: applicability review missing",
+      "Material zone inventory not defined"
+    ],
+    "rules": [
+      {
+        "rule_id": "LOCAL-CONSTRUCTION-PC",
+        "status": "REVIEW",
+        "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+        "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+      }
+    ],
+    "materials": [],
+    "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+  },
+  "totals": {
+    "commercial_model": "standard_company",
+    "direct": "2862.19",
+    "indirect": "0.00",
+    "finance": "0.00",
+    "risk": "0.00",
+    "cost": "2862.19",
+    "production_cost": "2862.19",
+    "sale_net": "4007.07",
+    "vat": "641.13",
+    "sale_total": "4648.20",
+    "gross_profit": "1144.88",
+    "commission": "0.00",
+    "profit_after_commission": "1144.88",
+    "markup_on_production_cost": "0.40000139753126102739510654428951257603",
+    "margin_on_sale_net": "0.28571499873972753158791835430875926799",
+    "retained_markup_on_cost": "0.40000139753126102739510654428951257603",
+    "rounding": "round direct lines then sale net then tax; HALF_UP",
+    "indirect_base": "2862.19",
+    "profit_basis": "full production cost"
+  },
+  "issues": [],
+  "audit": [
+    {
+      "module": "M00",
+      "status": "PASS",
+      "detail": "Version and identifiers checked"
+    },
+    {
+      "module": "M01",
+      "status": "PASS",
+      "detail": "Intake and evidence registered"
+    },
+    {
+      "module": "M02",
+      "status": "PROVISIONAL",
+      "detail": "Design recorded; runtime does not infer structure from imagery"
+    },
+    {
+      "module": "M02C",
+      "status": "REVIEW",
+      "detail": "Regulatory and material screening; no certification issued"
+    },
+    {
+      "module": "M03",
+      "status": "PASS",
+      "detail": "Quantity generators and units checked"
+    },
+    {
+      "module": "M04",
+      "status": "PASS",
+      "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+    },
+    {
+      "module": "M05",
+      "status": "PASS",
+      "detail": "Resources, purchasing and recipe totals calculated"
+    },
+    {
+      "module": "M06",
+      "status": "PASS",
+      "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+    },
+    {
+      "module": "M07",
+      "status": "PASS",
+      "detail": "Arithmetic validated; empirical precision remains unvalidated"
+    },
+    {
+      "module": "M08",
+      "status": "PROVISIONAL",
+      "detail": "Calculated data ready for agent draft; no document or external sending performed"
+    }
+  ]
+}

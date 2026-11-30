@@ -1,0 +1,46 @@
+{
+  "registrado_el": "2026-11-10 08:10",
+  "calibrado": {
+    "intenciones.csv": {
+      "hash": "0c491dc94c930658",
+      "filas": 0,
+      "n": ""
+    },
+    "piezas.csv": {
+      "hash": "686286c6b27cd854",
+      "filas": 0,
+      "n": ""
+    },
+    "resultados.csv": {
+      "hash": "21baca681edb7257",
+      "filas": 0,
+      "n": ""
+    },
+    "predicciones.csv": {
+      "hash": "c1ec08efc53645f1",
+      "filas": 0,
+      "n": ""
+    },
+    "hipotesis.csv": {
+      "hash": "96bfbf65a525aa21",
+      "filas": 0,
+      "n": ""
+    },
+    "relaciones.csv": {
+      "hash": "308ab3127e56f550",
+      "filas": 0,
+      "n": ""
+    },
+    "icp_necesidades.json": {
+      "hash": "37517e5f3dc66819",
+      "filas": "",
+      "n": ""
+    },
+    "config.json": {
+      "hash": "eb0be2f9e438d889",
+      "filas": "",
+      "n": ""
+    }
+  },
+  "declinado": {}
+}

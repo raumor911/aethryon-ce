@@ -1,0 +1,224 @@
+{
+  "version": "0.4.0",
+  "fecha": "2026-11-09",
+  "estado": "sombra",
+  "indicadores": [
+    {
+      "id": "SAS",
+      "dueno": "AETHRYON núcleo (doc 02)",
+      "escala": "0-20, bandas",
+      "parametros": [
+        "bandas",
+        "exponente/forma de Momentum",
+        "T"
+      ],
+      "resultado": "decisión de priorización correcta a posteriori (acción tomada y resultado)",
+      "metodo": "bandas por curva costo-beneficio; sin cambio sin aprobación metodológica",
+      "min_datos": "30 casos con resultado",
+      "estado": "no calibrable aún"
+    },
+    {
+      "id": "SQS",
+      "dueno": "VYRA",
+      "escala": "0-10",
+      "parametros": [
+        "rúbrica de calidad de señal"
+      ],
+      "resultado": "señal confirmada o refutada",
+      "metodo": "doble codificación (kappa ponderada) y tasa de confirmación por nivel",
+      "min_datos": "20 señales con desenlace",
+      "estado": "U"
+    },
+    {
+      "id": "AVI / ORYON niveles 1-5",
+      "dueno": "ORYON",
+      "escala": "niveles",
+      "parametros": [
+        "criterios de nivel"
+      ],
+      "resultado": "materialización observada",
+      "metodo": "modelo ordinal; matriz de confusión nivel predicho vs observado",
+      "min_datos": "20 casos",
+      "estado": "U"
+    },
+    {
+      "id": "Momentum / Momentum Confiable",
+      "dueno": "VAELKOR",
+      "escala": "real",
+      "parametros": [
+        "atenuación por NOX (0.5)"
+      ],
+      "resultado": "dirección observada en la ventana siguiente",
+      "metodo": "acierto direccional y error; ajuste de atenuación por regresión",
+      "min_datos": "3 ventanas por caso",
+      "estado": "U"
+    },
+    {
+      "id": "NOX_E (estructural)",
+      "dueno": "AETHRYON núcleo",
+      "escala": "0-1",
+      "parametros": [
+        "5 factores 0-2",
+        "umbral 0.80"
+      ],
+      "resultado": "error de evidencia detectado después",
+      "metodo": "doble codificación; relación NOX vs tasa de error",
+      "min_datos": "30 evidencias",
+      "estado": "definido; sin calibración"
+    },
+    {
+      "id": "NOX_V (vitrina comercial)",
+      "dueno": "NEXARYON / TYCHE",
+      "escala": "0-1",
+      "parametros": [
+        "5 factores 0-2 sobre la UEC",
+        "α de NPE"
+      ],
+      "resultado": "CTR y conversación por página",
+      "metodo": "regresión CTR ~ NOX_V controlando posición; ajuste de α",
+      "min_datos": "10 páginas con 100 impresiones",
+      "estado": "calculado v0.3"
+    },
+    {
+      "id": "ELYTHERION E / ECI",
+      "dueno": "ELYTHERION",
+      "escala": "0-100",
+      "parametros": [
+        "criterios de convergencia por ICP",
+        "pesos de capacidades"
+      ],
+      "resultado": "oportunidad ICP 3-4 (Y)",
+      "metodo": "Beta-Binomial por criterio; logística con regularización hacia el prior",
+      "min_datos": "10 eventos por parámetro",
+      "estado": "estimado desde documento ICP"
+    },
+    {
+      "id": "TYCHE TEI",
+      "dueno": "NEXARYON",
+      "escala": "0-100",
+      "parametros": [
+        "7 pesos",
+        "compuertas",
+        "techo 64",
+        "λ o vida media",
+        "k, f*, s"
+      ],
+      "resultado": "exposición observada (impresiones ICP) y Y",
+      "metodo": "Dirichlet centrado en pesos del documento; compuertas por curva ROC; λ por tiempo al evento",
+      "min_datos": "10 eventos por peso",
+      "estado": "calculado v0.3 (3-4 de 7 dimensiones observadas)"
+    },
+    {
+      "id": "TCI",
+      "dueno": "NEXARYON",
+      "escala": "0-100",
+      "parametros": [
+        "6 pesos"
+      ],
+      "resultado": "error absoluto TEI predicho vs observado",
+      "metodo": "TCI debe correlacionar negativamente con el error",
+      "min_datos": "20 pares",
+      "estado": "calculado"
+    },
+    {
+      "id": "NPE",
+      "dueno": "NEXARYON",
+      "escala": "0-100",
+      "parametros": [
+        "α"
+      ],
+      "resultado": "clics por exposición",
+      "metodo": "ajuste de α",
+      "min_datos": "10 páginas",
+      "estado": "calculado"
+    },
+    {
+      "id": "CARS",
+      "dueno": "NEXARYON",
+      "escala": "0-100",
+      "parametros": [
+        "pesos 0.30/0.25/0.45"
+      ],
+      "resultado": "Y (oportunidad ICP 3-4)",
+      "metodo": "logística con interacción (doc §16); retador con pesos aprendidos",
+      "min_datos": "30 eventos",
+      "estado": "calculado; sensibilidad dominada por E y NOX"
+    },
+    {
+      "id": "CIV / CIV_A",
+      "dueno": "NEXARYON-CI",
+      "escala": "0-1 / 0-100",
+      "parametros": [
+        "6 pesos",
+        "CIV* por canal"
+      ],
+      "resultado": "conversación por UEC",
+      "metodo": "CIV* = percentil de UEC con mejor tasa de conversación por canal",
+      "min_datos": "15 UEC por canal",
+      "estado": "U (variables no cotejadas)"
+    },
+    {
+      "id": "ISC",
+      "dueno": "NEXARYON-CI",
+      "escala": "0-1",
+      "parametros": [
+        "6 dimensiones",
+        "penalizaciones"
+      ],
+      "resultado": "comprensión declarada o conversación",
+      "metodo": "doble codificación",
+      "min_datos": "20 piezas",
+      "estado": "U"
+    },
+    {
+      "id": "DCRI + QG-1..8",
+      "dueno": "NEXARYON-CI",
+      "escala": "0-100",
+      "parametros": [
+        "subíndices",
+        "compuertas"
+      ],
+      "resultado": "captura de oportunidad",
+      "metodo": "compuertas por ROC; falla crítica dominante",
+      "min_datos": "30 UEC",
+      "estado": "U"
+    },
+    {
+      "id": "Perfil RAUVIA (COG, TRX, NBA)",
+      "dueno": "NEXARYON-CI",
+      "escala": "varias",
+      "parametros": [
+        "umbrales de revisión"
+      ],
+      "resultado": "respuesta de la interacción",
+      "metodo": "umbrales por costo de error",
+      "min_datos": "30 interacciones",
+      "estado": "U"
+    },
+    {
+      "id": "TESSARYON E1-E9",
+      "dueno": "TESSARYON",
+      "escala": "etapas",
+      "parametros": [
+        "compuertas de transición"
+      ],
+      "resultado": "transición observada",
+      "metodo": "tiempo a transición; tasa de falsos pasos",
+      "min_datos": "15 transiciones",
+      "estado": "U"
+    },
+    {
+      "id": "KERYTHION EU / EVSI",
+      "dueno": "KERYTHION",
+      "escala": "valor esperado",
+      "parametros": [
+        "sensibilidad y especificidad de señal",
+        "pagos"
+      ],
+      "resultado": "resultado de la asignación",
+      "metodo": "actualización de matriz de confusión con casos",
+      "min_datos": "20 decisiones",
+      "estado": "aritmética verificada; matriz original U"
+    }
+  ]
+}

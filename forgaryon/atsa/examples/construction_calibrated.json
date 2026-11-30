@@ -1,0 +1,621 @@
+{
+  "schema_version": "FORGARYON-UQ-3.0.0",
+  "project_id": "CIVIL-WORKS-DEMO",
+  "revision": 1,
+  "case_kind": "synthetic",
+  "currency": "MXN",
+  "minor_unit_digits": 2,
+  "horizon": {
+    "start_date": "2026-11-01",
+    "months": 3
+  },
+  "evidence_cutoff": "2026-10-29T06:40:00Z",
+  "evidence": [
+    {
+      "id": "E-SYNTH",
+      "source_reference": "Synthetic arithmetic fixture; not market data",
+      "source_group": "SYNTHETIC",
+      "causal_group": "SYNTHETIC",
+      "fact_date": "2026-10-28T12:00:00Z",
+      "publication_date": "2026-10-28T12:00:00Z",
+      "available_at": "2026-10-28T12:00:00Z",
+      "status": "estimated",
+      "method": "Declared synthetic case for reproducibility testing",
+      "assumptions": [
+        "All prices, qualitative risks and rates are illustrative and uncalibrated",
+        "Illustrative transport package assumes capacity up to three modules; no real route, lifting study or permit is certified"
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "id": "ONE",
+      "unit": "1",
+      "values": {
+        "optimistic": "1",
+        "base": "1",
+        "stress": "1"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "CONCRETE-Q",
+      "unit": "m3",
+      "values": {
+        "optimistic": "8",
+        "base": "10",
+        "stress": "12"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "CONCRETE-PRICE",
+      "unit": "MXN",
+      "values": {
+        "optimistic": "4500",
+        "base": "5000",
+        "stress": "6000"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "TRIP-Q",
+      "unit": "trip",
+      "values": {
+        "optimistic": "1",
+        "base": "1",
+        "stress": "1"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "TRIP-PRICE",
+      "unit": "MXN",
+      "values": {
+        "optimistic": "12000",
+        "base": "12000",
+        "stress": "12000"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "ASSEMBLY-H",
+      "unit": "hour",
+      "values": {
+        "optimistic": "40",
+        "base": "60",
+        "stress": "90"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "ASSEMBLY-PRICE",
+      "unit": "MXN",
+      "values": {
+        "optimistic": "300",
+        "base": "300",
+        "stress": "300"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "CHECK-H",
+      "unit": "hour",
+      "values": {
+        "optimistic": "8",
+        "base": "12",
+        "stress": "16"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "CHECK-PRICE",
+      "unit": "MXN",
+      "values": {
+        "optimistic": "500",
+        "base": "500",
+        "stress": "500"
+      },
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "CONCRETE",
+      "name": "Concrete for traditional civil works",
+      "kind": "consumable",
+      "unit": "m3",
+      "price_variable_id": "CONCRETE-PRICE",
+      "price_basis_quantity": "1",
+      "evidence_ids": [
+        "E-SYNTH"
+      ],
+      "modality": "physical",
+      "subtype": "material"
+    },
+    {
+      "id": "TRANSPORT",
+      "name": "TRANSPORT",
+      "kind": "consumable",
+      "unit": "trip",
+      "price_variable_id": "TRIP-PRICE",
+      "price_basis_quantity": "1",
+      "evidence_ids": [
+        "E-SYNTH"
+      ],
+      "modality": "physical",
+      "subtype": "physical_consumable"
+    },
+    {
+      "id": "ASSEMBLY",
+      "name": "ASSEMBLY",
+      "kind": "human_time",
+      "unit": "hour",
+      "price_variable_id": "ASSEMBLY-PRICE",
+      "price_basis_quantity": "1",
+      "evidence_ids": [
+        "E-SYNTH"
+      ],
+      "modality": "human",
+      "subtype": "labor"
+    },
+    {
+      "id": "CHECK",
+      "name": "CHECK",
+      "kind": "human_time",
+      "unit": "hour",
+      "price_variable_id": "CHECK-PRICE",
+      "price_basis_quantity": "1",
+      "evidence_ids": [
+        "E-SYNTH"
+      ],
+      "modality": "human",
+      "subtype": "consulting"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "PROJECT",
+      "kind": "assembly",
+      "name": "PROJECT",
+      "children": [
+        {
+          "node_id": "MATERIAL-COST",
+          "multiplier_variable_id": "ONE"
+        },
+        {
+          "node_id": "LOGISTICS-COST",
+          "multiplier_variable_id": "ONE"
+        },
+        {
+          "node_id": "ASSEMBLY-COST",
+          "multiplier_variable_id": "ONE"
+        },
+        {
+          "node_id": "CHECK-COST",
+          "multiplier_variable_id": "ONE"
+        }
+      ],
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "MATERIAL-COST",
+      "kind": "resource_use",
+      "name": "MATERIAL-COST",
+      "resource_id": "CONCRETE",
+      "quantity_variable_id": "CONCRETE-Q",
+      "cost_class": "capex",
+      "schedule": {
+        "kind": "one_time",
+        "month": 0
+      },
+      "risk_ids": [],
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "LOGISTICS-COST",
+      "kind": "resource_use",
+      "name": "LOGISTICS-COST",
+      "resource_id": "TRANSPORT",
+      "quantity_variable_id": "TRIP-Q",
+      "cost_class": "capex",
+      "schedule": {
+        "kind": "one_time",
+        "month": 0
+      },
+      "risk_ids": [
+        "R-LOG"
+      ],
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "ASSEMBLY-COST",
+      "kind": "resource_use",
+      "name": "ASSEMBLY-COST",
+      "resource_id": "ASSEMBLY",
+      "quantity_variable_id": "ASSEMBLY-H",
+      "cost_class": "capex",
+      "schedule": {
+        "kind": "one_time",
+        "month": 0
+      },
+      "risk_ids": [
+        "R-URBAN"
+      ],
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "CHECK-COST",
+      "kind": "resource_use",
+      "name": "CHECK-COST",
+      "resource_id": "CHECK",
+      "quantity_variable_id": "CHECK-H",
+      "cost_class": "capex",
+      "schedule": {
+        "kind": "one_time",
+        "month": 0
+      },
+      "risk_ids": [],
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    }
+  ],
+  "root_node_id": "PROJECT",
+  "risk_policy": {
+    "id": "DEMO-CONTINGENCY",
+    "version": "0.1.0",
+    "status": "illustrative",
+    "method": "additive_capped",
+    "cap_rate": "0.25",
+    "dimensions": [
+      {
+        "id": "logistical",
+        "rates": {
+          "BAJO": "0.02",
+          "MEDIO": "0.05",
+          "ALTO": "0.10"
+        }
+      },
+      {
+        "id": "urban",
+        "rates": {
+          "BAJO": "0.02",
+          "MEDIO": "0.05",
+          "ALTO": "0.10"
+        }
+      }
+    ],
+    "evidence_ids": [
+      "E-SYNTH"
+    ],
+    "rationale": "Illustrative caller-supplied contingency policy. Not a success probability, learned calibration or commercial markup."
+  },
+  "risk_variables": [
+    {
+      "id": "R-LOG",
+      "dimension_id": "logistical",
+      "level": "ALTO",
+      "source_framework": "AETHRYON",
+      "source_run_id": "SYNTHETIC-AETHRYON-MODULAR",
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    },
+    {
+      "id": "R-URBAN",
+      "dimension_id": "urban",
+      "level": "MEDIO",
+      "source_framework": "AETHRYON",
+      "source_run_id": "SYNTHETIC-AETHRYON-MODULAR",
+      "evidence_ids": [
+        "E-SYNTH"
+      ]
+    }
+  ],
+  "deployment_plan": {
+    "schema_version": "1.0.0",
+    "domain": "construction",
+    "template_version": "1.0.0",
+    "external_artifacts": [
+      {
+        "id": "REQUIREMENTS",
+        "kind": "requirements",
+        "reference": "fixture://civil/requirements",
+        "evidence_ids": [
+          "E-SYNTH"
+        ]
+      }
+    ],
+    "phases": [
+      {
+        "id": "planning",
+        "role": "planning",
+        "depends_on": []
+      },
+      {
+        "id": "procurement",
+        "role": "procurement",
+        "depends_on": []
+      },
+      {
+        "id": "site_preparation",
+        "role": "site_preparation",
+        "depends_on": []
+      },
+      {
+        "id": "civil_works",
+        "role": "civil_works",
+        "depends_on": []
+      },
+      {
+        "id": "inspection",
+        "role": "inspection",
+        "depends_on": []
+      },
+      {
+        "id": "handover",
+        "role": "handover",
+        "depends_on": []
+      }
+    ],
+    "tasks": [
+      {
+        "id": "DESIGN",
+        "name": "DESIGN",
+        "phase_id": "planning",
+        "execution_kind": "work",
+        "duration_hours": "1",
+        "depends_on": [],
+        "action": {
+          "kind": "engineering.design",
+          "parameters": {
+            "input_artifact_id": "REQUIREMENTS",
+            "output_artifact_id": "DESIGN",
+            "design_ref": "fixture://civil/design",
+            "discipline": "civil"
+          }
+        },
+        "quantified_node_ids": [],
+        "cost_treatment": "no_incremental_cost",
+        "cost_rationale": "Synthetic assumption: work included in existing quantified packages; no incremental charge"
+      },
+      {
+        "id": "PROCURE",
+        "name": "PROCURE",
+        "phase_id": "procurement",
+        "execution_kind": "work",
+        "duration_hours": "1",
+        "depends_on": [],
+        "action": {
+          "kind": "resource.procure",
+          "parameters": {
+            "input_artifact_id": "DESIGN",
+            "output_artifact_id": "ORDER",
+            "resource_id": "CONCRETE",
+            "quantity_variable_id": "CONCRETE-Q",
+            "destination_ref": "fixture://site"
+          }
+        },
+        "quantified_node_ids": [],
+        "cost_treatment": "no_incremental_cost",
+        "cost_rationale": "Synthetic assumption: work included in existing quantified packages; no incremental charge"
+      },
+      {
+        "id": "PREPARE",
+        "name": "PREPARE",
+        "phase_id": "site_preparation",
+        "execution_kind": "work",
+        "duration_hours": "1",
+        "depends_on": [],
+        "action": {
+          "kind": "construction.prepare_site",
+          "parameters": {
+            "input_artifact_id": "DESIGN",
+            "output_artifact_id": "SITE-READY",
+            "site_ref": "fixture://site",
+            "method_statement_ref": "fixture://civil/preparation-method"
+          }
+        },
+        "quantified_node_ids": [],
+        "cost_treatment": "no_incremental_cost",
+        "cost_rationale": "Synthetic assumption: work included in existing quantified packages; no incremental charge"
+      },
+      {
+        "id": "CONSTRUCT",
+        "name": "CONSTRUCT",
+        "phase_id": "civil_works",
+        "execution_kind": "work",
+        "duration_hours": "80",
+        "depends_on": [],
+        "action": {
+          "kind": "construction.execute",
+          "parameters": {
+            "input_artifact_id": "SITE-READY",
+            "output_artifact_id": "CONSTRUCTED",
+            "site_ref": "fixture://site",
+            "work_package_ref": "fixture://civil-package"
+          }
+        },
+        "quantified_node_ids": [
+          "MATERIAL-COST",
+          "LOGISTICS-COST",
+          "ASSEMBLY-COST"
+        ],
+        "cost_treatment": "quantified",
+        "cost_rationale": "Owns the linked financial packages over their complete horizon"
+      },
+      {
+        "id": "INSPECT",
+        "name": "INSPECT",
+        "phase_id": "inspection",
+        "execution_kind": "work",
+        "duration_hours": "4",
+        "depends_on": [],
+        "action": {
+          "kind": "construction.inspect",
+          "parameters": {
+            "input_artifact_id": "CONSTRUCTED",
+            "output_artifact_id": "INSPECTED",
+            "site_ref": "fixture://site",
+            "acceptance_criteria_ref": "fixture://civil-acceptance"
+          }
+        },
+        "quantified_node_ids": [
+          "CHECK-COST"
+        ],
+        "cost_treatment": "quantified",
+        "cost_rationale": "Owns the linked financial packages over their complete horizon"
+      },
+      {
+        "id": "HANDOVER",
+        "name": "HANDOVER",
+        "phase_id": "handover",
+        "execution_kind": "work",
+        "duration_hours": "1",
+        "depends_on": [],
+        "action": {
+          "kind": "construction.inspect",
+          "parameters": {
+            "input_artifact_id": "INSPECTED",
+            "output_artifact_id": "HANDED-OVER",
+            "site_ref": "fixture://site",
+            "acceptance_criteria_ref": "fixture://handover-checklist"
+          }
+        },
+        "quantified_node_ids": [],
+        "cost_treatment": "no_incremental_cost",
+        "cost_rationale": "Synthetic assumption: work included in existing quantified packages; no incremental charge"
+      }
+    ],
+    "external_actions_enabled": false
+  },
+  "calibration_scope_id": "DEMO-CONSTRUCTION",
+  "calibration_context": {
+    "schema_version": "1.0.0",
+    "domain": "construction",
+    "mode": "synthetic",
+    "scope_id": "DEMO-CONSTRUCTION",
+    "profile_sha256": "3c963ff52c04f116b1f3c5ccd2e1a130ae4bef60e9bb7e78d5e4b125365af6d4",
+    "profile": {
+      "schema_version": "1.0.0",
+      "profile_id": "CAL-DEMO-CONSTRUCTION",
+      "version": "1.0.0",
+      "supersedes": null,
+      "domain": "construction",
+      "validation_level": "synthetic",
+      "created_at": "2026-10-29T06:30:00Z",
+      "valid_from": "2026-10-29T06:30:00Z",
+      "valid_until": "2027-10-29T06:30:00Z",
+      "scope": {
+        "scope_id": "DEMO-CONSTRUCTION",
+        "region": "MX-CDMX",
+        "currency": "MXN",
+        "construction_system": "DEMO-CONSTRUCTION",
+        "resource_rules": [
+          {
+            "kind": "consumable",
+            "modality": "physical",
+            "subtype": "material",
+            "unit": "m3"
+          },
+          {
+            "kind": "consumable",
+            "modality": "physical",
+            "subtype": "physical_consumable",
+            "unit": "trip"
+          },
+          {
+            "kind": "human_time",
+            "modality": "human",
+            "subtype": "labor",
+            "unit": "hour"
+          },
+          {
+            "kind": "human_time",
+            "modality": "human",
+            "subtype": "consulting",
+            "unit": "hour"
+          }
+        ]
+      },
+      "history": [
+        {
+          "id": "SYNTH-01",
+          "source_reference": "evidence/synthetic_fixture.json",
+          "content_sha256": "b1094c96139383c3dc7c5aa5006a6548fa81a7acb6851244c40c3136f89534ce",
+          "hash_basis": "synthetic_fixture_bytes",
+          "locator": "Entire declared fixture",
+          "event_at": "2026-10-28T12:00:00Z",
+          "available_at": "2026-10-28T12:00:00Z",
+          "record_kind": "synthetic",
+          "independent_project_id": "SYNTHETIC-ONE"
+        }
+      ],
+      "fit": {
+        "method": "Declared synthetic arithmetic fixture",
+        "training_project_ids": [
+          "SYNTHETIC-ONE"
+        ],
+        "validation_project_ids": [],
+        "independent_project_count": 1
+      },
+      "parameters": [
+        {
+          "id": "P-01",
+          "operation": "consumption",
+          "input_unit": "m3",
+          "output_unit": "m3",
+          "historical_reference_ids": [
+            "SYNTH-01"
+          ],
+          "rationale": "Declared illustrative adjustment; requires measured evidence before live use.",
+          "standard_rate": "1",
+          "context_rate": "1.1",
+          "rate_unit": "m3/work_unit"
+        }
+      ],
+      "commercial_line_rules": [],
+      "limitations": [
+        "No independent predictive validation; no universal 5% guarantee.",
+        "Synthetic factors are examples, not measured RAUVIA productivity."
+      ]
+    },
+    "bindings": [
+      {
+        "parameter_id": "P-01",
+        "target_kind": "variable",
+        "target_id": "CONCRETE-Q",
+        "resource_ids": [
+          "CONCRETE"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "SPEKTR-STAGE-0.2.1",
+  "agent_id": "SPEKTR_AXON",
+  "case_id": "SPEKTR-DEMO-ARCHITECTURE_MODULAR",
+  "revision": 1,
+  "domain": "architecture_modular",
+  "stage_status": "requires_review",
+  "input_refs": [
+    "STRATOS:SPEKTR-DEMO-ARCHITECTURE_MODULAR:1"
+  ],
+  "model_provenance": {
+    "provider": "human",
+    "model": "synthetic-fixture",
+    "prompt_version": "SPEKTR-AGENT-PROMPTS-0.2.1"
+  },
+  "payload": {
+    "requirements": [
+      {
+        "id": "R1",
+        "need_ids": [
+          "N1"
+        ],
+        "description": "Contar con una zona funcional de atención",
+        "verification": "Revisión contra programa aprobado y medidas registradas",
+        "critical": true,
+        "status": "estimated",
+        "evidence_ids": [
+          "E-DEMO"
+        ],
+        "requirement_class": "functional"
+      }
+    ],
+    "system_nodes": [
+      {
+        "id": "SYS",
+        "name": "Sistema modular",
+        "parent_id": null,
+        "level": 0,
+        "kind": "system",
+        "requirement_ids": [
+          "R1"
+        ],
+        "status": "estimated",
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      },
+      {
+        "id": "SUB",
+        "name": "Área funcional",
+        "parent_id": "SYS",
+        "level": 1,
+        "kind": "subsystem",
+        "requirement_ids": [
+          "R1"
+        ],
+        "status": "estimated",
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      },
+      {
+        "id": "CMP",
+        "name": "Módulo de trabajo",
+        "parent_id": "SUB",
+        "level": 2,
+        "kind": "component",
+        "requirement_ids": [
+          "R1"
+        ],
+        "status": "estimated",
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      },
+      {
+        "id": "LOC",
+        "name": "Zona de atención",
+        "parent_id": "CMP",
+        "level": 3,
+        "kind": "unit",
+        "requirement_ids": [
+          "R1"
+        ],
+        "status": "estimated",
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      }
+    ],
+    "interfaces": [],
+    "dimension_rules": [
+      {
+        "id": "DIM-LOC",
+        "component_id": "LOC",
+        "method": "rectangle_area",
+        "status": "estimated",
+        "inputs": {
+          "length_m": "5.898",
+          "width_m": "2.35"
+        },
+        "output_unit": "m2",
+        "evidence_ids": [
+          "E-DEMO"
+        ]
+      }
+    ],
+    "gaps": [
+      {
+        "id": "GAP01",
+        "description": "Falta dimensionamiento verificado por levantamiento",
+        "related_ids": [
+          "LOC",
+          "R1"
+        ],
+        "status": "unknown"
+      }
+    ]
+  }
+}

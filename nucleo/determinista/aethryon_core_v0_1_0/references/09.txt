@@ -1,0 +1,184 @@
+RAUVIA INTELLIGENCE SYSTEMS
+VAELKOR Matrix by RAUVIA
+Playbook Operativo Actualizado con ORYON, NOX, Momentum Confiable y SAS
+v2.0 | Manual operativo editable
+Principio RAUVIA: no basta ver senales; hay que medir profundidad, niebla, momentum y transmision antes de decidir.
+1. Proposito de VAELKOR actualizado
+VAELKOR mide poder actual y momentum en siete fuerzas geoeconomicas. En la version actualizada, VAELKOR ya no debe evaluar momentum sin considerar la profundidad de la senal, la niebla de guerra y el valor anticipatorio.
+2. Nuevas variables obligatorias en VAELKOR
+3. VAELKOR Matrix v2.0
+4. Escalas base
+5. Calculo de Momentum Confiable
+El momentum real no se elimina cuando hay niebla; se ajusta. Esto permite tratar de manera disciplinada sectores opacos sin perder senales estrategicas.
+Momentum Confiable = Momentum Real x (1 - NOX x 0.5)
+6. SAS dentro de VAELKOR
+SAS permite priorizar senales dentro de una matriz llena de datos. Dos senales con mismo momentum pueden tener distinta prioridad si tienen diferente profundidad, calidad, niebla o transmision.
+SAS = (SQS / 10) x AVI x (1 + |Momentum Confiable| / 2) x T
+7. Reglas de scoring actualizadas
+No asignar momentum +2 a una senal de nivel 1 sin evidencia adicional.
+No asignar SAS prioritario si la transmision es debil.
+Una senal de nivel 5 puede ser muy confiable, pero no necesariamente anticipatoria.
+La falta de informacion no siempre invalida una senal: puede indicar alto NOX.
+Siempre separar Momentum Real de Momentum Confiable.
+Cuando NOX sea mayor a 0.60, incluir senales de refutacion y explicaciones alternativas.
+Usar SAS para priorizar la accion, no para reemplazar el juicio estrategico.
+8. Visualizacion VAELKOR con ORYON
+La visualizacion debe mantener radar de Poder Actual y radar de Momentum Visual, pero ahora debe agregar tabla de profundidad y SAS para priorizar senales.
+Momentum Visual = Momentum Real + 3
+9. Plantilla de reporte VAELKOR actualizado
+10. Regla final VAELKOR v2.0
+VAELKOR no debe graficar solo poder y momentum. Debe explicar que tan profunda es la senal, cuanta niebla la afecta y que tan valiosa es para anticipar accion.
+Variable
+Origen
+Funcion
+SQS
+VYRA
+Calidad de evidencia de la senal
+Nivel ORYON
+ORYON
+Profundidad de materializacion
+AVI
+ORYON
+Valor anticipatorio del nivel
+NOX
+ORYON/sector
+Coeficiente de opacidad
+Momentum Real
+VAELKOR
+Direccion e intensidad del cambio observado
+Momentum Confiable
+NOX + VAELKOR
+Momentum ajustado por niebla de guerra
+T
+Mapa de Transmision
+Claridad de transmision hacia industria
+SAS
+AETHRYON
+Prioridad anticipatoria de la senal
+Actor
+Fuerza
+Poder Actual
+Momentum Real
+NOX
+Momentum Confiable
+Nivel ORYON
+SQS
+SAS
+Lectura
+Poder Actual
+Lectura
+1
+Poder bajo o dependencia fuerte
+2
+Poder limitado
+3
+Poder medio
+4
+Poder alto
+5
+Poder dominante
+Momentum Real
+Lectura
++2
+Acumulacion acelerada
++1
+Mejora emergente
+0
+Estabilidad
+-1
+Deterioro emergente
+-2
+Perdida acelerada
+Nivel ORYON
+Nombre
+AVI
+1
+Narrativa
+2
+2
+Exploracion
+4
+3
+Construccion de capacidad
+5
+4
+Asignacion de presupuesto
+5
+5
+Ejecucion fisica
+3
+Caso
+Momentum Real
+NOX
+Momentum Confiable
+Senal visible
++2
+0.10
++1.90
+Senal moderadamente opaca
++2
+0.50
++1.50
+Senal altamente opaca
++2
+0.80
++1.20
+Senal negativa opaca
+-2
+0.70
+-1.30
+SAS
+Interpretacion
+Uso en VAELKOR
+0-3
+Senal debil
+Observar
+3.1-6
+Senal a monitorear
+Monitorear / buscar confirmacion
+6.1-9
+Senal relevante
+Investigar / preparar hipotesis
+9.1-13
+Senal prioritaria
+Priorizar / prototipar / preparar oferta
+13+
+Senal critica
+Accion estrategica inmediata o cobertura de riesgo
+Grafico
+Variable
+Uso
+Radar de Poder Actual
+Poder Actual 1-5
+Comparar fortaleza presente por fuerza
+Radar de Momentum Visual
+Momentum Real + 3
+Comparar direccion del cambio por fuerza
+Barras divergentes
+Momentum Real o Confiable
+Ver ganancias o perdidas por fuerza
+Matriz Poder-Momentum
+Poder promedio vs Momentum promedio
+Clasificar actores
+Ranking SAS
+SAS por senal
+Priorizar senales accionables
+Heatmap ORYON-SAS
+Nivel ORYON + SAS
+Detectar senales tempranas de alta prioridad
+Bloque
+Contenido minimo
+Validacion VYRA
+Fuente, fecha, evidencia, SQS, confianza
+Profundidad ORYON
+Nivel, AVI y ventana de anticipacion
+Niebla NOX
+Score NOX y factores que lo explican
+VAELKOR
+Poder actual, momentum real, momentum confiable
+Transmision
+Canal, variable, dolor, horizonte
+SAS
+Puntaje, lectura y accion recomendada
+Riesgos
+Explicaciones alternativas y senales de refutacion

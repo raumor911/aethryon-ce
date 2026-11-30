@@ -1,0 +1,183 @@
+{
+  "runtime": "2.3.0",
+  "project_id": "CE-APU-QA-APU-009",
+  "scope_version": "RESOURCE-REPLAY-0.1.0",
+  "input_sha256": "ef5ad2c945c5224b7d25fe9e34989be4e8bf1d2ffe73be356fb498667944d9b5",
+  "state": "E3",
+  "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+  "lines": [
+    {
+      "id": "APU-009",
+      "description": "Salida eléctrica para contacto a base de poliducto de 19 mm., con un desarrollo de 13 m, con cable thw cal. 12 línea económica, con una caja cuadrada galvanizada de 19 y una caja chalupa galvanizada, incluye: un codo, contacto y placa.",
+      "quantity": "1",
+      "unit": "SAL",
+      "direct_unrounded": "567.999836781609196",
+      "direct": "568.00",
+      "resources": [
+        {
+          "id": "APU-009-R001",
+          "amount_unrounded": "17.333333333333332"
+        },
+        {
+          "id": "APU-009-R002",
+          "amount_unrounded": "15.517241379310345"
+        },
+        {
+          "id": "APU-009-R003",
+          "amount_unrounded": "95.60"
+        },
+        {
+          "id": "APU-009-R004",
+          "amount_unrounded": "24.8"
+        },
+        {
+          "id": "APU-009-R005",
+          "amount_unrounded": "1.8"
+        },
+        {
+          "id": "APU-009-R006",
+          "amount_unrounded": "127"
+        },
+        {
+          "id": "APU-009-R007",
+          "amount_unrounded": "1.52"
+        },
+        {
+          "id": "APU-009-R008",
+          "amount_unrounded": "0.56"
+        },
+        {
+          "id": "APU-009-R009",
+          "amount_unrounded": "13.2"
+        },
+        {
+          "id": "APU-009-R010",
+          "amount_unrounded": "11.206896551724139"
+        },
+        {
+          "id": "APU-009-R011",
+          "amount_unrounded": "12.06896551724138"
+        },
+        {
+          "id": "APU-009-R012",
+          "amount_unrounded": "233.39000"
+        },
+        {
+          "id": "APU-009-R013",
+          "amount_unrounded": "7.0017000"
+        },
+        {
+          "id": "APU-009-R014",
+          "amount_unrounded": "7.0017000"
+        }
+      ]
+    }
+  ],
+  "budget_analysis": {
+    "status": "NOT_ASSESSED",
+    "stage": "preliminary",
+    "band": "0.15",
+    "reason": "client budget not provided",
+    "final_fit": false,
+    "direct_cost_drivers": [
+      {
+        "id": "APU-009",
+        "description": "Salida eléctrica para contacto a base de poliducto de 19 mm., con un desarrollo de 13 m, con cable thw cal. 12 línea económica, con una caja cuadrada galvanizada de 19 y una caja chalupa galvanizada, incluye: un codo, contacto y placa.",
+        "direct": "568.00"
+      }
+    ]
+  },
+  "compliance_analysis": {
+    "status": "REVIEW",
+    "issues": [
+      "Municipality, state and MX country required for local applicability",
+      "Use case and complete process/hazard inventory required",
+      "LOCAL-CONSTRUCTION-PC: applicability review missing",
+      "Material zone inventory not defined"
+    ],
+    "rules": [
+      {
+        "rule_id": "LOCAL-CONSTRUCTION-PC",
+        "status": "REVIEW",
+        "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+        "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+      }
+    ],
+    "materials": [],
+    "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+  },
+  "totals": {
+    "commercial_model": "standard_company",
+    "direct": "568.00",
+    "indirect": "0.00",
+    "finance": "0.00",
+    "risk": "0.00",
+    "cost": "568.00",
+    "production_cost": "568.00",
+    "sale_net": "795.20",
+    "vat": "127.23",
+    "sale_total": "922.43",
+    "gross_profit": "227.20",
+    "commission": "0.00",
+    "profit_after_commission": "227.20",
+    "markup_on_production_cost": "0.4",
+    "margin_on_sale_net": "0.28571428571428571428571428571428571429",
+    "retained_markup_on_cost": "0.40",
+    "rounding": "round direct lines then sale net then tax; HALF_UP",
+    "indirect_base": "568.00",
+    "profit_basis": "full production cost"
+  },
+  "issues": [],
+  "audit": [
+    {
+      "module": "M00",
+      "status": "PASS",
+      "detail": "Version and identifiers checked"
+    },
+    {
+      "module": "M01",
+      "status": "PASS",
+      "detail": "Intake and evidence registered"
+    },
+    {
+      "module": "M02",
+      "status": "PROVISIONAL",
+      "detail": "Design recorded; runtime does not infer structure from imagery"
+    },
+    {
+      "module": "M02C",
+      "status": "REVIEW",
+      "detail": "Regulatory and material screening; no certification issued"
+    },
+    {
+      "module": "M03",
+      "status": "PASS",
+      "detail": "Quantity generators and units checked"
+    },
+    {
+      "module": "M04",
+      "status": "PASS",
+      "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+    },
+    {
+      "module": "M05",
+      "status": "PASS",
+      "detail": "Resources, purchasing and recipe totals calculated"
+    },
+    {
+      "module": "M06",
+      "status": "PASS",
+      "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+    },
+    {
+      "module": "M07",
+      "status": "PASS",
+      "detail": "Arithmetic validated; empirical precision remains unvalidated"
+    },
+    {
+      "module": "M08",
+      "status": "PROVISIONAL",
+      "detail": "Calculated data ready for agent draft; no document or external sending performed"
+    }
+  ]
+}

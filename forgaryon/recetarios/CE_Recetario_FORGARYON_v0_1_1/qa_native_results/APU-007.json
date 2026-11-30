@@ -1,0 +1,171 @@
+{
+  "runtime": "2.3.0",
+  "project_id": "CE-APU-QA-APU-007",
+  "scope_version": "RESOURCE-REPLAY-0.1.0",
+  "input_sha256": "0d7b99f5c07bde1a2de867917b771748ae2f86bdee39a8935468e861d274a88d",
+  "state": "E3",
+  "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+  "lines": [
+    {
+      "id": "APU-007",
+      "description": "Suminsistro e instalción de tuberia de 19 mm.de conduit pvc verde, con un desarrollo de 1 m, con cable thw cal. 12 línea económica, con una caja cuadrada galvanizada de 19 y una caja chalupa galvanizada, incluye: material, mano de obra y herramienta.",
+      "quantity": "1",
+      "unit": "ML",
+      "direct_unrounded": "293.7486873563218385",
+      "direct": "293.75",
+      "resources": [
+        {
+          "id": "APU-007-R001",
+          "amount_unrounded": "8.666666666666666"
+        },
+        {
+          "id": "APU-007-R002",
+          "amount_unrounded": "23.90"
+        },
+        {
+          "id": "APU-007-R003",
+          "amount_unrounded": "6.2"
+        },
+        {
+          "id": "APU-007-R004",
+          "amount_unrounded": "1.8"
+        },
+        {
+          "id": "APU-007-R005",
+          "amount_unrounded": "1.52"
+        },
+        {
+          "id": "APU-007-R006",
+          "amount_unrounded": "0.56"
+        },
+        {
+          "id": "APU-007-R007",
+          "amount_unrounded": "2.2"
+        },
+        {
+          "id": "APU-007-R008",
+          "amount_unrounded": "1.5086206896551725"
+        },
+        {
+          "id": "APU-007-R009",
+          "amount_unrounded": "233.39000"
+        },
+        {
+          "id": "APU-007-R010",
+          "amount_unrounded": "7.0017000"
+        },
+        {
+          "id": "APU-007-R011",
+          "amount_unrounded": "7.0017000"
+        }
+      ]
+    }
+  ],
+  "budget_analysis": {
+    "status": "NOT_ASSESSED",
+    "stage": "preliminary",
+    "band": "0.15",
+    "reason": "client budget not provided",
+    "final_fit": false,
+    "direct_cost_drivers": [
+      {
+        "id": "APU-007",
+        "description": "Suminsistro e instalción de tuberia de 19 mm.de conduit pvc verde, con un desarrollo de 1 m, con cable thw cal. 12 línea económica, con una caja cuadrada galvanizada de 19 y una caja chalupa galvanizada, incluye: material, mano de obra y herramienta.",
+        "direct": "293.75"
+      }
+    ]
+  },
+  "compliance_analysis": {
+    "status": "REVIEW",
+    "issues": [
+      "Municipality, state and MX country required for local applicability",
+      "Use case and complete process/hazard inventory required",
+      "LOCAL-CONSTRUCTION-PC: applicability review missing",
+      "Material zone inventory not defined"
+    ],
+    "rules": [
+      {
+        "rule_id": "LOCAL-CONSTRUCTION-PC",
+        "status": "REVIEW",
+        "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+        "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+      }
+    ],
+    "materials": [],
+    "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+  },
+  "totals": {
+    "commercial_model": "standard_company",
+    "direct": "293.75",
+    "indirect": "0.00",
+    "finance": "0.00",
+    "risk": "0.00",
+    "cost": "293.75",
+    "production_cost": "293.75",
+    "sale_net": "411.25",
+    "vat": "65.80",
+    "sale_total": "477.05",
+    "gross_profit": "117.50",
+    "commission": "0.00",
+    "profit_after_commission": "117.50",
+    "markup_on_production_cost": "0.4",
+    "margin_on_sale_net": "0.28571428571428571428571428571428571429",
+    "retained_markup_on_cost": "0.40",
+    "rounding": "round direct lines then sale net then tax; HALF_UP",
+    "indirect_base": "293.75",
+    "profit_basis": "full production cost"
+  },
+  "issues": [],
+  "audit": [
+    {
+      "module": "M00",
+      "status": "PASS",
+      "detail": "Version and identifiers checked"
+    },
+    {
+      "module": "M01",
+      "status": "PASS",
+      "detail": "Intake and evidence registered"
+    },
+    {
+      "module": "M02",
+      "status": "PROVISIONAL",
+      "detail": "Design recorded; runtime does not infer structure from imagery"
+    },
+    {
+      "module": "M02C",
+      "status": "REVIEW",
+      "detail": "Regulatory and material screening; no certification issued"
+    },
+    {
+      "module": "M03",
+      "status": "PASS",
+      "detail": "Quantity generators and units checked"
+    },
+    {
+      "module": "M04",
+      "status": "PASS",
+      "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+    },
+    {
+      "module": "M05",
+      "status": "PASS",
+      "detail": "Resources, purchasing and recipe totals calculated"
+    },
+    {
+      "module": "M06",
+      "status": "PASS",
+      "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+    },
+    {
+      "module": "M07",
+      "status": "PASS",
+      "detail": "Arithmetic validated; empirical precision remains unvalidated"
+    },
+    {
+      "module": "M08",
+      "status": "PROVISIONAL",
+      "detail": "Calculated data ready for agent draft; no document or external sending performed"
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+﻿# ANANKE
+## Índice de Resiliencia y Recuperabilidad Organizacional
+
+
+### Definición
+
+
+ANANKE cuantifica la capacidad de una organización o de una oportunidad comercial para recuperar su trayectoria esperada después de una desviación, incertidumbre o evento no previsto, minimizando el impacto sobre el cliente, el tiempo, el costo y la confianza.
+
+
+Mientras HEPHAESTUS mide la capacidad para ejecutar, ANANKE mide la capacidad para recuperarse cuando la ejecución se desvía.
+
+
+--------------------------------------------------------------------
+
+
+DOMINIO
+
+
+0 ≤ A ≤ 100
+
+
+donde:
+
+
+• 0 representa incapacidad total para recuperar la trayectoria esperada.
+• 100 representa recuperación prácticamente inmediata sin consecuencias relevantes.
+
+
+--------------------------------------------------------------------
+
+
+VARIABLES FUNDAMENTALES
+
+
+Sea:
+
+
+Yi
+
+
+la calificación normalizada de cada dimensión de resiliencia.
+
+
+Cada dimensión toma valores entre:
+
+
+0 ≤ Yi ≤ 100
+
+
+Las dimensiones propuestas son:
+
+
+D = Detección temprana del evento
+
+
+C = Capacidad de corrección
+
+
+T = Transparencia con el cliente
+
+
+I = Impacto esperado sobre la confianza
+
+
+R = Retrabajo requerido
+
+
+V = Velocidad de recuperación
+
+
+--------------------------------------------------------------------
+
+
+VECTOR DE RESILIENCIA
+
+
+Y = (D, C, T, I, R, V)
+
+
+--------------------------------------------------------------------
+
+
+PESOS
+
+
+Sea:
+
+
+vi
+
+
+el peso asociado a cada dimensión.
+
+
+Los pesos cumplen:
+
+
+Σ vi = 1
+
+
+Propuesta inicial:
+
+
+Detección..........................0.25
+
+
+Corrección.........................0.20
+
+
+Transparencia......................0.15
+
+
+Impacto en confianza...............0.15
+
+
+Retrabajo..........................0.10
+
+
+Velocidad..........................0.15
+
+
+--------------------------------------------------------------------
+
+
+FUNCIÓN PRINCIPAL
+
+
+El índice ANANKE se calcula mediante:
+
+
+A = Σ (vi · Yi)
+
+
+De forma explícita:
+
+
+A =
+0.25D +
+0.20C +
+0.15T +
+0.15I +
+0.10R +
+0.15V
+
+
+--------------------------------------------------------------------
+
+
+RESTRICCIÓN
+
+
+Debe cumplirse:
+
+
+0 ≤ A ≤ 100
+
+
+--------------------------------------------------------------------
+
+
+CLASIFICACIÓN
+
+
+95 – 100     Recuperación Excelente
+
+
+85 – 94      Recuperación Alta
+
+
+70 – 84      Recuperación Moderada
+
+
+55 – 69      Recuperación Limitada
+
+
+40 – 54      Recuperación Débil
+
+
+Menor a 40   Recuperación Crítica
+
+
+--------------------------------------------------------------------
+
+
+DEPENDENCIA TEMPORAL
+
+
+ANANKE tampoco es constante.
+
+
+Se define:
+
+
+A(t)
+
+
+como la capacidad de recuperación de la organización en el instante t.
+
+
+Su evolución puede expresarse mediante:
+
+
+dA/dt
+
+
+Un valor positivo indica que la organización aprende a recuperarse mejor.
+
+
+Un valor negativo indica pérdida de resiliencia.
+
+
+--------------------------------------------------------------------
+
+
+VARIACIÓN
+
+
+Entre dos mediciones:
+
+
+ΔA = A(t2) − A(t1)
+
+
+donde:
+
+
+ΔA > 0
+
+
+representa mejora en la capacidad de recuperación.
+
+
+ΔA < 0
+
+
+representa deterioro de la resiliencia.
+
+
+--------------------------------------------------------------------
+
+
+FACTOR DE APRENDIZAJE
+
+
+Sea:
+
+
+L
+
+
+el grado de aprendizaje institucional generado por el evento.
+
+
+0 ≤ L ≤ 1
+
+
+La evolución puede aproximarse mediante:
+
+
+Anuevo = A + γL
+
+
+donde:
+
+
+γ
+
+
+representa la velocidad con la que la organización institucionaliza las lecciones aprendidas.
+
+
+--------------------------------------------------------------------
+
+
+FACTOR DE RECURRENCIA
+
+
+Sea:
+
+
+ρ
+
+
+la probabilidad de que el mismo evento vuelva a ocurrir.
+
+
+0 ≤ ρ ≤ 1
+
+
+Entonces:
+
+
+Anuevo = A (1 − ρ)
+
+
+A mayor recurrencia, menor resiliencia organizacional.
+
+
+--------------------------------------------------------------------
+
+
+FACTOR DE ESTABILIZACIÓN
+
+
+Sea:
+
+
+τ
+
+
+el tiempo requerido para estabilizar completamente la situación.
+
+
+Mientras mayor sea τ, menor será la resiliencia.
+
+
+Puede expresarse mediante:
+
+
+Fs = e^(−kτ)
+
+
+donde:
+
+
+k
+
+
+es una constante de sensibilidad.
+
+
+El factor de estabilización toma valores entre 0 y 1.
+
+
+La resiliencia ajustada queda definida como:
+
+
+Aajustada = A · Fs
+
+
+--------------------------------------------------------------------
+
+
+RELACIÓN CON HEPHAESTUS
+
+
+HEPHAESTUS mide la capacidad estructural de ejecución.
+
+
+ANANKE mide la capacidad de recuperación.
+
+
+Por tanto:
+
+
+A ≠ H
+
+
+pero existe dependencia funcional:
+
+
+A = f(H, L, ρ)
+
+
+donde:
+
+
+H = capacidad organizacional
+
+
+L = aprendizaje institucional
+
+
+ρ = recurrencia del evento
+
+
+Una organización con bajo HEPHAESTUS difícilmente alcanzará un ANANKE elevado de forma sostenida.
+
+
+--------------------------------------------------------------------
+
+
+RELACIÓN CON NEXARYON-CI
+
+
+ANANKE no modifica directamente la Convergencia.
+
+
+Su función consiste en modular el impacto de los eventos organizacionales sobre la ejecución.
+
+
+Cuando ocurre una desviación:
+
+
+Impacto Ejecutable = Impacto Inicial · (1 − A/100)
+
+
+De esta manera:
+
+
+A elevado absorbe gran parte del efecto negativo.
+
+
+A bajo amplifica las consecuencias del evento.
+
+
+--------------------------------------------------------------------
+
+
+INTERPRETACIÓN CONCEPTUAL
+
+
+Puede entenderse mediante una analogía con la ingeniería de control.
+
+
+HEPHAESTUS representa la capacidad nominal del sistema.
+
+
+ANANKE representa el comportamiento dinámico del sistema cuando aparece una perturbación.
+
+
+Un sistema con alto ANANKE detecta rápidamente los errores, corrige la desviación, aprende del evento y regresa a su estado estable sin afectar significativamente la confianza del cliente.
+
+
+Por el contrario, un sistema con bajo ANANKE requiere múltiples intervenciones, genera retrabajo, aumenta la incertidumbre y pierde capacidad de recuperación.
+
+
+ANANKE constituye el indicador de resiliencia organizacional dentro del ecosistema AETHRYON, permitiendo cuantificar la capacidad de una organización para absorber perturbaciones y mantener la continuidad operacional sin comprometer el cumplimiento de su propuesta de valor.

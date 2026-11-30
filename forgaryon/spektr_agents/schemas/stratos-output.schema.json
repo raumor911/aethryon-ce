@@ -1,0 +1,579 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:spektr:agent:stratos:0.2.1",
+  "title": "SPEKTR STRATOS stage output 0.2.1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "SPEKTR-STAGE-0.2.1"
+    },
+    "agent_id": {
+      "const": "SPEKTR_STRATOS"
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "domain": {
+      "enum": [
+        "architecture_modular",
+        "construction",
+        "software",
+        "business",
+        "operations",
+        "other"
+      ]
+    },
+    "stage_status": {
+      "enum": [
+        "proposed",
+        "requires_review",
+        "blocked"
+      ]
+    },
+    "input_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "model_provenance": {
+      "type": "object",
+      "properties": {
+        "provider": {
+          "enum": [
+            "openai",
+            "anthropic",
+            "human",
+            "other"
+          ]
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prompt_version": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "provider",
+        "model",
+        "prompt_version"
+      ],
+      "additionalProperties": false
+    },
+    "payload": {
+      "type": "object",
+      "properties": {
+        "context_media": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "medium": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "known",
+                  "estimated",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              "findings": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "statement": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "status": {
+                      "type": "string",
+                      "enum": [
+                        "known",
+                        "estimated",
+                        "unknown",
+                        "not_applicable"
+                      ]
+                    },
+                    "evidence_ids": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                      },
+                      "uniqueItems": true
+                    }
+                  },
+                  "required": [
+                    "statement",
+                    "status",
+                    "evidence_ids"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 0
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                },
+                "uniqueItems": true
+              },
+              "non_applicability_reason": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "medium",
+              "status",
+              "findings",
+              "evidence_ids",
+              "non_applicability_reason"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "stakeholders": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+              },
+              "role": {
+                "type": "string",
+                "minLength": 1
+              },
+              "activities": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                },
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "id",
+              "role",
+              "activities",
+              "evidence_ids"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "causal_chain": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+              },
+              "cause": {
+                "type": "string",
+                "minLength": 1
+              },
+              "effect": {
+                "type": "string",
+                "minLength": 1
+              },
+              "objective": {
+                "type": "string",
+                "minLength": 1
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "known",
+                  "estimated",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                },
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "id",
+              "cause",
+              "effect",
+              "objective",
+              "status",
+              "evidence_ids"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "scope_axes": {
+          "type": "object",
+          "properties": {
+            "ubicacion": {
+              "type": "object",
+              "properties": {
+                "statement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "known",
+                    "estimated",
+                    "unknown",
+                    "not_applicable"
+                  ]
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                  },
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "statement",
+                "status",
+                "evidence_ids"
+              ],
+              "additionalProperties": false
+            },
+            "funcion": {
+              "type": "object",
+              "properties": {
+                "statement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "known",
+                    "estimated",
+                    "unknown",
+                    "not_applicable"
+                  ]
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                  },
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "statement",
+                "status",
+                "evidence_ids"
+              ],
+              "additionalProperties": false
+            },
+            "tecnologia": {
+              "type": "object",
+              "properties": {
+                "statement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "known",
+                    "estimated",
+                    "unknown",
+                    "not_applicable"
+                  ]
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                  },
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "statement",
+                "status",
+                "evidence_ids"
+              ],
+              "additionalProperties": false
+            },
+            "psicologia": {
+              "type": "object",
+              "properties": {
+                "statement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "known",
+                    "estimated",
+                    "unknown",
+                    "not_applicable"
+                  ]
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                  },
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "statement",
+                "status",
+                "evidence_ids"
+              ],
+              "additionalProperties": false
+            },
+            "flexibilidad": {
+              "type": "object",
+              "properties": {
+                "statement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "known",
+                    "estimated",
+                    "unknown",
+                    "not_applicable"
+                  ]
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                  },
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "statement",
+                "status",
+                "evidence_ids"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "ubicacion",
+            "funcion",
+            "tecnologia",
+            "psicologia",
+            "flexibilidad"
+          ],
+          "additionalProperties": false
+        },
+        "needs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                },
+                "uniqueItems": true
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "known",
+                  "estimated",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              "acceptance_criterion": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "description",
+              "evidence_ids",
+              "status",
+              "acceptance_criterion"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "constraints": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1
+              },
+              "category": {
+                "type": "string",
+                "minLength": 1
+              },
+              "critical": {
+                "type": "boolean"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "known",
+                  "estimated",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+                },
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "id",
+              "description",
+              "category",
+              "critical",
+              "status",
+              "evidence_ids"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "unknowns": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,95}$"
+              },
+              "question": {
+                "type": "string",
+                "minLength": 1
+              },
+              "blocks": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0
+              },
+              "resolution_owner": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "question",
+              "blocks",
+              "resolution_owner"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "context_media",
+        "stakeholders",
+        "causal_chain",
+        "scope_axes",
+        "needs",
+        "constraints",
+        "unknowns"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "agent_id",
+    "case_id",
+    "revision",
+    "domain",
+    "stage_status",
+    "input_refs",
+    "model_provenance",
+    "payload"
+  ],
+  "additionalProperties": false
+}

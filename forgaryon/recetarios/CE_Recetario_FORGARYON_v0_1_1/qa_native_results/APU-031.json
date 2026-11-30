@@ -1,0 +1,163 @@
+{
+  "runtime": "2.3.0",
+  "project_id": "CE-APU-QA-APU-031",
+  "scope_version": "RESOURCE-REPLAY-0.1.0",
+  "input_sha256": "13f5d02243e05e0129e80dacf908b4fff0935b8053bb2b96935c817b0e76ca7c",
+  "state": "E3",
+  "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+  "lines": [
+    {
+      "id": "APU-031",
+      "description": "Salida sanitaria para coladera a base de tubería de pvc, incluye: una coladera de pvc, un cespolde bote, una yee reducción sencilla de 4\"x2 y 1 m. de tubo de 2\" y 1.5 m. de tubo de 4\", incluye: materiales, instalación, mano de obra, pruebas, equipo y herramienta.",
+      "quantity": "1",
+      "unit": "SAL",
+      "direct_unrounded": "950.2670",
+      "direct": "950.27",
+      "resources": [
+        {
+          "id": "APU-031-R001",
+          "amount_unrounded": "120.63"
+        },
+        {
+          "id": "APU-031-R002",
+          "amount_unrounded": "95.33"
+        },
+        {
+          "id": "APU-031-R003",
+          "amount_unrounded": "43.74"
+        },
+        {
+          "id": "APU-031-R004",
+          "amount_unrounded": "34.72"
+        },
+        {
+          "id": "APU-031-R005",
+          "amount_unrounded": "9.73"
+        },
+        {
+          "id": "APU-031-R006",
+          "amount_unrounded": "149.74"
+        },
+        {
+          "id": "APU-031-R007",
+          "amount_unrounded": "472.74"
+        },
+        {
+          "id": "APU-031-R008",
+          "amount_unrounded": "14.1822"
+        },
+        {
+          "id": "APU-031-R009",
+          "amount_unrounded": "9.4548"
+        }
+      ]
+    }
+  ],
+  "budget_analysis": {
+    "status": "NOT_ASSESSED",
+    "stage": "preliminary",
+    "band": "0.15",
+    "reason": "client budget not provided",
+    "final_fit": false,
+    "direct_cost_drivers": [
+      {
+        "id": "APU-031",
+        "description": "Salida sanitaria para coladera a base de tubería de pvc, incluye: una coladera de pvc, un cespolde bote, una yee reducción sencilla de 4\"x2 y 1 m. de tubo de 2\" y 1.5 m. de tubo de 4\", incluye: materiales, instalación, mano de obra, pruebas, equipo y herramienta.",
+        "direct": "950.27"
+      }
+    ]
+  },
+  "compliance_analysis": {
+    "status": "REVIEW",
+    "issues": [
+      "Municipality, state and MX country required for local applicability",
+      "Use case and complete process/hazard inventory required",
+      "LOCAL-CONSTRUCTION-PC: applicability review missing",
+      "Material zone inventory not defined"
+    ],
+    "rules": [
+      {
+        "rule_id": "LOCAL-CONSTRUCTION-PC",
+        "status": "REVIEW",
+        "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+        "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+      }
+    ],
+    "materials": [],
+    "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+  },
+  "totals": {
+    "commercial_model": "standard_company",
+    "direct": "950.27",
+    "indirect": "0.00",
+    "finance": "0.00",
+    "risk": "0.00",
+    "cost": "950.27",
+    "production_cost": "950.27",
+    "sale_net": "1330.38",
+    "vat": "212.86",
+    "sale_total": "1543.24",
+    "gross_profit": "380.11",
+    "commission": "0.00",
+    "profit_after_commission": "380.11",
+    "markup_on_production_cost": "0.40000210466498995022467298767718648384",
+    "margin_on_sale_net": "0.28571535952133976758520122070385904779",
+    "retained_markup_on_cost": "0.40000210466498995022467298767718648384",
+    "rounding": "round direct lines then sale net then tax; HALF_UP",
+    "indirect_base": "950.27",
+    "profit_basis": "full production cost"
+  },
+  "issues": [],
+  "audit": [
+    {
+      "module": "M00",
+      "status": "PASS",
+      "detail": "Version and identifiers checked"
+    },
+    {
+      "module": "M01",
+      "status": "PASS",
+      "detail": "Intake and evidence registered"
+    },
+    {
+      "module": "M02",
+      "status": "PROVISIONAL",
+      "detail": "Design recorded; runtime does not infer structure from imagery"
+    },
+    {
+      "module": "M02C",
+      "status": "REVIEW",
+      "detail": "Regulatory and material screening; no certification issued"
+    },
+    {
+      "module": "M03",
+      "status": "PASS",
+      "detail": "Quantity generators and units checked"
+    },
+    {
+      "module": "M04",
+      "status": "PASS",
+      "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+    },
+    {
+      "module": "M05",
+      "status": "PASS",
+      "detail": "Resources, purchasing and recipe totals calculated"
+    },
+    {
+      "module": "M06",
+      "status": "PASS",
+      "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+    },
+    {
+      "module": "M07",
+      "status": "PASS",
+      "detail": "Arithmetic validated; empirical precision remains unvalidated"
+    },
+    {
+      "module": "M08",
+      "status": "PROVISIONAL",
+      "detail": "Calculated data ready for agent draft; no document or external sending performed"
+    }
+  ]
+}

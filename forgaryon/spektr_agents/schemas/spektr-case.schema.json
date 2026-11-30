@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rauvia.com.mx/schemas/spektr-case-0.2.0.json",
+  "title": "SPEKTR case input for GPT/Claude",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "SPEKTR-CASE-0.2.0"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+    },
+    "domain": {
+      "enum": [
+        "architecture_modular",
+        "construction",
+        "business",
+        "software",
+        "operations",
+        "other"
+      ]
+    },
+    "objective": {
+      "type": "string",
+      "minLength": 1
+    },
+    "site_or_environment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_cutoff": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "requirements_source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "known",
+              "unknown",
+              "estimated",
+              "not_applicable"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "description",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "llm_input_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "external_action_authorized": {
+      "const": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "case_id",
+    "domain",
+    "objective",
+    "site_or_environment",
+    "evidence_cutoff",
+    "evidence_refs",
+    "requirements_source_refs",
+    "constraints",
+    "llm_input_text",
+    "external_action_authorized"
+  ],
+  "additionalProperties": false
+}

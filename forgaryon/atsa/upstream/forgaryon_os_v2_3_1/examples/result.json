@@ -1,0 +1,438 @@
+{
+  "runtime": "2.0.0",
+  "project_id": "DEMO-HER-002",
+  "scope_version": "1",
+  "input_sha256": "a93e42954b1491cf2e96454e8b4e0ba0c2bca00856ca7225743e055701f062ec",
+  "state": "E3",
+  "precision_status": "UNVALIDATED",
+  "lines": [
+    {
+      "id": "L1",
+      "description": "Refuerzo histórico de 6 metros para demostración",
+      "quantity": "6",
+      "unit": "m",
+      "direct_unrounded": "1740.10933966799997000",
+      "direct": "1740.11",
+      "resources": [
+        {
+          "id": "R1",
+          "amount_unrounded": "676.58922450"
+        },
+        {
+          "id": "R2",
+          "amount_unrounded": "79.200003168"
+        },
+        {
+          "id": "R3",
+          "amount_unrounded": "211.0992"
+        },
+        {
+          "id": "R4",
+          "amount_unrounded": "749.99999999999997000"
+        },
+        {
+          "id": "TOOL",
+          "amount_unrounded": "6.332976"
+        },
+        {
+          "id": "EPP",
+          "amount_unrounded": "6.332976"
+        },
+        {
+          "id": "SCAFF",
+          "amount_unrounded": "10.554960"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "direct": "1740.11",
+    "indirect": "87.01",
+    "finance": "0.00",
+    "risk": "0.00",
+    "cost": "1827.12",
+    "sale_net": "2466.61",
+    "vat": "394.66",
+    "sale_total": "2861.27",
+    "commission": "0.00",
+    "profit_after_commission": "639.49",
+    "rounding": "round direct lines then sale net then tax; HALF_UP"
+  },
+  "issues": [],
+  "audit": [
+    {
+      "module": "M00",
+      "status": "PASS",
+      "detail": "Version and identifiers checked"
+    },
+    {
+      "module": "M01",
+      "status": "PASS",
+      "detail": "Intake and evidence registered"
+    },
+    {
+      "module": "M02",
+      "status": "PROVISIONAL",
+      "detail": "Design recorded; runtime does not infer structure from imagery"
+    },
+    {
+      "module": "M03",
+      "status": "PASS",
+      "detail": "Quantity generators and units checked"
+    },
+    {
+      "module": "M04",
+      "status": "PASS",
+      "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+    },
+    {
+      "module": "M05",
+      "status": "PASS",
+      "detail": "Resources, purchasing and recipe totals calculated"
+    },
+    {
+      "module": "M06",
+      "status": "PASS",
+      "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+    },
+    {
+      "module": "M07",
+      "status": "PASS",
+      "detail": "Arithmetic validated; empirical precision remains unvalidated"
+    },
+    {
+      "module": "M08",
+      "status": "PROVISIONAL",
+      "detail": "Calculated data ready for agent draft; no document or external sending performed"
+    }
+  ],
+  "scenarios": {
+    "BASE": {
+      "runtime": "2.0.0",
+      "project_id": "DEMO-HER-002",
+      "scope_version": "1",
+      "input_sha256": "a93e42954b1491cf2e96454e8b4e0ba0c2bca00856ca7225743e055701f062ec",
+      "state": "E3",
+      "precision_status": "UNVALIDATED",
+      "lines": [
+        {
+          "id": "L1",
+          "description": "Refuerzo histórico de 6 metros para demostración",
+          "quantity": "6",
+          "unit": "m",
+          "direct_unrounded": "1740.10933966799997000",
+          "direct": "1740.11",
+          "resources": [
+            {
+              "id": "R1",
+              "amount_unrounded": "676.58922450"
+            },
+            {
+              "id": "R2",
+              "amount_unrounded": "79.200003168"
+            },
+            {
+              "id": "R3",
+              "amount_unrounded": "211.0992"
+            },
+            {
+              "id": "R4",
+              "amount_unrounded": "749.99999999999997000"
+            },
+            {
+              "id": "TOOL",
+              "amount_unrounded": "6.332976"
+            },
+            {
+              "id": "EPP",
+              "amount_unrounded": "6.332976"
+            },
+            {
+              "id": "SCAFF",
+              "amount_unrounded": "10.554960"
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "direct": "1740.11",
+        "indirect": "87.01",
+        "finance": "0.00",
+        "risk": "0.00",
+        "cost": "1827.12",
+        "sale_net": "2466.61",
+        "vat": "394.66",
+        "sale_total": "2861.27",
+        "commission": "0.00",
+        "profit_after_commission": "639.49",
+        "rounding": "round direct lines then sale net then tax; HALF_UP"
+      },
+      "issues": [],
+      "audit": [
+        {
+          "module": "M00",
+          "status": "PASS",
+          "detail": "Version and identifiers checked"
+        },
+        {
+          "module": "M01",
+          "status": "PASS",
+          "detail": "Intake and evidence registered"
+        },
+        {
+          "module": "M02",
+          "status": "PROVISIONAL",
+          "detail": "Design recorded; runtime does not infer structure from imagery"
+        },
+        {
+          "module": "M03",
+          "status": "PASS",
+          "detail": "Quantity generators and units checked"
+        },
+        {
+          "module": "M04",
+          "status": "PASS",
+          "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+        },
+        {
+          "module": "M05",
+          "status": "PASS",
+          "detail": "Resources, purchasing and recipe totals calculated"
+        },
+        {
+          "module": "M06",
+          "status": "PASS",
+          "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+        },
+        {
+          "module": "M07",
+          "status": "PASS",
+          "detail": "Arithmetic validated; empirical precision remains unvalidated"
+        },
+        {
+          "module": "M08",
+          "status": "PROVISIONAL",
+          "detail": "Calculated data ready for agent draft; no document or external sending performed"
+        }
+      ]
+    },
+    "MO_MAS_10": {
+      "runtime": "2.0.0",
+      "project_id": "DEMO-HER-002",
+      "scope_version": "1",
+      "input_sha256": "d8e980298140954404e9455a671fe72432f6adbfa52541cbe53078d84ba6ecdb",
+      "state": "E3",
+      "precision_status": "UNVALIDATED",
+      "lines": [
+        {
+          "id": "L1",
+          "description": "Refuerzo histórico de 6 metros para demostración",
+          "quantity": "6",
+          "unit": "m",
+          "direct_unrounded": "1763.54135086799997000",
+          "direct": "1763.54",
+          "resources": [
+            {
+              "id": "R1",
+              "amount_unrounded": "676.58922450"
+            },
+            {
+              "id": "R2",
+              "amount_unrounded": "79.200003168"
+            },
+            {
+              "id": "R3",
+              "amount_unrounded": "232.20912"
+            },
+            {
+              "id": "R4",
+              "amount_unrounded": "749.99999999999997000"
+            },
+            {
+              "id": "TOOL",
+              "amount_unrounded": "6.9662736"
+            },
+            {
+              "id": "EPP",
+              "amount_unrounded": "6.9662736"
+            },
+            {
+              "id": "SCAFF",
+              "amount_unrounded": "11.6104560"
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "direct": "1763.54",
+        "indirect": "88.18",
+        "finance": "0.00",
+        "risk": "0.00",
+        "cost": "1851.72",
+        "sale_net": "2499.82",
+        "vat": "399.97",
+        "sale_total": "2899.79",
+        "commission": "0.00",
+        "profit_after_commission": "648.10",
+        "rounding": "round direct lines then sale net then tax; HALF_UP"
+      },
+      "issues": [],
+      "audit": [
+        {
+          "module": "M00",
+          "status": "PASS",
+          "detail": "Version and identifiers checked"
+        },
+        {
+          "module": "M01",
+          "status": "PASS",
+          "detail": "Intake and evidence registered"
+        },
+        {
+          "module": "M02",
+          "status": "PROVISIONAL",
+          "detail": "Design recorded; runtime does not infer structure from imagery"
+        },
+        {
+          "module": "M03",
+          "status": "PASS",
+          "detail": "Quantity generators and units checked"
+        },
+        {
+          "module": "M04",
+          "status": "PASS",
+          "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+        },
+        {
+          "module": "M05",
+          "status": "PASS",
+          "detail": "Resources, purchasing and recipe totals calculated"
+        },
+        {
+          "module": "M06",
+          "status": "PASS",
+          "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+        },
+        {
+          "module": "M07",
+          "status": "PASS",
+          "detail": "Arithmetic validated; empirical precision remains unvalidated"
+        },
+        {
+          "module": "M08",
+          "status": "PROVISIONAL",
+          "detail": "Calculated data ready for agent draft; no document or external sending performed"
+        }
+      ]
+    },
+    "PRODUCTIVIDAD_MENOS_20": {
+      "runtime": "2.0.0",
+      "project_id": "DEMO-HER-002",
+      "scope_version": "1",
+      "input_sha256": "859725ae92c3da7748c9d11a70c116fbd51e599b461dd1251aff60820e390206",
+      "state": "E3",
+      "precision_status": "UNVALIDATED",
+      "lines": [
+        {
+          "id": "L1",
+          "description": "Refuerzo histórico de 6 metros para demostración",
+          "quantity": "6",
+          "unit": "m",
+          "direct_unrounded": "1798.68936766799997000",
+          "direct": "1798.69",
+          "resources": [
+            {
+              "id": "R1",
+              "amount_unrounded": "676.58922450"
+            },
+            {
+              "id": "R2",
+              "amount_unrounded": "79.200003168"
+            },
+            {
+              "id": "R3",
+              "amount_unrounded": "263.8740"
+            },
+            {
+              "id": "R4",
+              "amount_unrounded": "749.99999999999997000"
+            },
+            {
+              "id": "TOOL",
+              "amount_unrounded": "7.916220"
+            },
+            {
+              "id": "EPP",
+              "amount_unrounded": "7.916220"
+            },
+            {
+              "id": "SCAFF",
+              "amount_unrounded": "13.193700"
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "direct": "1798.69",
+        "indirect": "89.93",
+        "finance": "0.00",
+        "risk": "0.00",
+        "cost": "1888.62",
+        "sale_net": "2549.64",
+        "vat": "407.94",
+        "sale_total": "2957.58",
+        "commission": "0.00",
+        "profit_after_commission": "661.02",
+        "rounding": "round direct lines then sale net then tax; HALF_UP"
+      },
+      "issues": [],
+      "audit": [
+        {
+          "module": "M00",
+          "status": "PASS",
+          "detail": "Version and identifiers checked"
+        },
+        {
+          "module": "M01",
+          "status": "PASS",
+          "detail": "Intake and evidence registered"
+        },
+        {
+          "module": "M02",
+          "status": "PROVISIONAL",
+          "detail": "Design recorded; runtime does not infer structure from imagery"
+        },
+        {
+          "module": "M03",
+          "status": "PASS",
+          "detail": "Quantity generators and units checked"
+        },
+        {
+          "module": "M04",
+          "status": "PASS",
+          "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+        },
+        {
+          "module": "M05",
+          "status": "PASS",
+          "detail": "Resources, purchasing and recipe totals calculated"
+        },
+        {
+          "module": "M06",
+          "status": "PASS",
+          "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+        },
+        {
+          "module": "M07",
+          "status": "PASS",
+          "detail": "Arithmetic validated; empirical precision remains unvalidated"
+        },
+        {
+          "module": "M08",
+          "status": "PROVISIONAL",
+          "detail": "Calculated data ready for agent draft; no document or external sending performed"
+        }
+      ]
+    }
+  }
+}

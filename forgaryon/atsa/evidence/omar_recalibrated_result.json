@@ -1,0 +1,142 @@
+{
+  "algorithm": "historical-profile-adapter-1.0.0",
+  "status": "HISTORICAL_REPRODUCTION_ONLY",
+  "input_sha256": "f9304a01cf1ec20e53a625b5af3cbba4d8d8d2b659a63dec895f398c68b30f18",
+  "profile_sha256": "29e00d61f810e4cdd9817f97bf07586aeea346cfaa506487012897ae8728d335",
+  "profile_version": "1.1.0",
+  "commercial_parameters": {
+    "indirect_rate": "0.049290735840270758327749321400583765857647446308305602562209678701632045792683619",
+    "finance_rate": "0.015",
+    "profit_rate": "0.2",
+    "commission_rate": "0.04",
+    "vat": "0.16"
+  },
+  "line_profit_rates": {
+    "CONT": "0.2",
+    "H01": "0.2",
+    "H02": "0.2",
+    "H04b": "0.2",
+    "H06": "0.2",
+    "H07": "0.2",
+    "H08": "0.2",
+    "AC01": "0.2",
+    "LOAD": "0.2",
+    "TRUCK": "0.2"
+  },
+  "aggregate_profit_rate": "0.2",
+  "totals": {
+    "commercial_model": "historical_additive",
+    "direct": "122150.42",
+    "indirect": "3378.90",
+    "finance": "1028.26",
+    "risk": "0.00",
+    "cost": "126557.58",
+    "production_cost": "126557.58",
+    "sale_net": "140267.66",
+    "vat": "22442.83",
+    "sale_total": "162710.49",
+    "gross_profit": "13710.08",
+    "commission": "548.40",
+    "profit_after_commission": "13161.68",
+    "markup_on_production_cost": "0.1083307960463820059889025255",
+    "margin_on_sale_net": "0.09774229538042045189115072141",
+    "retained_markup_on_cost": "0.1039975639061772673632788124",
+    "rounding": "round direct lines then sale net then tax; HALF_UP",
+    "indirect_base": "68550.42",
+    "profit_basis": "eligible direct"
+  },
+  "line_comparison": [
+    {
+      "id": "AC01",
+      "direct": "2360.70",
+      "source_sale_net": "2984.61",
+      "model_sale_net": "2984.61",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "CONT",
+      "direct": "44500.00",
+      "source_sale_net": "44500.00",
+      "model_sale_net": "44500.00",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "H01",
+      "direct": "2641.47",
+      "source_sale_net": "3339.59",
+      "model_sale_net": "3339.59",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "H02",
+      "direct": "16106.22",
+      "source_sale_net": "20362.94",
+      "model_sale_net": "20362.94",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "H04b",
+      "direct": "9043.14",
+      "source_sale_net": "11433.16",
+      "model_sale_net": "11433.16",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "H06",
+      "direct": "12209.28",
+      "source_sale_net": "15436.08",
+      "model_sale_net": "15436.08",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "H07",
+      "direct": "10385.70",
+      "source_sale_net": "13130.55",
+      "model_sale_net": "13130.54",
+      "difference": "-0.01",
+      "error_pct": "-0.00007615827212112211598143261326"
+    },
+    {
+      "id": "H08",
+      "direct": "15803.91",
+      "source_sale_net": "19980.73",
+      "model_sale_net": "19980.74",
+      "difference": "0.01",
+      "error_pct": "0.00005004822146137803773936187517"
+    },
+    {
+      "id": "LOAD",
+      "direct": "1600.00",
+      "source_sale_net": "1600.00",
+      "model_sale_net": "1600.00",
+      "difference": "0.00",
+      "error_pct": "0"
+    },
+    {
+      "id": "TRUCK",
+      "direct": "7500.00",
+      "source_sale_net": "7500.00",
+      "model_sale_net": "7500.00",
+      "difference": "0.00",
+      "error_pct": "0"
+    }
+  ],
+  "emit_allowed": false,
+  "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+  "limitations": [
+    "No independent predictive validation; no universal 5% guarantee.",
+    "Commercial replay only; direct costs are copied from the same quote, without resource recipes or actual costs.",
+    "n=1 project; Spanish and English pages are not independent projects.",
+    "Date-only quote date normalized to 00:00Z, not an observed signing time.",
+    "Container, loading and transport exclusions apply only to this historical scope.",
+    "Current CE policy of 40% markup on full production cost is preserved outside replay; no historical 20% transfer.",
+    "The historical validity window permits replay, not reuse of July prices as current prices."
+  ],
+  "result_sha256": "dadc4853eb9a7bd19453acf3c7b0b47635c5365b101be63ef38f8253c5f8c6c6"
+}

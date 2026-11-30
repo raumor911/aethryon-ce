@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "execution-plan.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "policy_version": {
+      "const": "AF-INTEROP-0.1.0"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "request_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "oryon_level": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "review_depth": {
+      "type": "string",
+      "enum": [
+        "standard",
+        "enhanced"
+      ]
+    },
+    "field_bindings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "target": {
+            "const": "commercial.risk_fixed"
+          },
+          "method": {
+            "const": "sum_documented_amounts"
+          },
+          "currency": {
+            "const": "MXN"
+          },
+          "value": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "amount": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "id",
+                "amount",
+                "evidence_ids",
+                "reason"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 0
+          }
+        },
+        "required": [
+          "target",
+          "method",
+          "currency",
+          "value",
+          "items"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "modules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "M00",
+              "M01",
+              "M02",
+              "M02C",
+              "M03",
+              "M04",
+              "M05",
+              "M06",
+              "M07",
+              "M08"
+            ]
+          },
+          "depends_on": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "status": {
+            "const": "planned"
+          }
+        },
+        "required": [
+          "id",
+          "depends_on",
+          "status"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 10
+    },
+    "omitted": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "reason"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "external_action_authorized": {
+      "const": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "policy_version",
+    "project_id",
+    "request_sha256",
+    "oryon_level",
+    "review_depth",
+    "field_bindings",
+    "modules",
+    "omitted",
+    "external_action_authorized"
+  ],
+  "additionalProperties": false
+}

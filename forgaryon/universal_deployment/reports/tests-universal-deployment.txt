@@ -1,0 +1,42 @@
+test_action_parameters_unknown_or_wrong_type (test_deployment.DeploymentTests) ... ok
+test_action_quantity_units (test_deployment.DeploymentTests) ... ok
+test_all_registered_actions_have_positive_cross_domain_fixture (test_deployment.DeploymentTests) ... ok
+test_artifact_external_evidence (test_deployment.DeploymentTests) ... ok
+test_artifact_producer_requires_dependency (test_deployment.DeploymentTests) ... ok
+test_artifact_type_mismatch (test_deployment.DeploymentTests) ... ok
+test_budget_leaf_double_assignment (test_deployment.DeploymentTests) ... ok
+test_cli_preserves_existing_output (test_deployment.DeploymentTests) ... ok
+test_deep_operational_dag_without_recursive_scheduler (test_deployment.DeploymentTests) ... ok
+test_derived_phase_barriers_and_relative_hours (test_deployment.DeploymentTests) ... ok
+test_domain_golden_sequences_and_costs (test_deployment.DeploymentTests) ... ok
+test_durations_strict_no_floats (test_deployment.DeploymentTests) ... ok
+test_engineering_discipline_matches_domain (test_deployment.DeploymentTests) ... ok
+test_financial_hash_and_input_mismatch (test_deployment.DeploymentTests) ... ok
+test_fractional_duration_is_exact (test_deployment.DeploymentTests) ... ok
+test_frozen_financial_engine_exact_equality (test_deployment.DeploymentTests) ... ok
+test_implementation_manifest_and_envelope_hash (test_deployment.DeploymentTests) ... ok
+test_independent_process_reproducibility (test_deployment.DeploymentTests) ... ok
+test_input_unchanged_and_parallel_same (test_deployment.DeploymentTests) ... ok
+test_missing_artifact_duplicate_output (test_deployment.DeploymentTests) ... ok
+test_missing_domain_phase (test_deployment.DeploymentTests) ... ok
+test_no_external_actions_or_authorization (test_deployment.DeploymentTests) ... ok
+test_no_implicit_zero_cost_for_task (test_deployment.DeploymentTests) ... ok
+test_phase_role_domain_mismatch (test_deployment.DeploymentTests) ... ok
+test_physical_modular_action_rejects_digital_module (test_deployment.DeploymentTests) ... ok
+test_polymorphic_axes_are_closed (test_deployment.DeploymentTests) ... ok
+test_recurring_operation_is_activation_marker (test_deployment.DeploymentTests) ... ok
+test_resource_descriptor_classes (test_deployment.DeploymentTests) ... ok
+test_schema_registry_action_parity (test_deployment.DeploymentTests) ... ok
+test_stable_topology_under_task_and_phase_permutations (test_deployment.DeploymentTests) ... ok
+test_task_budgets_match_three_financial_totals (test_deployment.DeploymentTests) ... ok
+test_task_cycle_and_phase_cycle (test_deployment.DeploymentTests) ... ok
+test_unknown_action_and_missing_parameter (test_deployment.DeploymentTests) ... ok
+test_unknown_fields_and_duplicate_phase_ids (test_deployment.DeploymentTests) ... ok
+test_unknown_phase_and_empty_phase (test_deployment.DeploymentTests) ... ok
+test_unowned_leaf_and_assembly_assignment (test_deployment.DeploymentTests) ... ok
+test_unresolved_dependency (test_deployment.DeploymentTests) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 1.330s
+
+OK

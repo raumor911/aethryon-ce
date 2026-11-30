@@ -1,0 +1,46 @@
+test_ambient_decimal_context_does_not_change_results (test_calibration.CalibrationTests) ... ok
+test_approved_actual_cost_path_requires_external_trust (test_calibration.CalibrationTests) ... ok
+test_assembly_multiplier_not_mutated (test_calibration.CalibrationTests) ... ok
+test_consumption_ratio (test_calibration.CalibrationTests) ... ok
+test_context_is_mandatory (test_calibration.CalibrationTests) ... ok
+test_domain_mismatch_in_schema (test_calibration.CalibrationTests) ... ok
+test_duplicate_target (test_calibration.CalibrationTests) ... ok
+test_financial_cost_changes_and_tasks_reconcile (test_calibration.CalibrationTests) ... ok
+test_fit_before_evidence (test_calibration.CalibrationTests) ... ok
+test_four_domains_execute (test_calibration.CalibrationTests) ... ok
+test_future_evidence (test_calibration.CalibrationTests) ... ok
+test_incomplete_profile (test_calibration.CalibrationTests) ... ok
+test_input_immutable_and_no_double_application (test_calibration.CalibrationTests) ... ok
+test_json_duplicate_keys_and_nan (test_calibration.CalibrationTests) ... ok
+test_native_float_and_decimal_not_accepted (test_calibration.CalibrationTests) ... ok
+test_no_fake_sample_inflation (test_calibration.CalibrationTests) ... ok
+test_no_silent_unity_parameter (test_calibration.CalibrationTests) ... ok
+test_omar_cannot_be_live_estimate (test_calibration.CalibrationTests) ... ok
+test_price_multiply (test_calibration.CalibrationTests) ... ok
+test_productivity_inverse_not_direct (test_calibration.CalibrationTests) ... ok
+test_profile_domain_mismatch (test_calibration.CalibrationTests) ... ok
+test_profile_expiry (test_calibration.CalibrationTests) ... ok
+test_profile_hash_tampering (test_calibration.CalibrationTests) ... ok
+test_resource_outside_profile (test_calibration.CalibrationTests) ... ok
+test_scope_is_independent_plan_field (test_calibration.CalibrationTests) ... ok
+test_sequential_parallel_identical (test_calibration.CalibrationTests) ... ok
+test_shared_quantity_variable (test_calibration.CalibrationTests) ... ok
+test_synthetic_cannot_be_live (test_calibration.CalibrationTests) ... ok
+test_task_duration_requires_explicit_binding (test_calibration.CalibrationTests) ... ok
+test_train_validation_project_overlap (test_calibration.CalibrationTests) ... ok
+test_unit_mismatch (test_calibration.CalibrationTests) ... ok
+test_unknown_parameter_source (test_calibration.CalibrationTests) ... ok
+test_unused_parameter (test_calibration.CalibrationTests) ... ok
+test_zero_productivity_is_rejected (test_calibration.CalibrationTests) ... ok
+test_duplicate_commercial_binding (test_calibration.OmarTests) ... ok
+test_historical_decimal_context_is_isolated (test_calibration.OmarTests) ... ok
+test_historical_rate_not_hardcoded (test_calibration.OmarTests) ... ok
+test_missing_line_rule (test_calibration.OmarTests) ... ok
+test_no_productivity_inference (test_calibration.OmarTests) ... ok
+test_original_total_and_per_line_errors (test_calibration.OmarTests) ... ok
+test_source_hash_matches_original_bytes (test_calibration.OmarTests) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 0.406s
+
+OK

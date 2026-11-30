@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+# Repositorio PÚBLICO: nada de clientes ni precios reales de proyectos aquí.
+datos_locales/
+clientes/
+cotizaciones_reales/
+*.pdf
+.env

@@ -1,0 +1,179 @@
+{
+  "runtime": "2.3.0",
+  "project_id": "CE-APU-QA-APU-005",
+  "scope_version": "RESOURCE-REPLAY-0.1.0",
+  "input_sha256": "201ac90f2198e95bde6f8018b798b1a40d1fc23090667ce6367fb494a6308b99",
+  "state": "E3",
+  "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+  "lines": [
+    {
+      "id": "APU-005",
+      "description": "Fabricación de ventana proyectable de 0.70 x 0.30 m. hecha con marco a base de PTR de 2\"x 2\", 2 bisagras de barril de 1/2 y dos brazos hidraulicos, se usará la misma lámina retirada previamente, hecho con maquina de plasma boquillas y electrodos de 40 amp. Incluye: orejas para candado (2 juegos), material mano de obra, equipo, herramienta y todo lo necesario para su correcta ejecución",
+      "quantity": "1",
+      "unit": "ML",
+      "direct_unrounded": "2094.4658643678160640854252873563210000",
+      "direct": "2094.47",
+      "resources": [
+        {
+          "id": "APU-005-R001",
+          "amount_unrounded": "133.620689655172409971264367816091"
+        },
+        {
+          "id": "APU-005-R002",
+          "amount_unrounded": "100"
+        },
+        {
+          "id": "APU-005-R003",
+          "amount_unrounded": "52.799999999999999736"
+        },
+        {
+          "id": "APU-005-R004",
+          "amount_unrounded": "2.7155172413793107"
+        },
+        {
+          "id": "APU-005-R005",
+          "amount_unrounded": "229.88505747126434367816091954023"
+        },
+        {
+          "id": "APU-005-R006",
+          "amount_unrounded": "350"
+        },
+        {
+          "id": "APU-005-R007",
+          "amount_unrounded": "293.19333333333333333333333333333333334"
+        },
+        {
+          "id": "APU-005-R008",
+          "amount_unrounded": "300.0"
+        },
+        {
+          "id": "APU-005-R009",
+          "amount_unrounded": "450.0"
+        },
+        {
+          "id": "APU-005-R010",
+          "amount_unrounded": "150.0"
+        },
+        {
+          "id": "APU-005-R011",
+          "amount_unrounded": "8.7958000000000000000000000000000000002"
+        },
+        {
+          "id": "APU-005-R012",
+          "amount_unrounded": "8.7958000000000000000000000000000000002"
+        },
+        {
+          "id": "APU-005-R013",
+          "amount_unrounded": "14.659666666666666666666666666666666667"
+        }
+      ]
+    }
+  ],
+  "budget_analysis": {
+    "status": "NOT_ASSESSED",
+    "stage": "preliminary",
+    "band": "0.15",
+    "reason": "client budget not provided",
+    "final_fit": false,
+    "direct_cost_drivers": [
+      {
+        "id": "APU-005",
+        "description": "Fabricación de ventana proyectable de 0.70 x 0.30 m. hecha con marco a base de PTR de 2\"x 2\", 2 bisagras de barril de 1/2 y dos brazos hidraulicos, se usará la misma lámina retirada previamente, hecho con maquina de plasma boquillas y electrodos de 40 amp. Incluye: orejas para candado (2 juegos), material mano de obra, equipo, herramienta y todo lo necesario para su correcta ejecución",
+        "direct": "2094.47"
+      }
+    ]
+  },
+  "compliance_analysis": {
+    "status": "REVIEW",
+    "issues": [
+      "Municipality, state and MX country required for local applicability",
+      "Use case and complete process/hazard inventory required",
+      "LOCAL-CONSTRUCTION-PC: applicability review missing",
+      "Material zone inventory not defined"
+    ],
+    "rules": [
+      {
+        "rule_id": "LOCAL-CONSTRUCTION-PC",
+        "status": "REVIEW",
+        "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+        "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+      }
+    ],
+    "materials": [],
+    "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+  },
+  "totals": {
+    "commercial_model": "standard_company",
+    "direct": "2094.47",
+    "indirect": "0.00",
+    "finance": "0.00",
+    "risk": "0.00",
+    "cost": "2094.47",
+    "production_cost": "2094.47",
+    "sale_net": "2932.26",
+    "vat": "469.16",
+    "sale_total": "3401.42",
+    "gross_profit": "837.79",
+    "commission": "0.00",
+    "profit_after_commission": "837.79",
+    "markup_on_production_cost": "0.40000095489551055875710800345672174822",
+    "margin_on_sale_net": "0.28571477290554043638695067968051946280",
+    "retained_markup_on_cost": "0.40000095489551055875710800345672174822",
+    "rounding": "round direct lines then sale net then tax; HALF_UP",
+    "indirect_base": "2094.47",
+    "profit_basis": "full production cost"
+  },
+  "issues": [],
+  "audit": [
+    {
+      "module": "M00",
+      "status": "PASS",
+      "detail": "Version and identifiers checked"
+    },
+    {
+      "module": "M01",
+      "status": "PASS",
+      "detail": "Intake and evidence registered"
+    },
+    {
+      "module": "M02",
+      "status": "PROVISIONAL",
+      "detail": "Design recorded; runtime does not infer structure from imagery"
+    },
+    {
+      "module": "M02C",
+      "status": "REVIEW",
+      "detail": "Regulatory and material screening; no certification issued"
+    },
+    {
+      "module": "M03",
+      "status": "PASS",
+      "detail": "Quantity generators and units checked"
+    },
+    {
+      "module": "M04",
+      "status": "PASS",
+      "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+    },
+    {
+      "module": "M05",
+      "status": "PASS",
+      "detail": "Resources, purchasing and recipe totals calculated"
+    },
+    {
+      "module": "M06",
+      "status": "PASS",
+      "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+    },
+    {
+      "module": "M07",
+      "status": "PASS",
+      "detail": "Arithmetic validated; empirical precision remains unvalidated"
+    },
+    {
+      "module": "M08",
+      "status": "PROVISIONAL",
+      "detail": "Calculated data ready for agent draft; no document or external sending performed"
+    }
+  ]
+}

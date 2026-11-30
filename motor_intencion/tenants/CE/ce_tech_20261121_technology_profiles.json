@@ -1,0 +1,201 @@
+{
+  "run_id": "CE-TECH-20261121-001",
+  "sample": "homepage raw HTML technology signatures; heuristic, not server-side architecture proof.",
+  "profiles": {
+    "ALZA": {
+      "url": "https://alzasolutions.com.mx/",
+      "final_url": "https://alzasolutions.com.mx/",
+      "status": 200,
+      "generator": [
+        "performance-lab 3.9.0; plugins: ",
+        "Elementor 4.3.2; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+      ],
+      "signatures": [
+        "wordpress",
+        "elementor",
+        "jquery"
+      ],
+      "js_assets": 17,
+      "css_assets": 4,
+      "security_headers": {
+        "x-frame-options": "SAMEORIGIN",
+        "x-content-type-options": "nosniff",
+        "referrer-policy": "strict-origin-when-cross-origin"
+      },
+      "server": "cloudflare",
+      "cache_control": "no-cache, must-revalidate"
+    },
+    "MAS": {
+      "url": "https://contenedoresmas.com/",
+      "final_url": "https://contenedoresmas.com/",
+      "status": 200,
+      "generator": [
+        "WordPress 6.3.8"
+      ],
+      "signatures": [
+        "wordpress",
+        "woocommerce",
+        "jquery"
+      ],
+      "js_assets": 14,
+      "css_assets": 11,
+      "security_headers": {},
+      "server": null,
+      "cache_control": "max-age=3600, must-revalidate"
+    },
+    "OSCON": {
+      "url": "https://oscon.com.mx/",
+      "final_url": "https://oscon.com.mx/",
+      "status": 200,
+      "generator": [
+        "Elementor 3.33.6; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+      ],
+      "signatures": [
+        "wordpress",
+        "elementor",
+        "jquery"
+      ],
+      "js_assets": 17,
+      "css_assets": 39,
+      "security_headers": {
+        "strict-transport-security": "max-age=31536000;",
+        "x-content-type-options": "nosniff"
+      },
+      "server": "nginx",
+      "cache_control": null
+    },
+    "DRACONTAINERS": {
+      "url": "https://www.dracontainers.com/",
+      "final_url": "https://www.dracontainers.com/",
+      "status": 200,
+      "generator": [],
+      "signatures": [
+        "wordpress",
+        "jquery"
+      ],
+      "js_assets": 6,
+      "css_assets": 5,
+      "security_headers": {},
+      "server": "Apache",
+      "cache_control": null
+    },
+    "CE": {
+      "url": "https://creativosespacios.mx/",
+      "final_url": "https://creativosespacios.mx/",
+      "status": 200,
+      "generator": [],
+      "signatures": [
+        "vite"
+      ],
+      "js_assets": 1,
+      "css_assets": 1,
+      "security_headers": {
+        "x-frame-options": "SAMEORIGIN",
+        "x-content-type-options": "nosniff",
+        "referrer-policy": "strict-origin-when-cross-origin"
+      },
+      "server": "Apache",
+      "cache_control": "no-cache, no-store, must-revalidate"
+    },
+    "CONTEMEX": {
+      "url": "https://www.contemex.com/",
+      "final_url": "https://www.contemex.com/",
+      "status": 200,
+      "generator": [],
+      "signatures": [
+        "bootstrap",
+        "jquery"
+      ],
+      "js_assets": 9,
+      "css_assets": 4,
+      "security_headers": {
+        "strict-transport-security": "max-age=31536000",
+        "content-security-policy": "frame-ancestors 'self' https://*.jumpseller.com https://app.jivosite.com",
+        "x-frame-options": "SAMEORIGIN",
+        "x-content-type-options": "nosniff",
+        "referrer-policy": "strict-origin-when-cross-origin"
+      },
+      "server": "openresty",
+      "cache_control": "max-age=0, private, must-revalidate"
+    },
+    "SMARTCONTAINER": {
+      "url": "https://smartcontainer.com.mx/",
+      "final_url": "https://smartcontainer.com.mx/",
+      "status": 200,
+      "generator": [],
+      "signatures": [
+        "bootstrap"
+      ],
+      "js_assets": 2,
+      "css_assets": 4,
+      "security_headers": {
+        "strict-transport-security": "max-age=31536000",
+        "x-frame-options": "SAMEORIGIN",
+        "x-content-type-options": "nosniff",
+        "referrer-policy": "no-referrer-when-downgrade"
+      },
+      "server": "nginx",
+      "cache_control": null
+    },
+    "TPS": {
+      "url": "https://www.tpscontainer.com.mx/",
+      "final_url": "https://www.tpscontainer.com.mx/",
+      "status": 200,
+      "generator": [],
+      "signatures": [
+        "bootstrap",
+        "jquery"
+      ],
+      "js_assets": 8,
+      "css_assets": 4,
+      "security_headers": {
+        "strict-transport-security": "max-age=31536000",
+        "x-frame-options": "SAMEORIGIN",
+        "x-content-type-options": "nosniff",
+        "referrer-policy": "no-referrer-when-downgrade"
+      },
+      "server": "nginx",
+      "cache_control": "max-age=2592000"
+    },
+    "FLEXPACE": {
+      "url": "https://www.flexpace.com.mx/",
+      "final_url": "https://www.flexpace.com.mx/",
+      "status": 200,
+      "generator": [
+        "WordPress 7.1.3",
+        "Elementor 4.3.5; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto"
+      ],
+      "signatures": [
+        "wordpress",
+        "elementor",
+        "jquery"
+      ],
+      "js_assets": 23,
+      "css_assets": 48,
+      "security_headers": {},
+      "server": "Apache",
+      "cache_control": null
+    },
+    "COMMOSA": {
+      "url": "https://commosa.com.mx/",
+      "final_url": "https://commosa.com.mx/",
+      "status": 200,
+      "generator": [
+        "All in One SEO (AIOSEO) 5.0.3",
+        "WordPress 7.1.3",
+        "Elementor 3.29.2; features: additional_custom_breakpoints, e_local_google_fonts; settings: css_print_method-external, google_font-enabled, font_display-swap"
+      ],
+      "signatures": [
+        "wordpress",
+        "elementor",
+        "bootstrap",
+        "jquery"
+      ],
+      "js_assets": 37,
+      "css_assets": 56,
+      "security_headers": {},
+      "server": "Apache",
+      "cache_control": null
+    }
+  }
+}

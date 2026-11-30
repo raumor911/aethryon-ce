@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rauvia.com.mx/schemas/af-spektr-handoff-0.2.0.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "AF-SPEKTR-HANDOFF-0.2.0"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+    },
+    "spektr_solution_sha256": {
+      "type": "string",
+      "minLength": 1
+    },
+    "forgaryon_plan_sha256": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "mapping": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "spektr_component_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+          },
+          "forgaryon_node_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+          }
+        },
+        "required": [
+          "spektr_component_id",
+          "forgaryon_node_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "missing_component_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+      }
+    },
+    "status": {
+      "enum": [
+        "BLOCKED",
+        "READY_FOR_ENGINE"
+      ]
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "external_action_authorized": {
+      "const": false
+    },
+    "human_approval_required": {
+      "const": true
+    },
+    "aethryon_review_verified": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "case_id",
+    "spektr_solution_sha256",
+    "forgaryon_plan_sha256",
+    "mapping",
+    "missing_component_ids",
+    "status",
+    "blockers",
+    "external_action_authorized",
+    "human_approval_required",
+    "aethryon_review_verified"
+  ],
+  "additionalProperties": false
+}

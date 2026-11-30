@@ -1,0 +1,97 @@
+{
+  "schema_version": "SHA256-MANIFEST-0.1.0",
+  "created": "2026-10-31",
+  "package": "SPEKTR_FORGARYON_Interop_v0_2_0",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "61cbe43d03cbe552156babe1d037f144d86a61924bb96159f93071a3891513a1",
+      "size": 4562
+    },
+    {
+      "path": "VALIDACION.md",
+      "sha256": "e9a4d4f8738aa3ad31c5b2a9008a91d5e4906d331c075de76c59d88e0bd688f9",
+      "size": 2055
+    },
+    {
+      "path": "cli.py",
+      "sha256": "37c7d99993df55259edfaaea732bb6a03103d2b431b82e8786683d6c6d38b441",
+      "size": 1490
+    },
+    {
+      "path": "examples/modular_case.json",
+      "sha256": "77b61b7f8f7b9f2f148dbd0ad242a9b7db56a5874fc0284c09d7f7c9be863e7e",
+      "size": 775
+    },
+    {
+      "path": "examples/modular_mapping.json",
+      "sha256": "9ee6c2b00ab77a0c92d6d7a4e04017f0c8654340e11a188c4c38cefb3a09a9b3",
+      "size": 114
+    },
+    {
+      "path": "examples/modular_solution.json",
+      "sha256": "970b9b313365e53ed56bd3a12a76dec54a1e856049fd99b1d8ae1520aa4ff8ae",
+      "size": 2466
+    },
+    {
+      "path": "examples/software_case.json",
+      "sha256": "682e6dc8822d76a6359428a32f152201573a26e3ab4bb53bc8261dd221aa17ae",
+      "size": 751
+    },
+    {
+      "path": "examples/software_solution.json",
+      "sha256": "a112eb62b61c43de9225e50983a922d46643d1c0caeea418314aef5d653af1b8",
+      "size": 2342
+    },
+    {
+      "path": "policies/policy.json",
+      "sha256": "7d1994f804775f0a417c92e68cb8625482f2bddef119b338efb90f5e151a557b",
+      "size": 2243
+    },
+    {
+      "path": "policies/provider-prompts.json",
+      "sha256": "50b9b7efb9e77e702e9954abd659a978fa1ea1a7dbb21ae8fc2e6d1d94734efb",
+      "size": 1133
+    },
+    {
+      "path": "schemas/af-spektr-handoff.schema.json",
+      "sha256": "b48c0e28a8c8f5468d060e99cc267a813cc2106fee18f0d89d0352c7278063cb",
+      "size": 2036
+    },
+    {
+      "path": "schemas/spektr-case.schema.json",
+      "sha256": "7ddb32f5ba4621da79976a6932e55269081bb02535697290930d96ff06299c5a",
+      "size": 2198
+    },
+    {
+      "path": "schemas/spektr-solution.schema.json",
+      "sha256": "dac140460546ad4f7f67fa3007e054be60650eeac3662d57eaf67362febb3022",
+      "size": 9742
+    },
+    {
+      "path": "spektr/__init__.py",
+      "sha256": "77d5f0116c331c83bc8e42557f2f9dbb836bdb9a36f893efec9ae924761fefca",
+      "size": 210
+    },
+    {
+      "path": "spektr/core.py",
+      "sha256": "46e7a0778e3909b956ff4472a1b2877da26cf11c262ba5a990fa12f624a35617",
+      "size": 12018
+    },
+    {
+      "path": "spektr/forgaryon_bridge.py",
+      "sha256": "89540f86ca972263236d440dae26c70fb7747395f01e0118cc8f866252646560",
+      "size": 4257
+    },
+    {
+      "path": "spektr/model_adapter.py",
+      "sha256": "10ff2cf69182614f13f299260364261cbd693f00d105c60b765cd99e9d7948e2",
+      "size": 1203
+    },
+    {
+      "path": "tests/test_spektr.py",
+      "sha256": "126e7e91f146c2b777e6d349ae6c6971db01bb35203b954a2e9bc9d61c1f72be",
+      "size": 5157
+    }
+  ]
+}

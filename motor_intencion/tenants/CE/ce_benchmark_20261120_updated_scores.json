@@ -1,0 +1,141 @@
+{
+  "run_id": "CE-BENCH-20261120-002",
+  "axes": [
+    "CIV",
+    "TYCHE",
+    "Convergencia",
+    "Control_NOX",
+    "Evidencia",
+    "LLMO"
+  ],
+  "method": "Frozen 2026-11-09 peer estimates; CE only provisionally recalibrated on 2026-11-20 after deep inspection of its case-study page (named cases, contextual prose, anchors, descriptive image alts and CollectionPage/ItemList markup). Not a full contemporaneous re-score of peers.",
+  "scores": [
+    {
+      "empresa": "Dracontainers",
+      "CIV": 4.9,
+      "TYCHE": 4.9,
+      "Convergencia": 4.9,
+      "Control_NOX": 4.7,
+      "Evidencia": 4.9,
+      "LLMO": 4.8,
+      "total": 4.85,
+      "status": "historico_2026-11-09",
+      "rank": 1
+    },
+    {
+      "empresa": "Creativos Espacios",
+      "CIV": 4.4,
+      "TYCHE": 4.5,
+      "Convergencia": 4.9,
+      "Control_NOX": 4.4,
+      "Evidencia": 4.7,
+      "LLMO": 4.9,
+      "total": 4.63,
+      "status": "recalibracion_provisional_2026-11-20_narrativa_y_recuperabilidad",
+      "rank": 2
+    },
+    {
+      "empresa": "TPS Container",
+      "CIV": 4.3,
+      "TYCHE": 4.8,
+      "Convergencia": 4.5,
+      "Control_NOX": 4.1,
+      "Evidencia": 4.9,
+      "LLMO": 4.1,
+      "total": 4.45,
+      "status": "historico_2026-11-09",
+      "rank": 3
+    },
+    {
+      "empresa": "INKO",
+      "CIV": 4.5,
+      "TYCHE": 4.4,
+      "Convergencia": 4.7,
+      "Control_NOX": 4.8,
+      "Evidencia": 3.7,
+      "LLMO": 4.5,
+      "total": 4.43,
+      "status": "historico_2026-11-09",
+      "rank": 4
+    },
+    {
+      "empresa": "CONTEMEX",
+      "CIV": 4.1,
+      "TYCHE": 4.5,
+      "Convergencia": 4.2,
+      "Control_NOX": 4.0,
+      "Evidencia": 4.3,
+      "LLMO": 4.0,
+      "total": 4.18,
+      "status": "historico_2026-11-09",
+      "rank": 5
+    },
+    {
+      "empresa": "Conrent",
+      "CIV": 4.6,
+      "TYCHE": 4.0,
+      "Convergencia": 4.1,
+      "Control_NOX": 4.5,
+      "Evidencia": 3.8,
+      "LLMO": 3.9,
+      "total": 4.15,
+      "status": "historico_2026-11-09",
+      "rank": 6
+    },
+    {
+      "empresa": "Contenedores MAS+",
+      "CIV": 4.0,
+      "TYCHE": 4.4,
+      "Convergencia": 4.3,
+      "Control_NOX": 4.0,
+      "Evidencia": 3.9,
+      "LLMO": 4.0,
+      "total": 4.1,
+      "status": "historico_2026-11-09",
+      "rank": 7
+    },
+    {
+      "empresa": "GEX Contenedores",
+      "CIV": 4.3,
+      "TYCHE": 3.6,
+      "Convergencia": 4.3,
+      "Control_NOX": 4.3,
+      "Evidencia": 3.7,
+      "LLMO": 3.7,
+      "total": 3.98,
+      "status": "historico_2026-11-09",
+      "rank": 8
+    },
+    {
+      "empresa": "Container Spaces",
+      "CIV": 4.0,
+      "TYCHE": 4.6,
+      "Convergencia": 3.5,
+      "Control_NOX": 3.5,
+      "Evidencia": 4.6,
+      "LLMO": 3.3,
+      "total": 3.92,
+      "status": "historico_2026-11-09",
+      "rank": 9
+    }
+  ],
+  "ce_recalibration_evidence": {
+    "page": "https://creativosespacios.mx/proyectos-realizados-contenedores-modulares",
+    "observed_case_items": 11,
+    "observed_content_features": [
+      "named/use-case specific case entries",
+      "problem/solution context",
+      "explicit separation of project data from photo-observable claims",
+      "stable section anchors",
+      "descriptive image alt text",
+      "CollectionPage and ItemList structured data",
+      "links to relevant solution pages"
+    ],
+    "remaining_unknowns": [
+      "CE contractual role or scope for every case",
+      "client permission for every named case",
+      "date and delivery outcome for every case",
+      "LLM citations, rankings, traffic and conversion effect"
+    ]
+  }
+}

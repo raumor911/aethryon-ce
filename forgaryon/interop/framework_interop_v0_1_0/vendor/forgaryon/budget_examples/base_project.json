@@ -1,0 +1,613 @@
+{
+  "schema_version": "2.2.0",
+  "purpose": "budget_demo",
+  "project_id": "OMAR-20260716-COFFEE-B",
+  "scope_version": "POLICY40-1",
+  "date": "2026-07-16",
+  "currency": "MXN",
+  "budget": "180000",
+  "design": {
+    "basis": "Reproducción comercial de cotización histórica PDF página 1, incluye plataforma; no corresponde al proyecto actual sin terraza; demostración hipotética de tope $180,000 con IVA, techo transitable opcional",
+    "status": "provisional",
+    "required_coverage": [
+      "CONT",
+      "H01",
+      "H02",
+      "H04b",
+      "H06",
+      "H07",
+      "H08",
+      "AC01",
+      "LOAD",
+      "TRUCK"
+    ],
+    "issues": [
+      {
+        "id": "CAL-ONLY",
+        "status": "pending",
+        "detail": "Costos directos heredados del PDF; no son costos ejecutados ni nueva validación de estructura."
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "PDF1",
+      "source": "https://drive.google.com/file/d/1rv3atkXjHOgBBcGv9alGZjNTX-zi8LLg/view",
+      "locator": "Página 1 tabla amarilla DESGLOSE DE COSTOS",
+      "status": "observed"
+    }
+  ],
+  "prices": [
+    {
+      "id": "CONT",
+      "amount": "44500.00",
+      "purchase_unit": "item",
+      "content": "1",
+      "content_unit": "item",
+      "source": "https://drive.google.com/file/d/1rv3atkXjHOgBBcGv9alGZjNTX-zi8LLg/view",
+      "date": "2026-07-16",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": ".16",
+      "spec_expected": "Contenedor usado 20 ft",
+      "spec_observed": "Contenedor usado 20 ft",
+      "match": "exact",
+      "stock": "historical_not_current",
+      "freight_status": "as quoted, freight separate",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "PDF1",
+      "cost_level": "historical_lump_direct",
+      "note": "Direct total / quantity; not a resource-level production recipe"
+    },
+    {
+      "id": "H01",
+      "amount": "2641.47",
+      "purchase_unit": "item",
+      "content": "1",
+      "content_unit": "item",
+      "source": "https://drive.google.com/file/d/1rv3atkXjHOgBBcGv9alGZjNTX-zi8LLg/view",
+      "date": "2026-07-16",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": ".16",
+      "spec_expected": "Corte transversal",
+      "spec_observed": "Corte transversal",
+      "match": "exact",
+      "stock": "historical_not_current",
+      "freight_status": "as quoted, freight separate",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "PDF1",
+      "cost_level": "historical_lump_direct",
+      "note": "Direct total / quantity; not a resource-level production recipe"
+    },
+    {
+      "id": "H02",
+      "amount": "16106.22",
+      "purchase_unit": "item",
+      "content": "1",
+      "content_unit": "item",
+      "source": "https://drive.google.com/file/d/1rv3atkXjHOgBBcGv9alGZjNTX-zi8LLg/view",
+      "date": "2026-07-16",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": ".16",
+      "spec_expected": "Refuerzo en cara cortada",
+      "spec_observed": "Refuerzo en cara cortada",
+      "match": "exact",
+      "stock": "historical_not_current",
+      "freight_status": "as quoted, freight separate",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "PDF1",
+      "cost_level": "historical_lump_direct",
+      "note": "Direct total / quantity; not a resource-level production recipe"
+    },
+    {
+      "id": "H04b",
+      "amount": "9043.14",
+      "purchase_unit": "item",
+      "content": "1",
+      "content_unit": "item",
+      "source": "https://drive.google.com/file/d/1rv3atkXjHOgBBcGv9alGZjNTX-zi8LLg/view",
+      "date": "2026-07-16",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": ".16",
+      "spec_expected": "Reconstrucción pared transversal",
+      "spec_observed": "Reconstrucción pared transversal",
+      "match": "exact",
+      "stock": "historical_not_current",
+      "freight_status": "as quoted, freight separate",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "PDF1",
+      "cost_level": "historical_lump_direct",
+      "note": "Direct total / quantity; not a resource-level production recipe"
+    },
+    {
+      "id": "H06",
+      "amount": "12209.28",
+      "purchase_unit": "item",
+      "content": "1",
+      "content_unit": "item",
+      "source": "https://drive.google.com/file/d/1rv3atkXjHOgBBcGv9alGZjNTX-zi8LLg/view",
+      "date": "2026-07-16",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": ".16",
+      "spec_expected": "Ventana proyectable 2.3 por 1 m",
+      "spec_observed": "Ventana proyectable 2.3 por 1 m",
+      "match": "exact",
+      "stock": "historical_not_current",
+      "freight_status": "as quoted, freight separate",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "PDF1",
+      "cost_level": "historical_lump_direct",
+      "note": "Direct total / quantity; not a resource-level production recipe"
+    },
+    {
+      "id": "H07",
+      "amount": "10385.70",
+      "purchase_unit": "item",
+      "content": "1",
+      "content_unit": "item",
+      "source": "https://drive.google.com/file/d/1rv3atkXjHOgBBcGv9alGZjNTX-zi8LLg/view",
+      "date": "2026-07-16",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": ".16",
+      "spec_expected": "Ventana proyectable 1.5 por 1 m",
+      "spec_observed": "Ventana proyectable 1.5 por 1 m",
+      "match": "exact",
+      "stock": "historical_not_current",
+      "freight_status": "as quoted, freight separate",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "PDF1",
+      "cost_level": "historical_lump_direct",
+      "note": "Direct total / quantity; not a resource-level production recipe"
+    },
+    {
+      "id": "H08",
+      "amount": "15803.91",
+      "purchase_unit": "item",
+      "content": "1",
+      "content_unit": "item",
+      "source": "https://drive.google.com/file/d/1rv3atkXjHOgBBcGv9alGZjNTX-zi8LLg/view",
+      "date": "2026-07-16",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": ".16",
+      "spec_expected": "Plataforma transitable de techo",
+      "spec_observed": "Plataforma transitable de techo",
+      "match": "exact",
+      "stock": "historical_not_current",
+      "freight_status": "as quoted, freight separate",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "PDF1",
+      "cost_level": "historical_lump_direct",
+      "note": "Direct total / quantity; not a resource-level production recipe"
+    },
+    {
+      "id": "AC01",
+      "amount": "42.44336569579288025889967638",
+      "purchase_unit": "m2",
+      "content": "1",
+      "content_unit": "m2",
+      "source": "https://drive.google.com/file/d/1rv3atkXjHOgBBcGv9alGZjNTX-zi8LLg/view",
+      "date": "2026-07-16",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": ".16",
+      "spec_expected": "Preparación y primer 55.62 m2",
+      "spec_observed": "Preparación y primer 55.62 m2",
+      "match": "exact",
+      "stock": "historical_not_current",
+      "freight_status": "as quoted, freight separate",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "PDF1",
+      "cost_level": "historical_lump_direct",
+      "note": "Direct total / quantity; not a resource-level production recipe"
+    },
+    {
+      "id": "LOAD",
+      "amount": "1600.00",
+      "purchase_unit": "item",
+      "content": "1",
+      "content_unit": "item",
+      "source": "https://drive.google.com/file/d/1rv3atkXjHOgBBcGv9alGZjNTX-zi8LLg/view",
+      "date": "2026-07-16",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": ".16",
+      "spec_expected": "Maniobra de carga",
+      "spec_observed": "Maniobra de carga",
+      "match": "exact",
+      "stock": "historical_not_current",
+      "freight_status": "as quoted, freight separate",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "PDF1",
+      "cost_level": "historical_lump_direct",
+      "note": "Direct total / quantity; not a resource-level production recipe"
+    },
+    {
+      "id": "TRUCK",
+      "amount": "7500.00",
+      "purchase_unit": "item",
+      "content": "1",
+      "content_unit": "item",
+      "source": "https://drive.google.com/file/d/1rv3atkXjHOgBBcGv9alGZjNTX-zi8LLg/view",
+      "date": "2026-07-16",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": ".16",
+      "spec_expected": "Transporte CDMX",
+      "spec_observed": "Transporte CDMX",
+      "match": "exact",
+      "stock": "historical_not_current",
+      "freight_status": "as quoted, freight separate",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "PDF1",
+      "cost_level": "historical_lump_direct",
+      "note": "Direct total / quantity; not a resource-level production recipe"
+    }
+  ],
+  "lines": [
+    {
+      "id": "CONT",
+      "description": "Contenedor usado 20 ft",
+      "scope": "included",
+      "unit": "item",
+      "generator": {
+        "kind": "manual",
+        "value": "1",
+        "unit": "item"
+      },
+      "evidence_id": "PDF1",
+      "cost_basis": "direct",
+      "coverage": [
+        "CONT"
+      ],
+      "indirect_eligible": false,
+      "finance_eligible": false,
+      "profit_eligible": false,
+      "resources": [
+        {
+          "id": "R-CONT",
+          "category": "subcontract",
+          "price_id": "CONT",
+          "unit": "item",
+          "mode": "consumption",
+          "consumption": "1",
+          "waste": "0",
+          "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+        }
+      ],
+      "allowances": []
+    },
+    {
+      "id": "H01",
+      "description": "Corte transversal",
+      "scope": "included",
+      "unit": "item",
+      "generator": {
+        "kind": "manual",
+        "value": "1",
+        "unit": "item"
+      },
+      "evidence_id": "PDF1",
+      "cost_basis": "direct",
+      "coverage": [
+        "H01"
+      ],
+      "indirect_eligible": true,
+      "finance_eligible": true,
+      "profit_eligible": true,
+      "resources": [
+        {
+          "id": "R-H01",
+          "category": "subcontract",
+          "price_id": "H01",
+          "unit": "item",
+          "mode": "consumption",
+          "consumption": "1",
+          "waste": "0",
+          "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+        }
+      ],
+      "allowances": []
+    },
+    {
+      "id": "H02",
+      "description": "Refuerzo en cara cortada",
+      "scope": "included",
+      "unit": "item",
+      "generator": {
+        "kind": "manual",
+        "value": "1",
+        "unit": "item"
+      },
+      "evidence_id": "PDF1",
+      "cost_basis": "direct",
+      "coverage": [
+        "H02"
+      ],
+      "indirect_eligible": true,
+      "finance_eligible": true,
+      "profit_eligible": true,
+      "resources": [
+        {
+          "id": "R-H02",
+          "category": "subcontract",
+          "price_id": "H02",
+          "unit": "item",
+          "mode": "consumption",
+          "consumption": "1",
+          "waste": "0",
+          "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+        }
+      ],
+      "allowances": []
+    },
+    {
+      "id": "H04b",
+      "description": "Reconstrucción pared transversal",
+      "scope": "included",
+      "unit": "item",
+      "generator": {
+        "kind": "manual",
+        "value": "1",
+        "unit": "item"
+      },
+      "evidence_id": "PDF1",
+      "cost_basis": "direct",
+      "coverage": [
+        "H04b"
+      ],
+      "indirect_eligible": true,
+      "finance_eligible": true,
+      "profit_eligible": true,
+      "resources": [
+        {
+          "id": "R-H04b",
+          "category": "subcontract",
+          "price_id": "H04b",
+          "unit": "item",
+          "mode": "consumption",
+          "consumption": "1",
+          "waste": "0",
+          "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+        }
+      ],
+      "allowances": []
+    },
+    {
+      "id": "H06",
+      "description": "Ventana proyectable 2.3 por 1 m",
+      "scope": "included",
+      "unit": "item",
+      "generator": {
+        "kind": "manual",
+        "value": "1",
+        "unit": "item"
+      },
+      "evidence_id": "PDF1",
+      "cost_basis": "direct",
+      "coverage": [
+        "H06"
+      ],
+      "indirect_eligible": true,
+      "finance_eligible": true,
+      "profit_eligible": true,
+      "resources": [
+        {
+          "id": "R-H06",
+          "category": "subcontract",
+          "price_id": "H06",
+          "unit": "item",
+          "mode": "consumption",
+          "consumption": "1",
+          "waste": "0",
+          "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+        }
+      ],
+      "allowances": []
+    },
+    {
+      "id": "H07",
+      "description": "Ventana proyectable 1.5 por 1 m",
+      "scope": "included",
+      "unit": "item",
+      "generator": {
+        "kind": "manual",
+        "value": "1",
+        "unit": "item"
+      },
+      "evidence_id": "PDF1",
+      "cost_basis": "direct",
+      "coverage": [
+        "H07"
+      ],
+      "indirect_eligible": true,
+      "finance_eligible": true,
+      "profit_eligible": true,
+      "resources": [
+        {
+          "id": "R-H07",
+          "category": "subcontract",
+          "price_id": "H07",
+          "unit": "item",
+          "mode": "consumption",
+          "consumption": "1",
+          "waste": "0",
+          "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+        }
+      ],
+      "allowances": []
+    },
+    {
+      "id": "H08",
+      "description": "Plataforma transitable de techo",
+      "scope": "included",
+      "unit": "item",
+      "generator": {
+        "kind": "manual",
+        "value": "1",
+        "unit": "item"
+      },
+      "evidence_id": "PDF1",
+      "cost_basis": "direct",
+      "coverage": [
+        "H08"
+      ],
+      "indirect_eligible": true,
+      "finance_eligible": true,
+      "profit_eligible": true,
+      "resources": [
+        {
+          "id": "R-H08",
+          "category": "subcontract",
+          "price_id": "H08",
+          "unit": "item",
+          "mode": "consumption",
+          "consumption": "1",
+          "waste": "0",
+          "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+        }
+      ],
+      "allowances": []
+    },
+    {
+      "id": "AC01",
+      "description": "Preparación y primer 55.62 m2",
+      "scope": "included",
+      "unit": "m2",
+      "generator": {
+        "kind": "manual",
+        "value": "55.62",
+        "unit": "m2"
+      },
+      "evidence_id": "PDF1",
+      "cost_basis": "direct",
+      "coverage": [
+        "AC01"
+      ],
+      "indirect_eligible": true,
+      "finance_eligible": true,
+      "profit_eligible": true,
+      "resources": [
+        {
+          "id": "R-AC01",
+          "category": "subcontract",
+          "price_id": "AC01",
+          "unit": "m2",
+          "mode": "consumption",
+          "consumption": "1",
+          "waste": "0",
+          "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+        }
+      ],
+      "allowances": []
+    },
+    {
+      "id": "LOAD",
+      "description": "Maniobra de carga",
+      "scope": "included",
+      "unit": "item",
+      "generator": {
+        "kind": "manual",
+        "value": "1",
+        "unit": "item"
+      },
+      "evidence_id": "PDF1",
+      "cost_basis": "direct",
+      "coverage": [
+        "LOAD"
+      ],
+      "indirect_eligible": false,
+      "finance_eligible": false,
+      "profit_eligible": false,
+      "resources": [
+        {
+          "id": "R-LOAD",
+          "category": "subcontract",
+          "price_id": "LOAD",
+          "unit": "item",
+          "mode": "consumption",
+          "consumption": "1",
+          "waste": "0",
+          "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+        }
+      ],
+      "allowances": []
+    },
+    {
+      "id": "TRUCK",
+      "description": "Transporte CDMX",
+      "scope": "included",
+      "unit": "item",
+      "generator": {
+        "kind": "manual",
+        "value": "1",
+        "unit": "item"
+      },
+      "evidence_id": "PDF1",
+      "cost_basis": "direct",
+      "coverage": [
+        "TRUCK"
+      ],
+      "indirect_eligible": false,
+      "finance_eligible": false,
+      "profit_eligible": false,
+      "resources": [
+        {
+          "id": "R-TRUCK",
+          "category": "subcontract",
+          "price_id": "TRUCK",
+          "unit": "item",
+          "mode": "consumption",
+          "consumption": "1",
+          "waste": "0",
+          "note": "Aggregate historical direct cost, category used as lump sum; not assertion that el cliente histórico subcontracted this item"
+        }
+      ],
+      "allowances": []
+    }
+  ],
+  "commercial": {
+    "commercial_model": "standard_company",
+    "indirect_rate": "0.04929073584027075832774932140",
+    "indirect_fixed": "0",
+    "finance_rate": "0",
+    "finance_fixed": "1028.26",
+    "risk_fixed": "0",
+    "profit_mode": "markup",
+    "profit_rate": ".40",
+    "commission_rate": "0",
+    "commission_basis": "profit_internal",
+    "vat": ".16",
+    "protect_company_markup_after_commission": false
+  },
+  "responsible_approval": false,
+  "price_review_approved": false,
+  "estimate_stage": "preliminary",
+  "budget_basis": "gross",
+  "essential_coverage": [
+    "CONT",
+    "H01",
+    "H02",
+    "H04b",
+    "H06",
+    "H07",
+    "AC01",
+    "LOAD",
+    "TRUCK"
+  ]
+}

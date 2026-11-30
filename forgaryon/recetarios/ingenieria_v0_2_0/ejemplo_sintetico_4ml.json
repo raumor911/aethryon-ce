@@ -1,0 +1,32 @@
+{
+  "status": "ARITHMETIC_DEMONSTRATION_ONLY",
+  "examples": [
+    {
+      "apu": "APU-001",
+      "quantity_ml": "4",
+      "replay_sum_resource_per_ml": "267.0155639080459773666666667",
+      "replay_source_apu_direct_per_ml": "267.015563908046",
+      "replay_direct_cost_for_4ml": "1068.06",
+      "difference_resource_to_apu_for_4ml": "-9.05333333332E-14",
+      "price_status": "HISTORICAL_UNVERIFIED",
+      "approval": "E3_ONLY"
+    },
+    {
+      "apu": "APU-002",
+      "quantity_ml": "4",
+      "replay_sum_resource_per_ml": "290.018222689655169296",
+      "replay_source_apu_direct_per_ml": "290.0182226896552",
+      "replay_direct_cost_for_4ml": "1160.07",
+      "difference_resource_to_apu_for_4ml": "-1.22816E-13",
+      "price_status": "HISTORICAL_UNVERIFIED",
+      "approval": "E3_ONLY",
+      "historic_fractional_bars_for_4ml": "0.700",
+      "whole_bars_for_isolated_4ml_scenario": "1",
+      "historical_bar_cost_prorated_4ml": "451.06",
+      "historical_bar_cost_purchased_4ml": "644.37",
+      "allocated_length_m_at_1_05_per_ml": "4.200",
+      "unallocated_stock_length_m": "1.800",
+      "assumption": "Only for comparing allocation vs integer purchase; 1.05/ML is NOT a measured cutting list or scrap; unallocated stock is NOT necessarily waste"
+    }
+  ]
+}

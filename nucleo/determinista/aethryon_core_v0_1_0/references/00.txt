@@ -1,0 +1,284 @@
+﻿AETHRYON OS · RAUVIA
+Índice de carga y manifiesto de DRAFT v2
+DRAFT v2.0.0 · 18 de octubre de 2026
+
+
+1. Punto de partida
+Esta versión integra la metodología, preserva los resultados obtenidos y hace explícita la dependencia del modelo ejecutor. El DRAFT original permanece intacto.
+La carpeta contiene un núcleo integrado nuevo y una copia de los 46 archivos del DRAFT, conservados en sus 12 subcarpetas y el archivo de raíz.
+La integración no reemplaza todos los playbooks por resúmenes: los complementa con reglas de precedencia, interfaces y controles explícitos.
+
+
+Carpeta v2: https://drive.google.com/drive/folders/16zQ_YJ_4kf7nS-iHMAhiHAvcbwNn3wFO
+Núcleo integrado: https://drive.google.com/drive/folders/1KoReipUVvPXeJ7RtTTxV4r2_fhGHD_3-
+Base documental heredada: https://drive.google.com/drive/folders/1eQp5kLXbkZBTGOCuj9LySYpiB4sA1WFC
+DRAFT original: https://drive.google.com/drive/folders/1vri8wR6XbaC3Iz2ukAFazWxyP4z2MN9c
+
+
+2. Orden de carga
+Leer los seis documentos siguientes en orden. Después cargar los playbooks especializados que requiera la pregunta. El núcleo v2 resuelve los conflictos expresamente documentados; el material heredado conserva el resto de las definiciones.
+No activar simultáneamente los prompts históricos y el runtime v2 como si todos tuvieran igual precedencia.
+El manifiesto de cada ejecución debe indicar modelo, configuración conocida, documentos efectivamente leídos y fuentes faltantes.
+
+
+01_AETHRYON — Constitución y arquitectura integrada v2.0.0
+https://docs.google.com/document/d/1lSgAhrl20PcN3UKYt1CUqCQLTS2vIhXTOvmNW-PEB6s/edit?usp=drivesdk
+
+
+02_AETHRYON — Reglas operativas, métricas y compuertas v2.0.0
+https://docs.google.com/document/d/1ciiHCNwVGItieRqbujdjVRusbfGHN3BiNkaPVlOOY1w/edit?usp=drivesdk
+
+
+03_AETHRYON — Modelo ejecutor y protocolo de reproducibilidad v2.0.0
+https://docs.google.com/document/d/12qxbPtMH8wGo3tW0QFMOw84dyBvM_0p3sicoFXCh9_8/edit?usp=drivesdk
+
+
+04_AETHRYON — Registro de evidencia, resultados y aprendizaje v2.0.0
+https://docs.google.com/document/d/11rfgisvv_NAoRhqYGIlXxwrqEpHQmI2DvwETxI57fKQ/edit?usp=drivesdk
+
+
+05_AETHRYON — Runtime integrado y contrato de ejecución v2.0.0
+https://docs.google.com/document/d/1ixIPr5aZZCXLtwThAv9NOycYyeJH7FRml24JDoA1p8w/edit?usp=drivesdk
+
+
+06_AETHRYON — Decisiones de integración, migración y aceptación v2.0.0
+https://docs.google.com/document/d/1DjLmw_Ak4oY3RfDXSzbSEcRSTN53rC3tPHzDEAj1a_A/edit?usp=drivesdk
+
+
+3. Alcance y estado
+Se han integrado: separación VYRA/ORYON; fórmulas heredadas con bandas completas; desconocidos distintos de cero; prioridad distinta de suficiencia de decisión; revisiones del canon; persistencia del expediente; catálogo ampliado; seis medios SPEKTR; pasaporte del modelo; protocolo de regresión; registro de resultados.
+Los casos de CE/Yuhualixqui y LinkedIn se preservan y describen con su alcance. El reporte de resultados contundentes del fundador se registra como testimonio de valor, sin fabricar cifras.
+La entrega es documental. No se han ejecutado pruebas comparativas entre modelos, recalibrado pesos ni desplegado servicios de agentes.
+Los archivos heredados se copiaron; no todos recibieron auditoría exhaustiva de contenido o fórmulas. Las reglas nuevas tienen alcance explícito en los seis documentos.
+
+
+4. Manifiesto de procedencia
+Cada entrada conserva el nombre original, carpeta de origen, enlace al original y enlace a la copia. «Documento sin título» mantiene su identidad histórica; los documentos nuevos dan nombre a su función.
+1) KERYTHION / KERYTHION_by_RAUVIA_Playbook_Tecnico_General_v1.1.docx
+Original: https://docs.google.com/document/d/1XMOKHIKyvuMHN29oiY8SF9EJ0SXmfiGV/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+Copia: https://docs.google.com/document/d/1EB_7bnlLc84fhreMIIFgRj4Ver0WHiqV/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+
+
+2) KERYTHION / KERYTHION
+Original: https://docs.google.com/document/d/1cswtrji3-XsMQQ4BheCNMTEKt2qOK-5O77s5aJU0kFo/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1cSh6i4H59z7JELJ5HMOkr2437MrtXLmUxQ1ewFSPC48/edit?usp=drivesdk
+
+
+3) AGENTES / DOCUMENTO MAESTRO: ESPECIFICACIÓN DE AGENTES TÉCNICOS (SPEKTR | ARKHÉ)
+Original: https://docs.google.com/document/d/1F1A9C3GEqaKrdxoRsOGYl8CwTxo868GeBJJyQuFifJw/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/16Ep7-8S4-MZfAV1ORHksObLnYC1W87I0stXuXyAlQhE/edit?usp=drivesdk
+
+
+4) AGENTES / Documento sin título
+Original: https://docs.google.com/document/d/1UaNpkOJrDs5nzDOE_KbkDUsuunk93RLx6q1fOUWitYg/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1XrppdB3ogTud9gTs75IARztOyo1_OOBspWR_waoiNec/edit?usp=drivesdk
+
+
+5) AGENTES / AETHRYON - AGENT NEXARYON.docx
+Original: https://docs.google.com/document/d/1r-bdIbAYbrP9V_iY0zvNGqW5eZXsOjxm/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+Copia: https://docs.google.com/document/d/18Qdn8OdHC_6pOSNkn-jbpXqTWQU779I1/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+
+
+6) AGENTES / AETHRYON - AGENT TESSARYON.docx
+Original: https://docs.google.com/document/d/1WHp9feCW1JO0cXHZjU2iGWPFpdrXdIG-/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+Copia: https://docs.google.com/document/d/1cxs-EC_AAhgxFA5404ZWrsGTAm0r5ndW/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+
+
+7) AGENTES / AETHRYON - AGENT PLAYBOOK.docx
+Original: https://docs.google.com/document/d/1MRDK-AL9Pysn5__bQ4-lvz_o6pN_it1C/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+Copia: https://docs.google.com/document/d/1ARcNQ5IgC2Ex4tDu2ORpyjxH-gebT5qq/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+
+
+8) AGENTES / AETHRYON - AGENT PHENOMENA.docx
+Original: https://docs.google.com/document/d/1cAI0t3o632X8QLng983rlpePZ0O1iMF0/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+Copia: https://docs.google.com/document/d/19rPbCM8lL9uPaGg5FQ7LLyCW8tqIICv5/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+
+
+9) AGENTES / AETHRYON - DRAFT AGENTES.docx
+Original: https://docs.google.com/document/d/1ka2kzLaRfEzOMSclZ-fmTDpK-O5HZCPr/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+Copia: https://docs.google.com/document/d/1oD5llUniRQ4wUQFNlCAvsqnUDD1gKoME/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+
+
+10) CASOS DE VALIDACION ECOSISTÉMICA / Documento sin título
+Original: https://docs.google.com/document/d/10QKJ8ijOOQytob1MsA_y-W51w2UB8hT3wICCBNsK-Hc/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1U6MgziGGAol9eSVjhmpKfCUHmfIVSzLWzmjVTsDS9-E/edit?usp=drivesdk
+
+
+11) CASOS DE VALIDACION ECOSISTÉMICA / Documento sin título
+Original: https://docs.google.com/document/d/1o2B9AQ03E07cb3UMwp5sjAjioOB3FkOGrK4ztEgArec/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1D7jWGkiett5pHWnGtynFCGMLLRIK9wMF4MoyVt3Ibbg/edit?usp=drivesdk
+
+
+12) CALIBRACION / Backlog_Evolucion_AETHRYON_OS.docx
+Original: https://docs.google.com/document/d/1XdEay_rXmxFp0tzswUo1qHr3-MKdISEg/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+Copia: https://docs.google.com/document/d/1z03Aj2dK6oHUs9BIsVGfuzOCk1MpnpKT/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+
+
+13) CALIBRACION / RECOMENDACIONES
+Original: https://docs.google.com/document/d/1lJsKRfZora1FhfXscN2ek6CN7inCiJ8QWTicY7MIx1U/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1XaYiYvTP_cvkBBtm1RW_FiJzHoeFzUTVDKZFlh9OuiU/edit?usp=drivesdk
+
+
+14) CALIBRACION / SIGUIENTES PASOS
+Original: https://docs.google.com/document/d/1d2NF_U4skfMWuKbLFHCltZNfTPCk8nqySTqZ3e4aVy4/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1VhDrPRapOGd8FtyZphcDFpI_iuwOdo0ZGz3SQYA-v34/edit?usp=drivesdk
+
+
+15) FLUJOS MERMAID / CAPA 5.svg
+Original: https://drive.google.com/file/d/1UKSkfN_aHK1o7lonoszU7AXwsmAD2w4Q/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/1i26dG9GAUFruTRgKQLnJ52CmDW_ZFA68/view?usp=drivesdk
+
+
+16) FLUJOS MERMAID / CAPA 4.svg
+Original: https://drive.google.com/file/d/1z303lEPXME8v2YcIY8KE8POVej3gkGm0/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/1IuLa1BmbazLB1x6QF5Q3VX1Wg5bantRf/view?usp=drivesdk
+
+
+17) FLUJOS MERMAID / CAPA 3.svg
+Original: https://drive.google.com/file/d/1F3tl9mgnSN17NAIvNpli3AxMXPabvs0v/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/1PiUvofidX8WzJiYl2YVXbprzmc0FQO4M/view?usp=drivesdk
+
+
+18) FLUJOS MERMAID / CAPA 2.svg
+Original: https://drive.google.com/file/d/12HHULJqTF8Fs4K6w0XFHzQ6re7OnLgIF/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/19xzSLTHHCSk5YNPCBf8EQ3qRNYUdtLWw/view?usp=drivesdk
+
+
+19) FLUJOS MERMAID / CAPA 1 V2.svg
+Original: https://drive.google.com/file/d/1C_vgp1MK0oes13qxHbLZn3bYSvvAtiQk/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/1iPKBPYvLaesub1-H-sirsY8iiftHb2ay/view?usp=drivesdk
+
+
+20) FLUJOS MERMAID / DEPENDIENDO DEL PUNTO DE ENTRADA.svg
+Original: https://drive.google.com/file/d/1RtOMKm9WCv8S2coTqjW_Q1XDT6TGmjfb/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/15e6xgXHu1CzVVOb3onJmxTQObjc5V7nR/view?usp=drivesdk
+
+
+21) FLUJOS MERMAID / CAPA 1.svg
+Original: https://drive.google.com/file/d/1jw15B-96GJLtUWppX_shvb0UABw28RXk/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/1lZ4N-sdS6wSQ9kkjdI58jvDZIEMTOTW2/view?usp=drivesdk
+
+
+22) FLUJOS MERMAID / AETHRYON_OS.svg
+Original: https://drive.google.com/file/d/1DW_qMlqrHfPlmxmZ9o3nYbt2pWgsAblq/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/1ITJdtrCOHiBVVy2OGeUbWTi82mDyOZl_/view?usp=drivesdk
+
+
+23) VAELKOR / VAELKOR_by_RAUVIA_Playbook_Operativo_v2_integrado_ORYON.docx
+Original: https://docs.google.com/document/d/1UDeRkONALCwF9aCO3q86n1jXYTgxz1ml/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+Copia: https://docs.google.com/document/d/1nBj9h4PolkNMcLePcv5OQx4NGRRWqG91/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+
+
+24) TESSARYON / TESSARYON_Framework_AETHRYON_V1.docx
+Original: https://docs.google.com/document/d/1K-qnPAfk4YrdvKaKt_FlrevtBkAUPvxS/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+Copia: https://docs.google.com/document/d/1qnNnZ4Cbgh-Xki0NbD9bU27tycSZw2qc/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+
+
+25) ORYON / ORYON_by_RAUVIA_Playbook_Profundidad_NOX_SAS.docx
+Original: https://docs.google.com/document/d/1vAH1Vrs8QMxW2VjH6t1A7QnVPsHMcJrA/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+Copia: https://docs.google.com/document/d/1BfW6qW8-lcf9e92lV9x4z8c9jcmzRU-I/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+
+
+26) NEXARYON / NEXARYON-CI | Perfil RAUVIA Consulting v0.1
+Original: https://docs.google.com/document/d/1xFy1Qkpf6S9Oc5BP56yhWgEeMqBWSEjP3bpjAki2xlo/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1kCXQeB_UDTrnv1h7XGY3FTviANruzRgx8Er0hj8hPFM/edit?usp=drivesdk
+
+
+27) NEXARYON / ISC — Índice de Sincronía Comunicacional
+Original: https://docs.google.com/document/d/1v-7Q7LIaZ-oF0Y7GJZqIvnjEKEj25NtOIQwWFHxUb6k/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1YX98IjxuxYu68duAfvFdMntcsJLIaNv_8kxzcx04fiY/edit?usp=drivesdk
+
+
+28) NEXARYON / FIC — Factor de Interés Cognitivo
+Original: https://docs.google.com/document/d/1e6dUkMWRSbGFJZlwUmXmJNGo0X5LEXCw28Pz4LCTQJc/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1QqFmKYBCEVAvUFWdtDicaBRh-l2TsNWcnO68r3eWoQU/edit?usp=drivesdk
+
+
+29) NEXARYON / ANANKE
+Original: https://docs.google.com/document/d/1RMJPYWXTtH-nTliQ0pRLCKAxctiMMJXNAjqjOKaIuHs/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1Pqhqy9MdZBpEi-2bXONDyijySojGXVrP7SjyU6h02zE/edit?usp=drivesdk
+
+
+30) NEXARYON / HEPHAESTUS
+Original: https://docs.google.com/document/d/1HoggTLTN7XOKvfh1VgRSj6tF5vrWNFyva0qSgawZgy4/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1RlEOmcmjD0NZWgrGTE3mBTMM1tN7ved5PHoBqT4lWjo/edit?usp=drivesdk
+
+
+31) NEXARYON / NEXARYON-CI™  Content Intelligence Framework
+Original: https://docs.google.com/document/d/1TfZ-icXBD3TQyFtvNHI9END1AUg0RB9Laeez_MNApTY/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1UcqMdOr8-SMOTmSiEm9pB7-tgc-_nDNPCwWK9Uygeh8/edit?usp=drivesdk
+
+
+32) NEXARYON / NEXARYON_Framework_AETHRYON_TESSARYON_V1.docx
+Original: https://docs.google.com/document/d/1S7fly7VxeQQuALBXrHj-QfV7O39lE80r/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+Copia: https://docs.google.com/document/d/1Yu3HhMeRr8zM7ecvqY4d7AOCEbdSj86n/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+
+
+33) ELYTHERION / Elytherion transicion de fase de capacidades
+Original: https://docs.google.com/document/d/1pCqi6HR_fKK0tWb5JGPB4Xr52xbqW77sPLjDl7nPvhg/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1LE2Suq9UailDaF3UGLFh8m3rv1QIv0cxNGjSMPdXfso/edit?usp=drivesdk
+
+
+34) ELYTHERION / ELYTHERION_Playbook_Matematico_v1.0.docx
+Original: https://docs.google.com/document/d/1ZpHedzkwNmdrb5uExwzCTatQMs0hQB7G/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+Copia: https://docs.google.com/document/d/10vmdvUsOaED_b8QAMUrXLirCHvzFzlqS/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+
+
+35) ELYTHERION / ELYTHERION_by_RAUVIA_Playbook_Founder_v1.0.0.docx
+Original: https://docs.google.com/document/d/1LFsRuLy-PPppnoZqa2kJbcx9jUEcegDY/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+Copia: https://docs.google.com/document/d/1tmR6CWcVojPELP32xdVtGsjP_-jqEPTd/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+
+
+36) AETHRYON / Madurez comercial PyME
+Original: https://docs.google.com/document/d/1vY6fUcLOgIDX1WhD1dOMmw0uH0E4wsroAaPBjb9DrGY/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/13eROyo4bHnXt8qj4GBvw7ILK1zmwiwqVVNWGdZH7x0Q/edit?usp=drivesdk
+
+
+37) AETHRYON / Madurez de Transformación Empresarial
+Original: https://docs.google.com/document/d/1Ez4OVnHTHBEYeUFwmZ2lUhvjCShnvmiCT0CXthIBhAY/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/19cm9-nXINN911QqrORk3ipy-5YL3AU2xLfQduuzUckM/edit?usp=drivesdk
+
+
+38) AETHRYON / Documento sin título
+Original: https://docs.google.com/document/d/1CkuN-UeCWahaV1OVi2uc8ctdGsk6EAjY0WjOQZUEN5U/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1G8T-dCL-Wv6pTz6izkuyAc0Lns6aLOz49jkQg_hTR-Y/edit?usp=drivesdk
+
+
+39) AETHRYON / Documento sin título
+Original: https://docs.google.com/document/d/1Ki9TzeWJ28J2VraJWxMkN4pTXjq6UGQMPN1LITqa5Ts/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1S60uNV9bDyWdp7tUc0cqtnKHWkuyHmI_VIUhMJHNhw8/edit?usp=drivesdk
+
+
+40) AETHRYON / Universo Observable de AETHRYON
+Original: https://docs.google.com/document/d/19bIMyKswP2zkGvucf8Q_tqJxJGs-soo2PtVskpbfM0o/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1sDCFQkd0QL8wY-q6RCkk7jYiPR-30eRfnce8-zdSnOg/edit?usp=drivesdk
+
+
+41) AETHRYON / AXIOMAS FUNDACIONALES DE AETHRYON
+Original: https://docs.google.com/document/d/1Tr9CwwqFPUMowvd4GnG-ItfTSFk0rD8j8mALyKUfPD4/edit?usp=drivesdk
+Copia: https://docs.google.com/document/d/1T_RvGuXidNqPj5-G39EuUsXWyg3YoFZbxWJmXNBHlmU/edit?usp=drivesdk
+
+
+42) AETHRYON / AETHRYON_by_RAUVIA_Playbook_Operativo_v2_ORYON.docx
+Original: https://docs.google.com/document/d/1PkVsV9pbMTl1Rwuo2vu141V8qGuGLlhT/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+Copia: https://docs.google.com/document/d/1fXXMVehCLGLsCwNnIzUGLPHl2jCEhYiA/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+
+
+43) AETHRYON / Prompt_AETHRYON_VAELKOR_VYRA_ORYON_Agente_RAUVIA_ACTUALIZADO_v3.txt
+Original: https://drive.google.com/file/d/1u7JVgDVLfXth61RDPoMCqx3xQi2meOhX/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/1uX8hpHG3OKybRfVsY4ewAlbYq-_2g500/view?usp=drivesdk
+
+
+44) RUNTIME / AOS-AGENT-001_Runtime_v3.0.0_Founder.txt
+Original: https://drive.google.com/file/d/17Mqfg95xCFJPNbW5pk8nxXznQKk3qTrI/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/194_D_6LsyR2mstcA8o_ohUODqT68n9U6/view?usp=drivesdk
+
+
+45) RUNTIME / AOS-AGENT-001_AETHRYON_OS_Runtime_Orchestrator_Founder_v2.0.0.txt
+Original: https://drive.google.com/file/d/1czS2dQjY6xX4ydXkcjgRjPi802ritDaP/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/1QC58VGrZ3S5TaabGWUOTTGyYDEty6zCq/view?usp=drivesdk
+
+
+46) DRAFT / Foros_globales_y_BRICS.xlsx
+Original: https://docs.google.com/spreadsheets/d/1YFComt5PRw1PkrAEh1zKLFKxruwyvyrb/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true
+Copia: https://docs.google.com/spreadsheets/d/1axJ5x2Q8eXf99ZP4ngX_Pbju_3Yg92xx/edit?usp=drivesdk&ouid=109615783202902576691&rtpof=true&sd=true

@@ -1,0 +1,627 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:forgaryon:universal:execution-plan:1.0.0",
+  "title": "FORGARYON Universal Quantification — input contract 1.0.0",
+  "description": "Finite recursive assembly DAG. Closure, cycles, units, chronology, temporal bounds and risk semantics are checked by core_engine.py.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "FORGARYON-UQ-1.0.0"
+    },
+    "project_id": {
+      "$ref": "#/$defs/identifier"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2147483647
+    },
+    "case_kind": {
+      "type": "string",
+      "enum": [
+        "synthetic",
+        "live"
+      ]
+    },
+    "currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "minor_unit_digits": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 6
+    },
+    "horizon": {
+      "type": "object",
+      "properties": {
+        "start_date": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-01$"
+        },
+        "months": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1200
+        }
+      },
+      "required": [
+        "start_date",
+        "months"
+      ],
+      "additionalProperties": false
+    },
+    "evidence_cutoff": {
+      "$ref": "#/$defs/timestamp"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      },
+      "minItems": 1,
+      "maxItems": 10000
+    },
+    "variables": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/variable"
+      },
+      "minItems": 1,
+      "maxItems": 10000
+    },
+    "resources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/resource"
+      },
+      "minItems": 1,
+      "maxItems": 10000
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/node"
+      },
+      "minItems": 1,
+      "maxItems": 10000
+    },
+    "root_node_id": {
+      "$ref": "#/$defs/identifier"
+    },
+    "risk_policy": {
+      "$ref": "#/$defs/risk_policy"
+    },
+    "risk_variables": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/risk_variable"
+      },
+      "minItems": 0,
+      "maxItems": 100
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "revision",
+    "case_kind",
+    "currency",
+    "minor_unit_digits",
+    "horizon",
+    "evidence_cutoff",
+    "evidence",
+    "variables",
+    "resources",
+    "nodes",
+    "root_node_id",
+    "risk_policy",
+    "risk_variables"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "identifier": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]{1,96}$"
+    },
+    "decimal": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]{0,17})(\\.[0-9]{1,12})?$",
+      "maxLength": 31,
+      "description": "Nonnegative fixed-point decimal string; no exponent, binary float or implicit zero."
+    },
+    "timestamp": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{1,6})?(Z|[+-][0-9]{2}:[0-9]{2})$"
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "source_reference": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "source_group": {
+          "$ref": "#/$defs/identifier"
+        },
+        "causal_group": {
+          "$ref": "#/$defs/identifier"
+        },
+        "fact_date": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "publication_date": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "available_at": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "observed",
+            "estimated",
+            "unknown",
+            "disputed"
+          ]
+        },
+        "method": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 4096
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          },
+          "minItems": 0,
+          "maxItems": 100
+        }
+      },
+      "required": [
+        "id",
+        "source_reference",
+        "source_group",
+        "causal_group",
+        "fact_date",
+        "publication_date",
+        "available_at",
+        "status",
+        "method",
+        "assumptions"
+      ],
+      "additionalProperties": false
+    },
+    "variable": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "values": {
+          "type": "object",
+          "properties": {
+            "optimistic": {
+              "$ref": "#/$defs/decimal"
+            },
+            "base": {
+              "$ref": "#/$defs/decimal"
+            },
+            "stress": {
+              "$ref": "#/$defs/decimal"
+            }
+          },
+          "required": [
+            "optimistic",
+            "base",
+            "stress"
+          ],
+          "additionalProperties": false
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 1,
+          "maxItems": 10000,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "unit",
+        "values",
+        "evidence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "resource": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "consumable",
+            "human_time",
+            "fixed_asset"
+          ]
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "price_variable_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "price_basis_quantity": {
+          "$ref": "#/$defs/decimal"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 1,
+          "maxItems": 10000,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "unit",
+        "price_variable_id",
+        "price_basis_quantity",
+        "evidence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "schedule": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "one_time"
+            },
+            "month": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1199
+            }
+          },
+          "required": [
+            "kind",
+            "month"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "recurring"
+            },
+            "start_month": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1199
+            },
+            "end_month_exclusive": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1200
+            },
+            "interval_months": {
+              "type": "integer",
+              "enum": [
+                1,
+                12
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "start_month",
+            "end_month_exclusive",
+            "interval_months"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "risk_dimension": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "rates": {
+          "type": "object",
+          "properties": {
+            "BAJO": {
+              "$ref": "#/$defs/decimal"
+            },
+            "MEDIO": {
+              "$ref": "#/$defs/decimal"
+            },
+            "ALTO": {
+              "$ref": "#/$defs/decimal"
+            }
+          },
+          "required": [
+            "BAJO",
+            "MEDIO",
+            "ALTO"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "rates"
+      ],
+      "additionalProperties": false
+    },
+    "risk_policy": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "illustrative",
+            "draft",
+            "approved"
+          ]
+        },
+        "method": {
+          "const": "additive_capped"
+        },
+        "cap_rate": {
+          "$ref": "#/$defs/decimal"
+        },
+        "dimensions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/risk_dimension"
+          },
+          "minItems": 1,
+          "maxItems": 100
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 1,
+          "maxItems": 10000,
+          "uniqueItems": true
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "status",
+        "method",
+        "cap_rate",
+        "dimensions",
+        "evidence_ids",
+        "rationale"
+      ],
+      "additionalProperties": false
+    },
+    "risk_variable": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "dimension_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "level": {
+          "type": "string",
+          "enum": [
+            "BAJO",
+            "MEDIO",
+            "ALTO",
+            "DESCONOCIDO"
+          ]
+        },
+        "source_framework": {
+          "const": "AETHRYON"
+        },
+        "source_run_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 1,
+          "maxItems": 10000,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "dimension_id",
+        "level",
+        "source_framework",
+        "source_run_id",
+        "evidence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "edge": {
+      "type": "object",
+      "properties": {
+        "node_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "multiplier_variable_id": {
+          "$ref": "#/$defs/identifier"
+        }
+      },
+      "required": [
+        "node_id",
+        "multiplier_variable_id"
+      ],
+      "additionalProperties": false
+    },
+    "assembly": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "kind": {
+          "const": "assembly"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/edge"
+          },
+          "minItems": 1,
+          "maxItems": 10000
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 1,
+          "maxItems": 10000,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "name",
+        "children",
+        "evidence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "resource_use": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "kind": {
+          "const": "resource_use"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "resource_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "quantity_variable_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "cost_class": {
+          "type": "string",
+          "enum": [
+            "capex",
+            "opex"
+          ]
+        },
+        "schedule": {
+          "$ref": "#/$defs/schedule"
+        },
+        "risk_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 0,
+          "maxItems": 100,
+          "uniqueItems": true
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 1,
+          "maxItems": 10000,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "name",
+        "resource_id",
+        "quantity_variable_id",
+        "cost_class",
+        "schedule",
+        "risk_ids",
+        "evidence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "node": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/assembly"
+        },
+        {
+          "$ref": "#/$defs/resource_use"
+        }
+      ]
+    }
+  }
+}

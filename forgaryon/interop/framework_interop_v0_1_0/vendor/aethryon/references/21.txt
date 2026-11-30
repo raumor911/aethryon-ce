@@ -1,0 +1,373 @@
+﻿# HEPHAESTUS
+## Índice de Capacidad Organizacional para la Ejecución Comercial
+
+
+### Definición
+
+
+HEPHAESTUS cuantifica la capacidad de una organización para transformar una oportunidad comercial en una solución ejecutada de manera consistente, controlada y económicamente viable.
+
+
+No evalúa la calidad del mercado ni la intención del cliente, sino la capacidad interna de la organización para cumplir la promesa comercial.
+
+
+--------------------------------------------------------------------
+
+
+DOMINIO
+
+
+0 ≤ H ≤ 100
+
+
+donde:
+
+
+• 0 representa incapacidad organizacional.
+• 100 representa una organización completamente preparada para ejecutar.
+
+
+--------------------------------------------------------------------
+
+
+VARIABLES FUNDAMENTALES
+
+
+Sea:
+
+
+Xi
+
+
+la calificación normalizada de cada dimensión organizacional.
+
+
+Cada dimensión toma valores entre:
+
+
+0 ≤ Xi ≤ 100
+
+
+Las dimensiones son:
+
+
+C = Costeo e Ingeniería
+I = Integridad de la Información
+A = Compras y Abastecimiento
+P = Producción
+T = Planeación de Tiempos
+G = Gobernanza Comercial
+K = Coordinación y Control de Cambios
+
+
+--------------------------------------------------------------------
+
+
+VECTOR ORGANIZACIONAL
+
+
+X = (C, I, A, P, T, G, K)
+
+
+--------------------------------------------------------------------
+
+
+PESOS
+
+
+Sea:
+
+
+wi
+
+
+el peso de cada dimensión.
+
+
+Los pesos cumplen:
+
+
+Σ wi = 1
+
+
+Para Creativos Espacios se propone:
+
+
+Costeo.............................0.20
+Información.......................0.15
+Compras...........................0.15
+Producción........................0.20
+Planeación........................0.10
+Gobernanza........................0.10
+Coordinación......................0.10
+
+
+--------------------------------------------------------------------
+
+
+FUNCIÓN PRINCIPAL
+
+
+El índice HEPHAESTUS se calcula mediante:
+
+
+H = Σ (wi · Xi)
+
+
+De forma explícita:
+
+
+H =
+0.20C +
+0.15I +
+0.15A +
+0.20P +
+0.10T +
+0.10G +
+0.10K
+
+
+--------------------------------------------------------------------
+
+
+RESTRICCIÓN
+
+
+Debe cumplirse:
+
+
+0 ≤ H ≤ 100
+
+
+--------------------------------------------------------------------
+
+
+CLASIFICACIÓN
+
+
+90 – 100   Excelencia Operacional
+
+
+80 – 89    Capacidad Alta
+
+
+70 – 79    Capacidad Buena
+
+
+60 – 69    Capacidad Moderada
+
+
+50 – 59    Capacidad Limitada
+
+
+40 – 49    Capacidad Débil
+
+
+Menor a 40 Capacidad Crítica
+
+
+--------------------------------------------------------------------
+
+
+DEPENDENCIA TEMPORAL
+
+
+HEPHAESTUS no es constante.
+
+
+Se define:
+
+
+H(t)
+
+
+como la capacidad organizacional en el instante t.
+
+
+Puede evolucionar mediante:
+
+
+dH/dt
+
+
+si la organización aprende, mejora procesos o pierde capacidades.
+
+
+--------------------------------------------------------------------
+
+
+VARIACIÓN
+
+
+Entre dos mediciones:
+
+
+ΔH = H(t2) − H(t1)
+
+
+donde:
+
+
+ΔH > 0  indica mejora organizacional.
+
+
+ΔH < 0  indica deterioro organizacional.
+
+
+--------------------------------------------------------------------
+
+
+FACTOR DE PENALIZACIÓN
+
+
+Sea:
+
+
+E
+
+
+el conjunto de eventos organizacionales.
+
+
+Cada evento posee una severidad:
+
+
+sj
+
+
+con valores entre:
+
+
+0 ≤ sj ≤ 1
+
+
+y un peso:
+
+
+αj
+
+
+Entonces:
+
+
+Hnuevo = H − Σ (αj · sj)
+
+
+--------------------------------------------------------------------
+
+
+FACTOR DE RECUPERACIÓN
+
+
+Cuando existe aprendizaje organizacional:
+
+
+L
+
+
+con:
+
+
+0 ≤ L ≤ 1
+
+
+la recuperación puede expresarse como:
+
+
+Hnuevo = H + βL
+
+
+donde:
+
+
+β
+
+
+representa la velocidad con la que la organización institucionaliza el aprendizaje.
+
+
+--------------------------------------------------------------------
+
+
+RELACIÓN CON ANANKE
+
+
+HEPHAESTUS mide la capacidad organizacional.
+
+
+ANANKE mide la capacidad de recuperación.
+
+
+Por tanto:
+
+
+H ≠ A
+
+
+pero:
+
+
+A = f(H, R)
+
+
+donde:
+
+
+R
+
+
+representa la eficacia de recuperación frente a desviaciones organizacionales.
+
+
+--------------------------------------------------------------------
+
+
+RELACIÓN CON NEXARYON-CI
+
+
+La Convergencia Ejecutable queda definida como:
+
+
+CEJ = Cv [1 − λ (1 − H/100)]
+
+
+donde:
+
+
+Cv = Convergencia Comercial
+
+
+H = HEPHAESTUS
+
+
+λ = Sensibilidad de la oportunidad frente a la capacidad organizacional.
+
+
+--------------------------------------------------------------------
+
+
+INTERPRETACIÓN CONCEPTUAL
+
+
+Puede entenderse mediante una analogía con un sistema industrial.
+
+
+TYCHE representa la disponibilidad de oportunidades.
+
+
+NOX representa la resistencia del entorno.
+
+
+Convergencia representa la probabilidad de que cliente y solución coincidan.
+
+
+HEPHAESTUS representa la capacidad real de la organización para ejecutar aquello que promete.
+
+
+ANANKE representa la capacidad del sistema para recuperar la trayectoria esperada cuando ocurre una desviación.
+
+
+HEPHAESTUS constituye el indicador de madurez operativa dentro de NEXARYON-CI y conecta la oportunidad comercial con la capacidad real de la organización para convertir dicha oportunidad en valor entregado al cliente.
+
+
+Su formulación permite ser calibrada mediante datos históricos de costos, tiempos, desviaciones, calidad de ejecución, retrabajos y desempeño organizacional.

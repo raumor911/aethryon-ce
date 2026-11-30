@@ -1,0 +1,284 @@
+﻿AETHRYON OS · RAUVIA
+Índice de carga y manifiesto de DRAFT v2
+DRAFT v2.0.0 · 18 de octubre de 2026
+
+
+1. Punto de partida
+Esta versión integra la metodología, preserva los resultados obtenidos y hace explícita la dependencia del modelo ejecutor. El DRAFT original permanece intacto.
+La carpeta contiene un núcleo integrado nuevo y una copia de los 46 archivos del DRAFT, conservados en sus 12 subcarpetas y el archivo de raíz.
+La integración no reemplaza todos los playbooks por resúmenes: los complementa con reglas de precedencia, interfaces y controles explícitos.
+
+
+Carpeta v2: https://drive.google.com/drive/folders/16zQ_YJ_4kf7nS-iHMAhiHAvcbwNn3wFO
+Núcleo integrado: https://drive.google.com/drive/folders/1KoReipUVvPXeJ7RtTTxV4r2_fhGHD_3-
+Base documental heredada: https://drive.google.com/drive/folders/1eQp5kLXbkZBTGOCuj9LySYpiB4sA1WFC
+DRAFT original: https://drive.google.com/drive/folders/1vri8wR6XbaC3Iz2ukAFazWxyP4z2MN9c
+
+
+2. Orden de carga
+Leer los seis documentos siguientes en orden. Después cargar los playbooks especializados que requiera la pregunta. El núcleo v2 resuelve los conflictos expresamente documentados; el material heredado conserva el resto de las definiciones.
+No activar simultáneamente los prompts históricos y el runtime v2 como si todos tuvieran igual precedencia.
+El manifiesto de cada ejecución debe indicar modelo, configuración conocida, documentos efectivamente leídos y fuentes faltantes.
+
+
+01_AETHRYON — Constitución y arquitectura integrada v2.0.0
+url-redactada
+
+
+02_AETHRYON — Reglas operativas, métricas y compuertas v2.0.0
+url-redactada
+
+
+03_AETHRYON — Modelo ejecutor y protocolo de reproducibilidad v2.0.0
+url-redactada
+
+
+04_AETHRYON — Registro de evidencia, resultados y aprendizaje v2.0.0
+url-redactada
+
+
+05_AETHRYON — Runtime integrado y contrato de ejecución v2.0.0
+url-redactada
+
+
+06_AETHRYON — Decisiones de integración, migración y aceptación v2.0.0
+url-redactada
+
+
+3. Alcance y estado
+Se han integrado: separación VYRA/ORYON; fórmulas heredadas con bandas completas; desconocidos distintos de cero; prioridad distinta de suficiencia de decisión; revisiones del canon; persistencia del expediente; catálogo ampliado; seis medios SPEKTR; pasaporte del modelo; protocolo de regresión; registro de resultados.
+Los casos de CE/Yuhualixqui y LinkedIn se preservan y describen con su alcance. El reporte de resultados contundentes del fundador se registra como testimonio de valor, sin fabricar cifras.
+La entrega es documental. No se han ejecutado pruebas comparativas entre modelos, recalibrado pesos ni desplegado servicios de agentes.
+Los archivos heredados se copiaron; no todos recibieron auditoría exhaustiva de contenido o fórmulas. Las reglas nuevas tienen alcance explícito en los seis documentos.
+
+
+4. Manifiesto de procedencia
+Cada entrada conserva el nombre original, carpeta de origen, enlace al original y enlace a la copia. «Documento sin título» mantiene su identidad histórica; los documentos nuevos dan nombre a su función.
+1) KERYTHION / KERYTHION_by_RAUVIA_Playbook_Tecnico_General_v1.1.docx
+Original: url-redactada
+Copia: url-redactada
+
+
+2) KERYTHION / KERYTHION
+Original: url-redactada
+Copia: url-redactada
+
+
+3) AGENTES / DOCUMENTO MAESTRO: ESPECIFICACIÓN DE AGENTES TÉCNICOS (SPEKTR | ARKHÉ)
+Original: url-redactada
+Copia: url-redactada
+
+
+4) AGENTES / Documento sin título
+Original: url-redactada
+Copia: url-redactada
+
+
+5) AGENTES / AETHRYON - AGENT NEXARYON.docx
+Original: url-redactada
+Copia: url-redactada
+
+
+6) AGENTES / AETHRYON - AGENT TESSARYON.docx
+Original: url-redactada
+Copia: url-redactada
+
+
+7) AGENTES / AETHRYON - AGENT PLAYBOOK.docx
+Original: url-redactada
+Copia: url-redactada
+
+
+8) AGENTES / AETHRYON - AGENT PHENOMENA.docx
+Original: url-redactada
+Copia: url-redactada
+
+
+9) AGENTES / AETHRYON - DRAFT AGENTES.docx
+Original: url-redactada
+Copia: url-redactada
+
+
+10) CASOS DE VALIDACION ECOSISTÉMICA / Documento sin título
+Original: url-redactada
+Copia: url-redactada
+
+
+11) CASOS DE VALIDACION ECOSISTÉMICA / Documento sin título
+Original: url-redactada
+Copia: url-redactada
+
+
+12) CALIBRACION / Backlog_Evolucion_AETHRYON_OS.docx
+Original: url-redactada
+Copia: url-redactada
+
+
+13) CALIBRACION / RECOMENDACIONES
+Original: url-redactada
+Copia: url-redactada
+
+
+14) CALIBRACION / SIGUIENTES PASOS
+Original: url-redactada
+Copia: url-redactada
+
+
+15) FLUJOS MERMAID / CAPA 5.svg
+Original: https://drive.google.com/file/d/1UKSkfN_aHK1o7lonoszU7AXwsmAD2w4Q/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/1i26dG9GAUFruTRgKQLnJ52CmDW_ZFA68/view?usp=drivesdk
+
+
+16) FLUJOS MERMAID / CAPA 4.svg
+Original: https://drive.google.com/file/d/1z303lEPXME8v2YcIY8KE8POVej3gkGm0/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/1IuLa1BmbazLB1x6QF5Q3VX1Wg5bantRf/view?usp=drivesdk
+
+
+17) FLUJOS MERMAID / CAPA 3.svg
+Original: https://drive.google.com/file/d/1F3tl9mgnSN17NAIvNpli3AxMXPabvs0v/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/1PiUvofidX8WzJiYl2YVXbprzmc0FQO4M/view?usp=drivesdk
+
+
+18) FLUJOS MERMAID / CAPA 2.svg
+Original: https://drive.google.com/file/d/12HHULJqTF8Fs4K6w0XFHzQ6re7OnLgIF/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/19xzSLTHHCSk5YNPCBf8EQ3qRNYUdtLWw/view?usp=drivesdk
+
+
+19) FLUJOS MERMAID / CAPA 1 V2.svg
+Original: https://drive.google.com/file/d/1C_vgp1MK0oes13qxHbLZn3bYSvvAtiQk/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/1iPKBPYvLaesub1-H-sirsY8iiftHb2ay/view?usp=drivesdk
+
+
+20) FLUJOS MERMAID / DEPENDIENDO DEL PUNTO DE ENTRADA.svg
+Original: https://drive.google.com/file/d/1RtOMKm9WCv8S2coTqjW_Q1XDT6TGmjfb/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/15e6xgXHu1CzVVOb3onJmxTQObjc5V7nR/view?usp=drivesdk
+
+
+21) FLUJOS MERMAID / CAPA 1.svg
+Original: https://drive.google.com/file/d/1jw15B-96GJLtUWppX_shvb0UABw28RXk/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/1lZ4N-sdS6wSQ9kkjdI58jvDZIEMTOTW2/view?usp=drivesdk
+
+
+22) FLUJOS MERMAID / AETHRYON_OS.svg
+Original: https://drive.google.com/file/d/1DW_qMlqrHfPlmxmZ9o3nYbt2pWgsAblq/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/1ITJdtrCOHiBVVy2OGeUbWTi82mDyOZl_/view?usp=drivesdk
+
+
+23) VAELKOR / VAELKOR_by_RAUVIA_Playbook_Operativo_v2_integrado_ORYON.docx
+Original: url-redactada
+Copia: url-redactada
+
+
+24) TESSARYON / TESSARYON_Framework_AETHRYON_V1.docx
+Original: url-redactada
+Copia: url-redactada
+
+
+25) ORYON / ORYON_by_RAUVIA_Playbook_Profundidad_NOX_SAS.docx
+Original: url-redactada
+Copia: url-redactada
+
+
+26) NEXARYON / NEXARYON-CI | Perfil RAUVIA Consulting v0.1
+Original: url-redactada
+Copia: url-redactada
+
+
+27) NEXARYON / ISC — Índice de Sincronía Comunicacional
+Original: url-redactada
+Copia: url-redactada
+
+
+28) NEXARYON / FIC — Factor de Interés Cognitivo
+Original: url-redactada
+Copia: url-redactada
+
+
+29) NEXARYON / ANANKE
+Original: url-redactada
+Copia: url-redactada
+
+
+30) NEXARYON / HEPHAESTUS
+Original: url-redactada
+Copia: url-redactada
+
+
+31) NEXARYON / NEXARYON-CI™  Content Intelligence Framework
+Original: url-redactada
+Copia: url-redactada
+
+
+32) NEXARYON / NEXARYON_Framework_AETHRYON_TESSARYON_V1.docx
+Original: url-redactada
+Copia: url-redactada
+
+
+33) ELYTHERION / Elytherion transicion de fase de capacidades
+Original: url-redactada
+Copia: url-redactada
+
+
+34) ELYTHERION / ELYTHERION_Playbook_Matematico_v1.0.docx
+Original: url-redactada
+Copia: url-redactada
+
+
+35) ELYTHERION / ELYTHERION_by_RAUVIA_Playbook_Founder_v1.0.0.docx
+Original: url-redactada
+Copia: url-redactada
+
+
+36) AETHRYON / Madurez comercial PyME
+Original: url-redactada
+Copia: url-redactada
+
+
+37) AETHRYON / Madurez de Transformación Empresarial
+Original: url-redactada
+Copia: url-redactada
+
+
+38) AETHRYON / Documento sin título
+Original: url-redactada
+Copia: url-redactada
+
+
+39) AETHRYON / Documento sin título
+Original: url-redactada
+Copia: url-redactada
+
+
+40) AETHRYON / Universo Observable de AETHRYON
+Original: url-redactada
+Copia: url-redactada
+
+
+41) AETHRYON / AXIOMAS FUNDACIONALES DE AETHRYON
+Original: url-redactada
+Copia: url-redactada
+
+
+42) AETHRYON / AETHRYON_by_RAUVIA_Playbook_Operativo_v2_ORYON.docx
+Original: url-redactada
+Copia: url-redactada
+
+
+43) AETHRYON / Prompt_AETHRYON_VAELKOR_VYRA_ORYON_Agente_RAUVIA_ACTUALIZADO_v3.txt
+Original: https://drive.google.com/file/d/1u7JVgDVLfXth61RDPoMCqx3xQi2meOhX/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/1uX8hpHG3OKybRfVsY4ewAlbYq-_2g500/view?usp=drivesdk
+
+
+44) RUNTIME / AOS-AGENT-001_Runtime_v3.0.0_Founder.txt
+Original: https://drive.google.com/file/d/17Mqfg95xCFJPNbW5pk8nxXznQKk3qTrI/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/194_D_6LsyR2mstcA8o_ohUODqT68n9U6/view?usp=drivesdk
+
+
+45) RUNTIME / AOS-AGENT-001_AETHRYON_OS_Runtime_Orchestrator_Founder_v2.0.0.txt
+Original: https://drive.google.com/file/d/1czS2dQjY6xX4ydXkcjgRjPi802ritDaP/view?usp=drivesdk
+Copia: https://drive.google.com/file/d/1QC58VGrZ3S5TaabGWUOTTGyYDEty6zCq/view?usp=drivesdk
+
+
+46) DRAFT / Foros_globales_y_BRICS.xlsx
+Original: url-redactada
+Copia: url-redactada

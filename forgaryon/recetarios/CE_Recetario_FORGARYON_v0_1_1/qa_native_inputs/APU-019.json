@@ -1,0 +1,311 @@
+{
+  "schema_version": "2.3.0",
+  "purpose": "recipe_import_qa_not_for_quote",
+  "project_id": "CE-APU-QA-APU-019",
+  "scope_version": "RESOURCE-REPLAY-0.1.0",
+  "date": "2026-11-02",
+  "currency": "MXN",
+  "budget": null,
+  "design": {
+    "basis": "Reproducción aritmética del APU histórico, no proyecto físico ni aprobación de diseño",
+    "status": "provisional",
+    "required_coverage": [
+      "APU-019"
+    ],
+    "issues": [
+      {
+        "id": "DRAFT-RECIPE",
+        "status": "pending",
+        "detail": "Rendimientos, normas, diseño, precios y proveedor sin validación"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "CE-CAT-V01",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "locator": "Hojas APU/Recetas; datos históricos; NO evidencia de mercado actual",
+      "status": "observed"
+    }
+  ],
+  "prices": [
+    {
+      "id": "PRICE-APU-019-R001",
+      "amount": "103.99",
+      "purchase_unit": "PZA",
+      "content": "1",
+      "content_unit": "PZA",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "date": "2023-02-21",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0",
+      "spec_expected": "CESPOL BOTE PVC C/1 SALIDA 50 REJILLA ALUM",
+      "spec_observed": "CESPOL BOTE PVC C/1 SALIDA 50 REJILLA ALUM",
+      "match": "exact",
+      "stock": "HISTORICAL_NOT_CURRENT",
+      "freight_status": "historical_source_not_verified",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "CE-CAT-V01",
+      "cost_level": "historical_resource_rate_unverified",
+      "note": "Fecha de referencia interna de hoja, no verificación actual. Base neta de QA: no confirmar fiscalidad ni stock"
+    },
+    {
+      "id": "PRICE-APU-019-R002",
+      "amount": "82.18",
+      "purchase_unit": "PZA",
+      "content": "1",
+      "content_unit": "PZA",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "date": "2023-02-21",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0",
+      "spec_expected": "YEE REDUCCION PVC SANITARIO MULTICOPLE 100x50 MM,",
+      "spec_observed": "YEE REDUCCION PVC SANITARIO MULTICOPLE 100x50 MM,",
+      "match": "exact",
+      "stock": "HISTORICAL_NOT_CURRENT",
+      "freight_status": "historical_source_not_verified",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "CE-CAT-V01",
+      "cost_level": "historical_resource_rate_unverified",
+      "note": "Fecha de referencia interna de hoja, no verificación actual. Base neta de QA: no confirmar fiscalidad ni stock"
+    },
+    {
+      "id": "PRICE-APU-019-R003",
+      "amount": "188.51",
+      "purchase_unit": "PZA",
+      "content": "1",
+      "content_unit": "PZA",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "date": "2023-02-21",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0",
+      "spec_expected": "TUBO PVC SANITARIO DE 50 MM, DE 6.00 M EXTREMOS LISOS",
+      "spec_observed": "TUBO PVC SANITARIO DE 50 MM, DE 6.00 M EXTREMOS LISOS",
+      "match": "exact",
+      "stock": "HISTORICAL_NOT_CURRENT",
+      "freight_status": "historical_source_not_verified",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "CE-CAT-V01",
+      "cost_level": "historical_resource_rate_unverified",
+      "note": "Fecha de referencia interna de hoja, no verificación actual. Base neta de QA: no confirmar fiscalidad ni stock"
+    },
+    {
+      "id": "PRICE-APU-019-R004",
+      "amount": "119.7",
+      "purchase_unit": "PZA",
+      "content": "1",
+      "content_unit": "PZA",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "date": "2023-02-21",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0",
+      "spec_expected": "CEMENTO PVC SILER 480 GRS",
+      "spec_observed": "CEMENTO PVC SILER 480 GRS",
+      "match": "exact",
+      "stock": "HISTORICAL_NOT_CURRENT",
+      "freight_status": "historical_source_not_verified",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "CE-CAT-V01",
+      "cost_level": "historical_resource_rate_unverified",
+      "note": "Fecha de referencia interna de hoja, no verificación actual. Base neta de QA: no confirmar fiscalidad ni stock"
+    },
+    {
+      "id": "PRICE-APU-019-R005",
+      "amount": "67.1",
+      "purchase_unit": "PZA",
+      "content": "1",
+      "content_unit": "PZA",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "date": "2023-02-21",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0",
+      "spec_expected": "LIMPIADOR SILER 500 ML",
+      "spec_observed": "LIMPIADOR SILER 500 ML",
+      "match": "exact",
+      "stock": "HISTORICAL_NOT_CURRENT",
+      "freight_status": "historical_source_not_verified",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "CE-CAT-V01",
+      "cost_level": "historical_resource_rate_unverified",
+      "note": "Fecha de referencia interna de hoja, no verificación actual. Base neta de QA: no confirmar fiscalidad ni stock"
+    },
+    {
+      "id": "PRICE-APU-019-R006",
+      "amount": "105.65",
+      "purchase_unit": "PZA",
+      "content": "1",
+      "content_unit": "PZA",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "date": "2023-02-21",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0",
+      "spec_expected": "TUBO PVC SANITARIO DE 75 MM, DE 3.00 M EXTREMOS LISOS",
+      "spec_observed": "TUBO PVC SANITARIO DE 75 MM, DE 3.00 M EXTREMOS LISOS",
+      "match": "exact",
+      "stock": "HISTORICAL_NOT_CURRENT",
+      "freight_status": "historical_source_not_verified",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "CE-CAT-V01",
+      "cost_level": "historical_resource_rate_unverified",
+      "note": "Fecha de referencia interna de hoja, no verificación actual. Base neta de QA: no confirmar fiscalidad ni stock"
+    },
+    {
+      "id": "PRICE-APU-019-R007",
+      "amount": "1836.07",
+      "purchase_unit": "JOR",
+      "content": "1",
+      "content_unit": "JOR",
+      "source": "https://drive.google.com/file/d/1LMKhHEyKc1WpwNLE_uphfMd_ZIGq76K_/view",
+      "date": "2023-02-21",
+      "currency": "MXN",
+      "tax_basis": "net",
+      "vat": "0",
+      "spec_expected": "CUADRILLA No 20 (1 PLOMERO+ 1 AY.ESP.)",
+      "spec_observed": "CUADRILLA No 20 (1 PLOMERO+ 1 AY.ESP.)",
+      "match": "exact",
+      "stock": "HISTORICAL_NOT_CURRENT",
+      "freight_status": "historical_source_not_verified",
+      "freight": "0",
+      "nonrecoverable": "0",
+      "evidence_id": "CE-CAT-V01",
+      "cost_level": "historical_resource_rate_unverified",
+      "note": "Fecha de referencia interna de hoja, no verificación actual. Base neta de QA: no confirmar fiscalidad ni stock"
+    }
+  ],
+  "lines": [
+    {
+      "id": "APU-019",
+      "description": "Salida sanitaria para regadera a base de tubería de pvc, incluye: una coladera de pvc, un cespolde bote, una yee reducción sencilla de 4\"x2 y 1 m. de tubo de 2\" y 1.5 m. de tubo de 4\", incluye: materiales, instalación, mano de obra, pruebas, equipo y herramienta.",
+      "scope": "included",
+      "unit": "SAL",
+      "generator": {
+        "kind": "manual",
+        "value": "1",
+        "unit": "SAL"
+      },
+      "evidence_id": "CE-CAT-V01",
+      "cost_basis": "direct",
+      "coverage": [
+        "APU-019"
+      ],
+      "resources": [
+        {
+          "id": "APU-019-R001",
+          "category": "material",
+          "price_id": "PRICE-APU-019-R001",
+          "unit": "PZA",
+          "mode": "consumption",
+          "consumption": "1",
+          "waste": "0",
+          "note": "Importación histórica *; sin validación de mercado. Origin Precios unitarios!G658"
+        },
+        {
+          "id": "APU-019-R002",
+          "category": "material",
+          "price_id": "PRICE-APU-019-R002",
+          "unit": "PZA",
+          "mode": "consumption",
+          "consumption": "1",
+          "waste": "0",
+          "note": "Importación histórica *; sin validación de mercado. Origin Precios unitarios!G659"
+        },
+        {
+          "id": "APU-019-R003",
+          "category": "material",
+          "price_id": "PRICE-APU-019-R003",
+          "unit": "PZA",
+          "mode": "consumption",
+          "consumption": "0.2",
+          "waste": "0",
+          "note": "Importación histórica *; sin validación de mercado. Origin Precios unitarios!G660"
+        },
+        {
+          "id": "APU-019-R004",
+          "category": "material",
+          "price_id": "PRICE-APU-019-R004",
+          "unit": "PZA",
+          "mode": "consumption",
+          "consumption": "0.25",
+          "waste": "0",
+          "note": "Importación histórica *; sin validación de mercado. Origin Precios unitarios!G661"
+        },
+        {
+          "id": "APU-019-R005",
+          "category": "material",
+          "price_id": "PRICE-APU-019-R005",
+          "unit": "PZA",
+          "mode": "consumption",
+          "consumption": "0.125",
+          "waste": "0",
+          "note": "Importación histórica *; sin validación de mercado. Origin Precios unitarios!G662"
+        },
+        {
+          "id": "APU-019-R006",
+          "category": "material",
+          "price_id": "PRICE-APU-019-R006",
+          "unit": "PZA",
+          "mode": "consumption",
+          "consumption": "0.3",
+          "waste": "0",
+          "note": "Importación histórica *; sin validación de mercado. Origin Precios unitarios!G663"
+        },
+        {
+          "id": "APU-019-R007",
+          "category": "labor",
+          "price_id": "PRICE-APU-019-R007",
+          "unit": "JOR",
+          "mode": "productivity",
+          "output_per_period": "3",
+          "note": "Importación histórica /; sin validación de mercado. Origin Precios unitarios!G667"
+        }
+      ],
+      "allowances": [
+        {
+          "id": "APU-019-R008",
+          "base": "labor",
+          "rate": "0.03"
+        },
+        {
+          "id": "APU-019-R009",
+          "base": "labor",
+          "rate": "0.02"
+        }
+      ],
+      "indirect_eligible": true,
+      "finance_eligible": true,
+      "profit_eligible": true
+    }
+  ],
+  "commercial": {
+    "commercial_model": "standard_company",
+    "indirect_rate": "0",
+    "indirect_fixed": "0",
+    "finance_rate": "0",
+    "finance_fixed": "0",
+    "risk_fixed": "0",
+    "profit_mode": "markup",
+    "profit_rate": "0.40",
+    "commission_rate": "0",
+    "commission_basis": "profit_internal",
+    "vat": "0.16",
+    "protect_company_markup_after_commission": false
+  },
+  "regulatory_scope": {},
+  "responsible_approval": false,
+  "price_review_approved": false,
+  "estimate_stage": "preliminary",
+  "budget_basis": "gross",
+  "note": "QA-only: historical prices and consumptions, M02C deliberately pending, not an emission or production order."
+}

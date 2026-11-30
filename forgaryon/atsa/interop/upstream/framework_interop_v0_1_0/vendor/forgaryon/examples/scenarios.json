@@ -1,0 +1,24 @@
+[
+  {
+    "id": "BASE",
+    "patches": []
+  },
+  {
+    "id": "MO_MAS_10",
+    "patches": [
+      {
+        "path": "prices/2/amount",
+        "value": "1935.076"
+      }
+    ]
+  },
+  {
+    "id": "PRODUCTIVIDAD_MENOS_20",
+    "patches": [
+      {
+        "path": "lines/0/resources/2/output_per_period",
+        "value": "40"
+      }
+    ]
+  }
+]

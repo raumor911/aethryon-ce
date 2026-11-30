@@ -1,0 +1,164 @@
+{
+  "adapter": "2.3.1",
+  "core_runtime": "2.3.0",
+  "operation": "calculate",
+  "input_sha256": "bf8c861e1fa493583eaa21378c041e64286b5477030c1379e6bd7af99994d027",
+  "ok": true,
+  "result": {
+    "runtime": "2.3.0",
+    "project_id": "CE-RECIPE-PILOT-SYNTHETIC-APU-001",
+    "scope_version": "RECIPE-ENG-0.2.0-4ML-QA",
+    "input_sha256": "408ba47c3a250b93a54a5a08bfc12fe2cc08e63f00014892d6f1974f69c9d12e",
+    "state": "E3",
+    "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+    "lines": [
+      {
+        "id": "APU-001",
+        "description": "Corte de lámina de contenedor, a base de plasma o esmeril. Incluye: materiales, acarreos, cortes, trazo, mano de obra, equipo y herramienta.",
+        "quantity": "4",
+        "unit": "ML",
+        "direct_unrounded": "1068.062255632183909466666667",
+        "direct": "1068.06",
+        "resources": [
+          {
+            "id": "APU-001-R001",
+            "amount_unrounded": "351.832"
+          },
+          {
+            "id": "APU-001-R002",
+            "amount_unrounded": "500.0000000000000000000000000"
+          },
+          {
+            "id": "APU-001-R003",
+            "amount_unrounded": "166.6666666666666666666666666"
+          },
+          {
+            "id": "APU-001-R004",
+            "amount_unrounded": "10.8620689655172428"
+          },
+          {
+            "id": "APU-001-R005",
+            "amount_unrounded": "10.55496"
+          },
+          {
+            "id": "APU-001-R006",
+            "amount_unrounded": "10.55496"
+          },
+          {
+            "id": "APU-001-R007",
+            "amount_unrounded": "17.59160"
+          }
+        ]
+      }
+    ],
+    "budget_analysis": {
+      "status": "NOT_ASSESSED",
+      "stage": "preliminary",
+      "band": "0.15",
+      "reason": "client budget not provided",
+      "final_fit": false,
+      "direct_cost_drivers": [
+        {
+          "id": "APU-001",
+          "description": "Corte de lámina de contenedor, a base de plasma o esmeril. Incluye: materiales, acarreos, cortes, trazo, mano de obra, equipo y herramienta.",
+          "direct": "1068.06"
+        }
+      ]
+    },
+    "compliance_analysis": {
+      "status": "REVIEW",
+      "issues": [
+        "Municipality, state and MX country required for local applicability",
+        "Use case and complete process/hazard inventory required",
+        "LOCAL-CONSTRUCTION-PC: applicability review missing",
+        "Material zone inventory not defined"
+      ],
+      "rules": [
+        {
+          "rule_id": "LOCAL-CONSTRUCTION-PC",
+          "status": "REVIEW",
+          "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+          "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+        }
+      ],
+      "materials": [],
+      "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+    },
+    "totals": {
+      "commercial_model": "standard_company",
+      "direct": "1068.06",
+      "indirect": "0.00",
+      "finance": "0.00",
+      "risk": "0.00",
+      "cost": "1068.06",
+      "production_cost": "1068.06",
+      "sale_net": "1495.28",
+      "vat": "239.24",
+      "sale_total": "1734.52",
+      "gross_profit": "427.22",
+      "commission": "0.00",
+      "profit_after_commission": "427.22",
+      "markup_on_production_cost": "0.3999962548920472632623635376",
+      "margin_on_sale_net": "0.2857123749398106040340270719",
+      "retained_markup_on_cost": "0.3999962548920472632623635376",
+      "rounding": "round direct lines then sale net then tax; HALF_UP",
+      "indirect_base": "1068.06",
+      "profit_basis": "full production cost"
+    },
+    "issues": [],
+    "audit": [
+      {
+        "module": "M00",
+        "status": "PASS",
+        "detail": "Version and identifiers checked"
+      },
+      {
+        "module": "M01",
+        "status": "PASS",
+        "detail": "Intake and evidence registered"
+      },
+      {
+        "module": "M02",
+        "status": "PROVISIONAL",
+        "detail": "Design recorded; runtime does not infer structure from imagery"
+      },
+      {
+        "module": "M02C",
+        "status": "REVIEW",
+        "detail": "Regulatory and material screening; no certification issued"
+      },
+      {
+        "module": "M03",
+        "status": "PASS",
+        "detail": "Quantity generators and units checked"
+      },
+      {
+        "module": "M04",
+        "status": "PASS",
+        "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+      },
+      {
+        "module": "M05",
+        "status": "PASS",
+        "detail": "Resources, purchasing and recipe totals calculated"
+      },
+      {
+        "module": "M06",
+        "status": "PASS",
+        "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+      },
+      {
+        "module": "M07",
+        "status": "PASS",
+        "detail": "Arithmetic validated; empirical precision remains unvalidated"
+      },
+      {
+        "module": "M08",
+        "status": "PROVISIONAL",
+        "detail": "Calculated data ready for agent draft; no document or external sending performed"
+      }
+    ]
+  },
+  "errors": [],
+  "provisional": true
+}

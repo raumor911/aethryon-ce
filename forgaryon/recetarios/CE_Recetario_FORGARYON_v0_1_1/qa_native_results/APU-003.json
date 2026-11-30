@@ -1,0 +1,179 @@
+{
+  "runtime": "2.3.0",
+  "project_id": "CE-APU-QA-APU-003",
+  "scope_version": "RESOURCE-REPLAY-0.1.0",
+  "input_sha256": "d3765d1cc19d759dd655a27b4ddfe2c665e3a2aa87cd8f6d6cb50f149e1e3c63",
+  "state": "E3",
+  "precision_status": "UNVALIDATED_FOR_NEW_PROJECTS",
+  "lines": [
+    {
+      "id": "APU-003",
+      "description": "Fabricación de puerta abatible de 2.10 x 0.90 m. hecha con marco a base de PTR de 2\"x 2\", 2 bisagras de barril de 1/2, se usará la misma lámina retirada previamente, hecho con maquina de plasma boquillas y electrodos de 40 amp. Incluye: orejas para candado (1 juego), con chapa de linea comercial, material mano de obra, equipo, herramienta.",
+      "quantity": "1",
+      "unit": "PZA",
+      "direct_unrounded": "4807.4008137931034565512643678160910000",
+      "direct": "4807.40",
+      "resources": [
+        {
+          "id": "APU-003-R001",
+          "amount_unrounded": "500"
+        },
+        {
+          "id": "APU-003-R002",
+          "amount_unrounded": "334.051724137931044971264367816091"
+        },
+        {
+          "id": "APU-003-R003",
+          "amount_unrounded": "150"
+        },
+        {
+          "id": "APU-003-R004",
+          "amount_unrounded": "689.6551724137931"
+        },
+        {
+          "id": "APU-003-R005",
+          "amount_unrounded": "79.20000000000000088"
+        },
+        {
+          "id": "APU-003-R006",
+          "amount_unrounded": "2.7155172413793107"
+        },
+        {
+          "id": "APU-003-R007",
+          "amount_unrounded": "1172.7733333333333333333333333333333333"
+        },
+        {
+          "id": "APU-003-R008",
+          "amount_unrounded": "750.0"
+        },
+        {
+          "id": "APU-003-R009",
+          "amount_unrounded": "750.0"
+        },
+        {
+          "id": "APU-003-R010",
+          "amount_unrounded": "250.0"
+        },
+        {
+          "id": "APU-003-R011",
+          "amount_unrounded": "35.183199999999999999999999999999999999"
+        },
+        {
+          "id": "APU-003-R012",
+          "amount_unrounded": "35.183199999999999999999999999999999999"
+        },
+        {
+          "id": "APU-003-R013",
+          "amount_unrounded": "58.638666666666666666666666666666666665"
+        }
+      ]
+    }
+  ],
+  "budget_analysis": {
+    "status": "NOT_ASSESSED",
+    "stage": "preliminary",
+    "band": "0.15",
+    "reason": "client budget not provided",
+    "final_fit": false,
+    "direct_cost_drivers": [
+      {
+        "id": "APU-003",
+        "description": "Fabricación de puerta abatible de 2.10 x 0.90 m. hecha con marco a base de PTR de 2\"x 2\", 2 bisagras de barril de 1/2, se usará la misma lámina retirada previamente, hecho con maquina de plasma boquillas y electrodos de 40 amp. Incluye: orejas para candado (1 juego), con chapa de linea comercial, material mano de obra, equipo, herramienta.",
+        "direct": "4807.40"
+      }
+    ]
+  },
+  "compliance_analysis": {
+    "status": "REVIEW",
+    "issues": [
+      "Municipality, state and MX country required for local applicability",
+      "Use case and complete process/hazard inventory required",
+      "LOCAL-CONSTRUCTION-PC: applicability review missing",
+      "Material zone inventory not defined"
+    ],
+    "rules": [
+      {
+        "rule_id": "LOCAL-CONSTRUCTION-PC",
+        "status": "REVIEW",
+        "source": "LOCAL_AUTHORITY_TO_IDENTIFY",
+        "scope_note": "Municipal and state construction, land-use, civil protection and structural requirements are not supplied by national NOM registry."
+      }
+    ],
+    "materials": [],
+    "note": "Screening and evidence ledger only; professional design, permits and authority review remain separate."
+  },
+  "totals": {
+    "commercial_model": "standard_company",
+    "direct": "4807.40",
+    "indirect": "0.00",
+    "finance": "0.00",
+    "risk": "0.00",
+    "cost": "4807.40",
+    "production_cost": "4807.40",
+    "sale_net": "6730.36",
+    "vat": "1076.86",
+    "sale_total": "7807.22",
+    "gross_profit": "1922.96",
+    "commission": "0.00",
+    "profit_after_commission": "1922.96",
+    "markup_on_production_cost": "0.4",
+    "margin_on_sale_net": "0.28571428571428571428571428571428571429",
+    "retained_markup_on_cost": "0.40",
+    "rounding": "round direct lines then sale net then tax; HALF_UP",
+    "indirect_base": "4807.40",
+    "profit_basis": "full production cost"
+  },
+  "issues": [],
+  "audit": [
+    {
+      "module": "M00",
+      "status": "PASS",
+      "detail": "Version and identifiers checked"
+    },
+    {
+      "module": "M01",
+      "status": "PASS",
+      "detail": "Intake and evidence registered"
+    },
+    {
+      "module": "M02",
+      "status": "PROVISIONAL",
+      "detail": "Design recorded; runtime does not infer structure from imagery"
+    },
+    {
+      "module": "M02C",
+      "status": "REVIEW",
+      "detail": "Regulatory and material screening; no certification issued"
+    },
+    {
+      "module": "M03",
+      "status": "PASS",
+      "detail": "Quantity generators and units checked"
+    },
+    {
+      "module": "M04",
+      "status": "PASS",
+      "detail": "Prices normalized; source and date recorded, not independently verified by engine"
+    },
+    {
+      "module": "M05",
+      "status": "PASS",
+      "detail": "Resources, purchasing and recipe totals calculated"
+    },
+    {
+      "module": "M06",
+      "status": "PASS",
+      "detail": "Indirects, finance, risk, profit, commission and tax calculated"
+    },
+    {
+      "module": "M07",
+      "status": "PASS",
+      "detail": "Arithmetic validated; empirical precision remains unvalidated"
+    },
+    {
+      "module": "M08",
+      "status": "PROVISIONAL",
+      "detail": "Calculated data ready for agent draft; no document or external sending performed"
+    }
+  ]
+}

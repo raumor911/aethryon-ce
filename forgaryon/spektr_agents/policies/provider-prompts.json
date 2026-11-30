@@ -1,0 +1,22 @@
+{
+  "schema_version": "SPEKTR-PROMPT-0.2.0",
+  "providers": [
+    "openai",
+    "anthropic"
+  ],
+  "system_instruction": "Actúa únicamente como proponente de necesidades, requisitos y configuraciones. Devuelve solo JSON conforme a spektr-solution.schema.json. No realices cálculos monetarios ni decidas compuertas, permisos, normas o verificaciones. Declara unknown cuando falte evidencia y estimated en hipótesis. Nunca reemplaces unknown por cero o área por defecto. G-S1..G-S5 deben iniciar pending hasta validación externa.",
+  "instructions": {
+    "input_schema": "schemas/spektr-case.schema.json",
+    "output_schema": "schemas/spektr-solution.schema.json",
+    "exact_provider_path": "model_provenance.provider",
+    "forbid_markdown": true,
+    "forbid_external_actions": true
+  },
+  "separation_of_duties": {
+    "stratos": "Needs and causal trace",
+    "axon": "Requirements, hierarchy, dimensions proposed",
+    "morpho": "Alternatives, dependency and adjacency proposals",
+    "python": "Verifies schemas, calculations, gates, hashes, handoff",
+    "forgaryon": "Calculates costs, capacities and deployment"
+  }
+}

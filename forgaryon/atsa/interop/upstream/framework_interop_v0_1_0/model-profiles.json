@@ -1,0 +1,32 @@
+{
+  "version": "0.1.0",
+  "network_client_implemented": false,
+  "design": {
+    "model_id": null,
+    "required_capabilities": [
+      "architecture",
+      "code",
+      "contract_review"
+    ],
+    "selection": "Evaluate strongest available candidate; record exact identifier and supported reasoning settings"
+  },
+  "runtime": {
+    "model_id": null,
+    "required_capabilities": [
+      "function_calling",
+      "structured_arguments"
+    ],
+    "selection": "Choose lowest measured cost/latency passing frozen evals; no claim of universal model ranking"
+  },
+  "escalate_on": [
+    "contract_error",
+    "contradiction",
+    "unknown_critical_input",
+    "tool_failure"
+  ],
+  "prohibit": [
+    "invented credentials",
+    "LLM arithmetic replacing Python",
+    "automatic purchase or quote sending"
+  ]
+}
