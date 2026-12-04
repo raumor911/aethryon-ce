@@ -5,6 +5,8 @@
 2. Customize → Skills → **+** → Upload a skill → un ZIP de `skills/zips/`.
 3. Mínimo recomendado: `guia-ce`, `cotizador-ce`, `memoria-ce`. Agrega las demás según el trabajo.
 
+Si trabajas en CAD agrega `autocad-ce` o `sketchup-ce`.
+
 Cada quien sube sus ZIP. No se actualizan solos: si `actualizar.command` muestra un ZIP cambiado, vuelve a subirlo.
 Usa chats cortos, un proyecto por chat y modelo Haiku. Claude Code no está en el plan gratuito.
 

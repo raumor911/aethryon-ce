@@ -12,6 +12,8 @@ Identifica el caso y usa solo la skill necesaria. Si no está instalada, dilo.
 | Programa, áreas, alternativas de distribución | programa-anteproyecto |
 | Contenedor marítimo, cortes y aberturas | contenedores |
 | Qué normas y trámites revisar | revision-normativa |
+| Dibujo base DXF o medidas desde AutoCAD | autocad-ce |
+| Modelo base o áreas desde SketchUp | sketchup-ce |
 | Números generadores | cuantificacion |
 | Precio preliminar o ajuste a presupuesto | cotizador-ce |
 | Comparar materiales o proveedores | materiales-compras |

@@ -1,4 +1,4 @@
-import copy, importlib.util, json, pathlib, re, subprocess, sys, tempfile, unittest, zipfile
+import copy, importlib.util, json, pathlib, re, shutil, subprocess, sys, tempfile, unittest, zipfile
 S = pathlib.Path(__file__).resolve().parents[1]
 REPO = S.parent
 sys.dont_write_bytecode = True
@@ -56,6 +56,46 @@ class Modulos(unittest.TestCase):
         t, c = m.calcular(p); self.assertEqual(c, 0); self.assertIn('Duración: 8 días', t); self.assertIn('Termina 2027-01-13', t); self.assertIn('| 4 |', t)
         p['tareas'][0]['depende'] = ['T2']; self.assertIn('círculo', m.calcular(p)[0])
 
+    def test_cad(self):
+        d = mod('autocad-ce/scripts/dxf_contenedor.py'); r = mod('sketchup-ce/scripts/ruby_contenedor.py')
+        p = plantilla('autocad-ce/plantillas/dibujo.json')
+        for m in (d.dxf, r.ruby):
+            with self.assertRaises(ValueError):
+                m(p)
+        h = p['aberturas'][0]; h.update(x_m=1, base_m=1, ancho_m=2, alto_m=1)
+        t, _ = d.dxf(p); l = t.split('\r\n')[:-1]
+        self.assertEqual(len(l) % 2, 0); self.assertTrue(all(x.lstrip('-').isdigit() for x in l[::2])); self.assertEqual(l[-1], 'EOF')
+        self.assertEqual(l.count('LINE'), 4 * 6 + 4); t.encode('ascii')
+        for mal in (dict(h, x_m=5), dict(h, cara='lado'), dict(h, cantidad=2)):
+            with self.assertRaises(ValueError):
+                d.dxf({'tipo': '20ST', 'aberturas': [mal]})
+        with self.assertRaisesRegex(ValueError, 'se encima'):
+            d.dxf({'tipo': '20ST', 'aberturas': [h, dict(h, nombre="b", x_m=2)]})
+        h['nombre'] = "x'\nsystem('rm') #{1}"
+        rb, _ = r.ruby(p); self.assertEqual(rb.count('.erase!'), 1); self.assertNotIn("system('", rb); self.assertNotIn('#{1}', rb)
+        # Ejecuta el Ruby con un SketchUp simulado: 6 caras + 1 hueco, y todos los puntos dentro de la envolvente.
+        stub = """class Numeric; def m; self; end; end
+$caras=[]; class F; def erase!; $h=($h||0)+1; end; end
+class E; def add_group; G.new; end; def add_face(p); $caras<<p; F.new; end; end
+class G; attr_accessor :name,:layer; def entities; E.new; end; end
+class M; def start_operation(*a);end; def commit_operation; puts "#{$caras.size} #{$h} #{$caras.flatten(1).all?{|x,y,z| x.between?(0,6.058)&&y.between?(0,2.438)&&z.between?(0,2.591)}}"; end; def abort_operation; puts 'abort'; end; def active_entities; E.new; end; def layers; L.new; end; end
+class L; def add(n); n; end; end
+module Sketchup; def self.active_model; M.new; end; end
+"""
+        if shutil.which('ruby'):
+            s = subprocess.run(['ruby', '-e', stub + rb], capture_output=True, text=True)
+            self.assertEqual(s.stdout.strip(), '7 1 true', s.stderr)
+            subprocess.run(['ruby', '-c', str(S / 'sketchup-ce/scripts/exportar_medidas.rb')], check=True, capture_output=True)
+
+    def test_medidas_cad(self):
+        m = mod('compartido/medidas.py')
+        t, g, c = m.resumir([{'capa': 'MUROS', 'longitud_m': '2.5'}, {'capa': 'MUROS', 'longitud_m': '1.5'}, {'capa': 'X'}], 'prueba')
+        self.assertEqual(c, 2); self.assertIn('| MUROS | 4.000 | m | 2 |', t); self.assertIn('NO están sumados', t)
+        q = mod('cuantificacion/scripts/generadores.py').calcular(g); self.assertEqual(q[1], 0)
+        s = (S / 'autocad-ce/scripts/exportar_medidas.lsp').read_text()
+        limpio = re.sub(r'"(\\.|[^"\\])*"|;[^\n]*', '', s)
+        self.assertEqual(limpio.count('('), limpio.count(')'))
+
     def test_comparar_alternativas(self):
         m = mod('cotizador-ce/scripts/cotizar.py')
         b = {"proyecto": "T", "indirectos_porcentaje": 10, "financiamiento_mxn": 0, "riesgo_mxn": 0, "iva_porcentaje": 16,
@@ -79,7 +119,7 @@ class Modulos(unittest.TestCase):
                 self.assertNotIn(': ', desc, n)  # sin comillas, rompería el encabezado YAML
                 for f in (S / n).rglob('*.py'):
                     self.assertEqual((sk / f.relative_to(S / n)).read_bytes(), f.read_bytes(), f)
-                for script in ('cotizar', 'areas', 'aberturas', 'normativa', 'generadores', 'comparativo', 'cargas', 'cronograma', 'memoria'):
+                for script in ('cotizar', 'areas', 'aberturas', 'normativa', 'generadores', 'comparativo', 'cargas', 'cronograma', 'memoria', 'geometria', 'medidas', 'dxf_contenedor', 'ruby_contenedor'):
                     ruta = sk / 'scripts' / f'{script}.py'
                     if ruta.exists():
                         r = subprocess.run([sys.executable, '-B', '-c', f'import sys;sys.path.insert(0,{str(ruta.parent)!r});import {script}'], cwd=d, capture_output=True, text=True)
