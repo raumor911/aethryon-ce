@@ -11,3 +11,6 @@ cotizaciones_reales/
 # Configuración local de Obsidian
 .obsidian/
 .trash/
+
+# Se genera en cada equipo
+memoria/RESUMEN.md

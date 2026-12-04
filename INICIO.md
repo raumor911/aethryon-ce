@@ -5,6 +5,7 @@ Abre esta carpeta en Obsidian: **Open folder as vault**. La fuente es GitHub; es
 > No la pongas dentro de iCloud, Dropbox ni OneDrive: la sincronización puede dañar git.
 
 ## Mapa
+- [Memoria compartida de Omar Pedraza y Liliana Peña](memoria/README.md)
 - [Cotizar con Claude Haiku (cuenta gratuita)](haiku/README.md)
 - [Cómo se cotiza la arquitectura de CE](<arquitectura/Creativos Espacios × FORGARYON — cotización de arquitectura.md>)
 - [Reglas para trabajar con Claude](CLAUDE.md)

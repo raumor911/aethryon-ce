@@ -25,6 +25,9 @@ Un paquete de trabajo para acelerar el trabajo de arquitectura de CE: preliminar
 ## Si eres Haiku o necesitas un preliminar rápido
 Usa solo `haiku/cotizador-ce/SKILL.md` y `scripts/cotizar.py`. No leas el catálogo ni el resto del repositorio.
 
+## Memoria de los arquitectos
+Reglas en `memoria/README.md`. Antes de responder sobre un proyecto, consulta con `memoria.py consultar`. Escribe solo en la carpeta de quien te habla.
+
 ## Principios (del núcleo AETHRYON)
 1. **Evidencia sobre suposición.** Distingue siempre hecho · inferencia · hipótesis · desconocido.
 2. **Desconocido ≠ cero.** Un dato faltante se marca `unknown`; no se rellena ni se promedia.
