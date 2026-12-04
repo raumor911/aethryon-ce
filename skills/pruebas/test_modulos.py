@@ -76,6 +76,7 @@ class Modulos(unittest.TestCase):
                 self.assertEqual((sk / 'SKILL.md').read_bytes(), (S / n / 'SKILL.md').read_bytes(), n)
                 desc = re.search(r'^description: (.*)$', (sk / 'SKILL.md').read_text(), re.M).group(1)
                 self.assertLessEqual(len(desc), 200, n)
+                self.assertNotIn(': ', desc, n)  # sin comillas, rompería el encabezado YAML
                 for f in (S / n).rglob('*.py'):
                     self.assertEqual((sk / f.relative_to(S / n)).read_bytes(), f.read_bytes(), f)
                 for script in ('cotizar', 'areas', 'aberturas', 'normativa', 'generadores', 'comparativo', 'cargas', 'cronograma', 'memoria'):

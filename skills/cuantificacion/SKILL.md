@@ -1,6 +1,6 @@
 ---
 name: cuantificacion
-description: Números generadores de obra para CE: áreas, muros, perímetros, marcos y longitudes. Úsala al cuantificar planos o medidas antes de cotizar.
+description: Números generadores de obra para CE (áreas, muros, perímetros, marcos y longitudes). Úsala al cuantificar planos o medidas antes de cotizar.
 ---
 
 # Cuantificación
