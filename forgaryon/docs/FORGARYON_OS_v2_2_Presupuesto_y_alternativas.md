@@ -35,7 +35,7 @@ En esta versión las bandas se aplican a la desviación del precio frente al pre
 
 ## Reglas conservadas
 
-Se mantiene el recargo del 40% sobre costo completo, separado del margen sobre venta de 28.5714%. Se mantienen la trazabilidad de cantidades, recetas y precios, el modo histórico de reproducción y los controles de emisión. Esta actualización no altera la cotización histórica de el cliente histórico ni convierte sus precios en tarifas vigentes.
+Se mantiene el recargo del 40% sobre costo completo, separado del margen sobre venta de 28.5714%. Se mantienen la trazabilidad de cantidades, recetas y precios, el modo histórico de reproducción y los controles de emisión. Esta actualización no altera la cotización histórica de Omar ni convierte sus precios en tarifas vigentes.
 
 Estado de implementación: núcleo v2.2 con comparación de presupuesto y alternativas recalculadas, 74 pruebas aprobadas y ejemplos reproducibles. La explicación técnica y la clasificación de necesidades las realiza el agente con evidencia; el motor no puede decidir por una imagen qué componente es prescindible.
 

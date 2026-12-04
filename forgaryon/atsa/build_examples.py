@@ -1,4 +1,4 @@
-"""Reproducible fixtures and an explicitly bounded migration of the el cliente histórico replay."""
+"""Reproducible fixtures and an explicitly bounded migration of the Omar replay."""
 import copy
 import hashlib
 import importlib.util

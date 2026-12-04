@@ -15,8 +15,8 @@
     },
     {
       "path": "CLAUDE.md",
-      "sha256": "cb97c898bab8db78108b23d559d5a2aafbb2351fa7ca3a46e4bc20d920b46491",
-      "bytes": 3096
+      "sha256": "be0cf7252308f32cb76381f1c8822eee17b076523315a2a4c8f72b501d452920",
+      "bytes": 3079
     },
     {
       "path": "FORGARYON_OS_Framework_v2_0.docx",
@@ -45,13 +45,13 @@
     },
     {
       "path": "START_HERE.md",
-      "sha256": "1d94f98ade15fbd0afd482530080ef684cc2e43cb7bdb192b195bdd904eee2c3",
-      "bytes": 3637
+      "sha256": "7d431a2e2b4a86d540eb2186e687959291e7a19817ab8dde7d51b8e257db002e",
+      "bytes": 3620
     },
     {
       "path": "USAR_EN_CLAUDE.md",
-      "sha256": "9dbf8eac8dc7c3c0eb370a820e80f0f0ded609695e47b48638d6b1f20c109e34",
-      "bytes": 5834
+      "sha256": "205230db4f155af6c72b2e7204bb5d80d0bc5241b05b58591d6c418ee1c2e4b0",
+      "bytes": 5817
     },
     {
       "path": "VERIFICATION.json",
@@ -70,13 +70,13 @@
     },
     {
       "path": "budget_examples/alternative_project.json",
-      "sha256": "d8848689a46b2c988a330df826786ae28d413ce0b03be6d1c2e95c525f23db9d",
-      "bytes": 17299
+      "sha256": "1cd6c6549afb61f7112c79ef911bb4e76f13ed156b7d575aa86057d14fbc14bd",
+      "bytes": 17146
     },
     {
       "path": "budget_examples/base_project.json",
-      "sha256": "f7bba61fa486e838d86ce61172e8748548c9edbcf5b9099a27a2805302da00c8",
-      "bytes": 18017
+      "sha256": "884aed20c7331cb963d6d27a317ba196ff4548c9eae84532f8428745c7684f75",
+      "bytes": 17847
     },
     {
       "path": "budget_examples/base_result.json",
@@ -85,8 +85,8 @@
     },
     {
       "path": "calibration/before_project.json",
-      "sha256": "ce99e354a9c0c766952a4a70b1d5a6111907de1f1ffb2262f2570d2580eaf784",
-      "bytes": 17690
+      "sha256": "f4e278d1187c0e98016bf63aa77423eaec4d77b107774740524bcb10c735431a",
+      "bytes": 17520
     },
     {
       "path": "calibration/before_result.json",
@@ -95,13 +95,13 @@
     },
     {
       "path": "calibration/calibration_report.json",
-      "sha256": "a55f376b28ed586c3ea3274d82ebc4480a6e5935537214f16f0f505e1f1b406b",
-      "bytes": 6464
+      "sha256": "3d165a316d1850925e7deaca987d1e83653cc1b6d50da7474dde9e8e874e7322",
+      "bytes": 6456
     },
     {
       "path": "calibration/company40_project.json",
-      "sha256": "cdf3b428d21b4deaef7d885c71fd0feaf77f0506b202878dce08841ced63e249",
-      "bytes": 17746
+      "sha256": "4051f8d671034a92c8d35c551f0a78b385f0d66c6ecdb2c589ea57174f5f36a4",
+      "bytes": 17576
     },
     {
       "path": "calibration/company40_result.json",
@@ -110,8 +110,8 @@
     },
     {
       "path": "calibration/historical_project.json",
-      "sha256": "1ce27e774ba47ea75ba8b9829bf67fef8053759e42389bedce0dfbe97a048c52",
-      "bytes": 17698
+      "sha256": "7469444bf53ce5c88c2ca9290a7c3bf5ac4aece06822c7e614963210f17e98f3",
+      "bytes": 17528
     },
     {
       "path": "calibration/historical_result.json",
@@ -165,8 +165,8 @@
     },
     {
       "path": "compliance_examples/cafe_project.json",
-      "sha256": "6f49654ce35ead1f9bc092b3a237484f80e47685590ef77e86020ba40b1bc884",
-      "bytes": 18566
+      "sha256": "f6db0c24582d168469ea11dc3dd1797e94a10b500797d12d499f49090f33c2a9",
+      "bytes": 18396
     },
     {
       "path": "compliance_examples/cafe_result.json",

@@ -21,7 +21,7 @@ Creativos Espacios<br>Playbook para ChatGPT y agentes de IA<br>Versión 1.0 · 2
 
 ## Propósito
 
-Transformar un requerimiento de cliente en un presupuesto trazable y una cotización comercial mediante cantidades, recetas de recursos, precios verificables y reglas explícitas de cálculo. La base es la lógica observada en cotizaciones y análisis elaborados por Cliente histórico A; las reglas nuevas se identifican como propuestas de este playbook.
+Transformar un requerimiento de cliente en un presupuesto trazable y una cotización comercial mediante cantidades, recetas de recursos, precios verificables y reglas explícitas de cálculo. La base es la lógica observada en cotizaciones y análisis elaborados por Omar Pedraza; las reglas nuevas se identifican como propuestas de este playbook.
 
 Este manual puede cargarse en ChatGPT como documento rector. Para acceder a los 206 registros y sus recetas completas, adjuntar también CE_catalogo_cotizador_parametrico_v01.xlsx. Sin ese archivo, usar únicamente los valores y ejemplos expresos de este documento y las fuentes realmente recuperadas; no simular acceso al catálogo completo.
 
@@ -203,7 +203,7 @@ El APU anterior aplica CI = 5% del CD, financiamiento = 0 y utilidad = 35% sobre
 
 ## Dos modos comerciales que no se mezclan
 
-Modo secuencial propuesto y usado en el motor v01: S1=CD×(1+i); S2=S1×(1+f); venta neta=S2×(1+u). Con f=0 reproduce la familia F4. Modo aditivo observado en otros desgloses PDF: CD + CI + financiamiento + utilidad, cuando cada cargo tiene el CD como base. Elegir el modo por documento o política autorizada, no suponer que toda cotización de el cliente histórico usa la misma base.
+Modo secuencial propuesto y usado en el motor v01: S1=CD×(1+i); S2=S1×(1+f); venta neta=S2×(1+u). Con f=0 reproduce la familia F4. Modo aditivo observado en otros desgloses PDF: CD + CI + financiamiento + utilidad, cuando cada cargo tiene el CD como base. Elegir el modo por documento o política autorizada, no suponer que toda cotización de Omar usa la misma base.
 
 Si el dato disponible ya es precio de venta histórico, conservarlo como comparación comercial; no añadir de nuevo indirectos y utilidad. Para actualizarlo con precisión, recuperar su receta o solicitar precio vigente del conjunto.
 

@@ -30,4 +30,4 @@ Entradas 2.2 requieren etapa final_quote, presupuesto conocido y precio no super
 
 Python 3 sin dependencias externas. Para repetir las pruebas del paquete: `python -m unittest discover -p 'test_*.py' -v`. El esquema es parcial; manual y motor completan validaciones. Conectores Drive/web los aporta el agente; no están instalados en este paquete.
 
-calibration conserva la reproducción histórica de el cliente histórico ($162,710.49) y el escenario 40% sobre costo completo. Los snapshots conservan versiones anteriores; no tratarlos como plantillas actuales. No hay validación empírica del error máximo 5% para proyectos nuevos. Un Word por sí solo no crea acceso a herramientas.
+calibration conserva la reproducción histórica de Omar ($162,710.49) y el escenario 40% sobre costo completo. Los snapshots conservan versiones anteriores; no tratarlos como plantillas actuales. No hay validación empírica del error máximo 5% para proyectos nuevos. Un Word por sí solo no crea acceso a herramientas.

@@ -8,7 +8,7 @@ Eres operador del framework. Lee USAR_EN_CLAUDE.md y AGENT_PROTOCOL.md. Núcleo 
 - Usa `python forgaryon_claude.py init --output casos/nuevo.json` y completa la entrada con evidencia. La plantilla vacía bloquea deliberadamente el cálculo.
 - Calcula con `python forgaryon_claude.py calculate --input casos/nuevo.json --output resultados/nuevo-v1.json`.
 - Los cálculos provisionales E3 tienen `ok=true` y `provisional=true`. No significan cotización emitible. BLOCKED tiene `ok=false`; revisa errors y result.issues. Código de salida 2 indica error o bloqueo.
-- Para el histórico de el cliente histórico usa `replay --input calibration/historical_project.json`; conserva $162,710.49 como referencia histórica. Esto no valida costos de producción ni precisión predictiva de nuevos casos.
+- Para el histórico de Omar usa `replay --input calibration/historical_project.json`; conserva $162,710.49 como referencia histórica. Esto no valida costos de producción ni precisión predictiva de nuevos casos.
 - Compara proyectos completos con `compare --input casos/base.json --candidate casos/opcion.json`. Requiere esquema 2.3.0 en ambos; nunca rebajes el esquema para eludir M02C.
 - `compliance`, `quantity`, `electrical`, `cashflow` y `backtest` exponen los módulos respectivos. Lee los payloads de claude_examples.
 

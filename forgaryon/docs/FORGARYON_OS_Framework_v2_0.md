@@ -53,7 +53,7 @@ Gobierno: define versión, autoridad de datos, límites de emisión y cambios de
 
 La revisión se apoyó en la habilidad local AETHRYON OS y sus archivos GOVERNANCE.md y execution-plan.schema.json. De ellos se toman selección de motores, dependencias explícitas, propiedad de métodos, precedencia de versiones, procedencia y cierre documentado. No se evaluó todo el corpus de AETHRYON ni se trasladan sus puntuaciones estratégicas o coeficientes al costo de obra.
 
-FORGARYON mantiene métodos propios. La lógica comercial observada en fuentes de Cliente histórico A se conserva como evidencia histórica, sin convertirla en una política universal. Un cambio de fórmula requiere nueva versión, motivo, prueba y comparación de resultados; no se modifica una fórmula dentro de una cotización para hacer coincidir el presupuesto objetivo.
+FORGARYON mantiene métodos propios. La lógica comercial observada en fuentes de Omar Pedraza se conserva como evidencia histórica, sin convertirla en una política universal. Un cambio de fórmula requiere nueva versión, motivo, prueba y comparación de resultados; no se modifica una fórmula dentro de una cotización para hacer coincidir el presupuesto objetivo.
 
 ## Precedencia
 
@@ -160,7 +160,7 @@ IVA=redondeo(V×t); total=V+IVA. Utilidad después de comisión=V−cV−C. La c
 
 ## Modo histórico y versiones
 
-Con c=0, F=K=0 e I=CD×i, el modo recargo reproduce CD(1+i)(1+u) de la familia F4. El modo porcentual secuencial de financiamiento y el modo aditivo de otros PDF no se seleccionan automáticamente; para reproducirlos, documentar sus bases, calcular F o cargos explícitos y verificar conciliación. No afirmar compatibilidad total con cualquier Excel de el cliente histórico.
+Con c=0, F=K=0 e I=CD×i, el modo recargo reproduce CD(1+i)(1+u) de la familia F4. El modo porcentual secuencial de financiamiento y el modo aditivo de otros PDF no se seleccionan automáticamente; para reproducirlos, documentar sus bases, calcular F o cargos explícitos y verificar conciliación. No afirmar compatibilidad total con cualquier Excel de Omar.
 
 <br>
 

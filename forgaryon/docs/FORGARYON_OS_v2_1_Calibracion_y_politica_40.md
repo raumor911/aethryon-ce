@@ -21,11 +21,11 @@ Creativos Espacios<br>Versión 2.1.0 · 28 de octubre de 2026<br>Actualización 
 
 ## Resultado de la reproducción
 
-La cotización Coffee Shop Propuesta B del 16 de julio de 2026, identificada en su portada como preparada por Cliente histórico A, se reprodujo por sus diez renglones de costo directo. El precio público total del modelo es \$162,710.49 MXN con IVA, igual al documento: diferencia \$0.00 y desviación total de 0.00%. La mayor diferencia de venta neta por renglón es \$0.01, equivalente a 0.0000762%.
+La cotización Coffee Shop Propuesta B del 16 de julio de 2026, identificada en su portada como preparada por Omar Pedraza, se reprodujo por sus diez renglones de costo directo. El precio público total del modelo es \$162,710.49 MXN con IVA, igual al documento: diferencia \$0.00 y desviación total de 0.00%. La mayor diferencia de venta neta por renglón es \$0.01, equivalente a 0.0000762%.
 
 | Comparación | Total con IVA MXN | Desviación |
 |---|---|---|
-| Referencia de el cliente histórico | 162,710.49 | Base |
+| Referencia de Omar | 162,710.49 | Base |
 | Regla general v2 aplicada a este alcance | 180,964.95 | +11.21898% |
 | Modelo histórico calibrado v2.1 | 162,710.49 | 0.00000% |
 
@@ -37,7 +37,7 @@ Se ajustaron las bases de cargos, el método aditivo histórico y el porcentaje 
 
 La empresa aplica 40% de recargo sobre el costo, no margen de 40% sobre venta. En v2.1 se define como base el costo completo presupuestado: directos, indirectos, financiamiento y reserva explícita. Precio neto=1.40×costo; utilidad=0.40×costo; margen sobre venta=28.5714%, antes de comisión e impuestos sobre resultados. La comisión se muestra por separado y el IVA no se cuenta como ganancia.
 
-El paquete distingue modo histórico de reproducción y modo de nueva política. No cambia los precios de el cliente histórico para hacerlos coincidir con la nueva utilidad. Incluye entradas, resultados, comparación por renglón, política y 58 pruebas automatizadas aprobadas.
+El paquete distingue modo histórico de reproducción y modo de nueva política. No cambia los precios de Omar para hacerlos coincidir con la nueva utilidad. Incluye entradas, resultados, comparación por renglón, política y 58 pruebas automatizadas aprobadas.
 
 <br>
 
@@ -45,13 +45,13 @@ El paquete distingue modo histórico de reproducción y modo de nueva política.
 
 ## Fuente y alcance
 
-Cotización Indirectos Coffee Shop Propuesta B, 16 de julio de 2026, página 1; preparada por Cliente histórico A. Archivo en Drive: https://drive.google.com/file/d/1rv3atkXjHOgBBcGv9alGZjNTX-zi8LLg/view. Se verificaron visualmente el desglose, las columnas y la autoría. El original permanece sin cambios.
+Cotización Indirectos Coffee Shop Propuesta B, 16 de julio de 2026, página 1; preparada por Omar Pedraza. Archivo en Drive: https://drive.google.com/file/d/1rv3atkXjHOgBBcGv9alGZjNTX-zi8LLg/view. Se verificaron visualmente el desglose, las columnas y la autoría. El original permanece sin cambios.
 
 El proyecto histórico es una cafetería de 10 ft obtenida del corte de un contenedor de 20 ft, con dos ventanas proyectables y plataforma transitable sobre techo. Incluye adquisición del contenedor completo, maniobra de carga y transporte. No debe confundirse con la cafetería posterior de 20 ft sin terraza. Su plataforma se conserva en la reproducción para mantener alcance comparable.
 
 ## Diseño de la prueba
 
-1 Fijar cantidades, costos directos, precios y fecha del PDF. 2 Ejecutar una regla general equivalente a v2: indirectos y financiamiento sobre todos los directos, y 20% de recargo sobre el costo completo. 3 Identificar las bases reales de el cliente histórico. 4 Obtener la tasa de indirectos exclusivamente de H01. 5 Verificar los seis renglones restantes sujetos a cargos y los tres renglones de paso. 6 Conciliar subtotal, IVA y total sin un factor corrector sobre el resultado.
+1 Fijar cantidades, costos directos, precios y fecha del PDF. 2 Ejecutar una regla general equivalente a v2: indirectos y financiamiento sobre todos los directos, y 20% de recargo sobre el costo completo. 3 Identificar las bases reales de Omar. 4 Obtener la tasa de indirectos exclusivamente de H01. 5 Verificar los seis renglones restantes sujetos a cargos y los tres renglones de paso. 6 Conciliar subtotal, IVA y total sin un factor corrector sobre el resultado.
 
 La tasa se ajusta con H01 y no con el total del proyecto. Las demás partidas sirven como comprobación dentro de la misma cotización, no como proyectos independientes. Se conserva n=1 proyecto para evaluar límites de validación. La repetición del documento en español e inglés y las versiones del mismo proyecto no aumentan n.
 
@@ -59,7 +59,7 @@ La tasa se ajusta con H01 y no con el total del proyecto. Las demás partidas si
 
 Se tomaron los costos directos totales impresos de cada renglón. Para AC01, el PU directo impreso \$42.44×55.62 m² da \$2,360.5128, mientras el CD total mostrado es \$2,360.70. El motor conserva ese total y deriva el PU implícito CD/cantidad, aproximadamente \$42.4433657/m². Es una conciliación del documento, no un nuevo precio de proveedor ni evidencia de costo real ejecutado.
 
-En el JSON, los costos agregados usan una categoría técnica de importe directo global para pasar por el motor. Eso no afirma que el cliente histórico subcontrató las partidas ni crea un APU de insumos. Los proyectos nuevos deben usar recetas revisadas o costos globales explícitamente cotizados y vigentes.
+En el JSON, los costos agregados usan una categoría técnica de importe directo global para pasar por el motor. Eso no afirma que Omar subcontrató las partidas ni crea un APU de insumos. Los proyectos nuevos deben usar recetas revisadas o costos globales explícitamente cotizados y vigentes.
 
 <br>
 
@@ -87,7 +87,7 @@ i=130.20/2,641.47=0.04929073584, equivalente a 4.929073584%. El encabezado redon
 
 ## Por qué fallaba la regla general
 
-El motor v2 disponía de un modelo válido para otras políticas: aplicar recargo sobre costo completo. Para esta reproducción, ese modelo cargaba conceptos que el cliente histórico trató como paso y aplicaba utilidad sobre directos más cargos. El exceso de 11.21898% era un desajuste de estructura comercial, no prueba de que los precios de los insumos estuvieran 11% altos. No se corrigió multiplicando todo por un factor para forzar el total.
+El motor v2 disponía de un modelo válido para otras políticas: aplicar recargo sobre costo completo. Para esta reproducción, ese modelo cargaba conceptos que Omar trató como paso y aplicaba utilidad sobre directos más cargos. El exceso de 11.21898% era un desajuste de estructura comercial, no prueba de que los precios de los insumos estuvieran 11% altos. No se corrigió multiplicando todo por un factor para forzar el total.
 
 Se agregan commercial_model=historical_additive, indicadores de elegibilidad por renglón y comisión con base profit_internal. El modo histórico requiere purpose=historical_reproduction y no pasa a emitible aunque se activen banderas de aprobación.
 

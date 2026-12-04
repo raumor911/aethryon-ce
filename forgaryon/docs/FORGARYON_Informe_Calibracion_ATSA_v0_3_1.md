@@ -1,6 +1,6 @@
 # Segunda calibración ATSA — AETHRYON / FORGARYON 0.3.1
 
-Fuente: cotización de Cliente histórico A, 16 octubre 2026, oficina/archivo en contenedor de 40 ft. El PDF original se conserva en evidence/ y su hash en el perfil.
+Fuente: cotización de Omar Pedraza, 16 octubre 2026, oficina/archivo en contenedor de 40 ft. El PDF original se conserva en evidence/ y su hash en el perfil.
 
 | Comprobación | Resultado MXN |
 |---|---:|
@@ -13,7 +13,7 @@ Fuente: cotización de Cliente histórico A, 16 octubre 2026, oficina/archivo en
 | Resumen impreso sin IVA | 230,160.44 |
 | Escenario separado con recargo CE 40%, con IVA | 342084.32 |
 
-El escenario CE es una simulación con costos históricos, sin actualización de precios ni reserva documentada. No es una oferta ni el resultado a ajustar contra el precio de el cliente histórico. Recargo 40% sobre costo completo no equivale a margen de venta del 40%.
+El escenario CE es una simulación con costos históricos, sin actualización de precios ni reserva documentada. No es una oferta ni el resultado a ajustar contra el precio de Omar. Recargo 40% sobre costo completo no equivale a margen de venta del 40%.
 
 El reajuste sustituye el traslado de la tasa de Coffee B por la razón 152.87/2906.18 de H01 ATSA. También reconoce utilidad 8% en AA01 y cancelería. No fuerza los centavos: el modelo deja -0.01 y la fuente ya tiene 0.02 de diferencia entre suma de partidas y resumen.
 

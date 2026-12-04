@@ -6,7 +6,7 @@ Paquete de compatibilidad 2.3.1, núcleo 2.3.0. El mismo cálculo funciona con C
 
 Descomprime el ZIP, abre la carpeta del paquete en Claude Code y solicita:
 
-> Lee CLAUDE.md y aplica FORGARYON. Ejecuta doctor, las pruebas y la reproducción histórica de el cliente histórico. Confirma total, estado y precisión pendiente. Después crea un caso nuevo con init y solicita solo los datos de mayor impacto que falten. No cambies el motor ni supongas aprobaciones.
+> Lee CLAUDE.md y aplica FORGARYON. Ejecuta doctor, las pruebas y la reproducción histórica de Omar. Confirma total, estado y precisión pendiente. Después crea un caso nuevo con init y solicita solo los datos de mayor impacto que falten. No cambies el motor ni supongas aprobaciones.
 
 `CLAUDE.md` suministra instrucciones de proyecto. En cada cálculo utiliza la interfaz Python y conserva la entrada, resultado y hash. El acceso a archivos locales y a herramientas depende de tu configuración de Claude Code.
 
