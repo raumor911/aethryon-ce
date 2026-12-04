@@ -15,7 +15,7 @@ Cada quien escribe solo en su carpeta y lee las dos. Una nota por archivo: así 
 
 Sin Claude, desde la carpeta del repositorio:
 ```bash
-python3 haiku/cotizador-ce/scripts/memoria.py nueva --autor liliana-pena --proyecto "Nombre" --titulo "Medidas" --dato largo-m=6.05 --detalle "Qué se midió y cómo"
+python3 skills/memoria-ce/scripts/memoria.py nueva --autor liliana-pena --proyecto "Nombre" --titulo "Medidas" --dato largo-m=6.05 --detalle "Qué se midió y cómo"
 ```
 
 ## Cuando no coinciden
@@ -25,3 +25,5 @@ Usen el **mismo nombre de proyecto** y las mismas claves (`largo-m`, `ancho-m`, 
 
 ## Requisito para subir
 Cada arquitecto necesita cuenta de GitHub, ser colaborador del repositorio y tener git con sesión iniciada (GitHub Desktop es lo más simple). Sin eso puede leer, y enviar sus notas a quien administra el repositorio.
+
+Volver a [[INICIO]] · [[Skill — Memoria]].

@@ -4,7 +4,7 @@ import pathlib, subprocess, sys
 
 RAIZ = pathlib.Path(__file__).resolve().parent
 REPO = RAIZ.parent
-sys.path.insert(0, str(REPO / 'haiku' / 'cotizador-ce' / 'scripts'))
+sys.path.insert(0, str(REPO / 'skills' / 'memoria-ce' / 'scripts'))
 sys.dont_write_bytecode = True
 import memoria as m  # noqa: E402
 

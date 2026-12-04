@@ -1,0 +1,5 @@
+{"nota": "Nominales ISO aproximados en metros; verificar en la unidad real.",
+ "tipos": {
+  "20ST": {"exterior": [6.058, 2.438, 2.591], "interior_aprox": [5.90, 2.35, 2.39]},
+  "40ST": {"exterior": [12.192, 2.438, 2.591], "interior_aprox": [12.03, 2.35, 2.39]},
+  "40HC": {"exterior": [12.192, 2.438, 2.896], "interior_aprox": [12.03, 2.35, 2.70]}}}

@@ -9,7 +9,8 @@ fi
 despues=$(git rev-parse HEAD)
 if [ "$antes" = "$despues" ]; then echo "Ya estaba al día."; else
   echo; echo "Archivos que cambiaron:"; git -c core.quotepath=off diff --name-status "$antes" "$despues"
-  if ! git diff --quiet "$antes" "$despues" -- haiku/cotizador-ce.zip; then
-    echo; echo "AVISO: cambió la skill. Vuelve a subir haiku/cotizador-ce.zip en claude.ai (Customize → Skills)."
+  zips=$(git -c core.quotepath=off diff --name-only "$antes" "$despues" -- skills/zips)
+  if [ -n "$zips" ]; then
+    echo; echo "AVISO: cambiaron skills. Vuelve a subirlas en claude.ai (Customize → Skills):"; echo "$zips"
   fi
 fi

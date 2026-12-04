@@ -5,7 +5,7 @@ AETHRYON OS para **Creativos Espacios**: método, motor de cotización (FORGARYO
 Desarrollado por RAUVIA. Versión 0.1.0 (borrador) · 2026-11-30.
 
 ## ¿Cuenta gratuita? Usa Claude Haiku en claude.ai
-Claude Code requiere plan de pago. Con cuenta gratuita sigue la guía [`haiku/README.md`](haiku/README.md): se sube un solo ZIP como skill y Haiku captura datos mientras el script calcula.
+Claude Code requiere plan de pago. Con cuenta gratuita sigue [`skills/README.md`](skills/README.md): skills modulares en ZIP; Haiku captura datos y los scripts calculan.
 
 ## Cómo usarlo con Claude Code (plan de pago)
 ```bash

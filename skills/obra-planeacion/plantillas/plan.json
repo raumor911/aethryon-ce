@@ -1,0 +1,1 @@
+{"inicio": "2027-01-04", "dias_habiles": [0, 1, 2, 3, 4], "tareas": [{"id": "T1", "nombre": "Compra de acero", "dias": 3, "depende": []}, {"id": "T2", "nombre": "Cortes y refuerzos", "dias": 5, "depende": ["T1"]}]}

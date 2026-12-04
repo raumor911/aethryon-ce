@@ -23,7 +23,7 @@ Un paquete de trabajo para acelerar el trabajo de arquitectura de CE: preliminar
 | `.claude/skills/` | Skills de AETHRYON (búsqueda, decisión, entregable, investigación, procesos, código) |
 
 ## Si eres Haiku o necesitas un preliminar rápido
-Usa solo `haiku/cotizador-ce/SKILL.md` y `scripts/cotizar.py`. No leas el catálogo ni el resto del repositorio.
+Usa solo la skill que haga falta (índice en `skills/Índice de skills CE.md`); para precios, `skills/cotizador-ce/`. No leas el catálogo ni el resto del repositorio.
 
 ## Memoria de los arquitectos
 Reglas en `memoria/README.md`. Antes de responder sobre un proyecto, consulta con `memoria.py consultar`. Escribe solo en la carpeta de quien te habla.
